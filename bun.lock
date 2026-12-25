@@ -8,6 +8,7 @@
         "@esotericsoftware/spine-core": "4.1.56",
         "@esotericsoftware/spine-webgl": "4.1.56",
         "fflate": "^0.8.2",
+        "spine-webgl-4.3": "npm:@esotericsoftware/spine-webgl@4.3.17",
       },
       "devDependencies": {
         "@types/bun": "^1.3.14",
@@ -32,8 +33,12 @@
 
     "lumiverse-spindle-types": ["lumiverse-spindle-types@0.6.39", "", {}, "sha512-zquZhNI13ooWdWTZE5LvxRrkoFWdr+LvY2g84Vh/D89EVJr1cEdtBs/rGYOJgIICjt8RQNuhBD1rWnPrTjJ2Zg=="],
 
+    "spine-webgl-4.3": ["@esotericsoftware/spine-webgl@4.3.17", "", { "dependencies": { "@esotericsoftware/spine-core": "4.3.17" } }, "sha512-H18T7HE+tOJW2BZQRAeb7UevFzBE80SIYTeZMoatfd7ORYiQ0uBhZKirdz4jkQP6At0Htr+fHu/Zi1EQ9pWgOA=="],
+
     "typescript": ["typescript@5.9.3", "", { "bin": { "tsc": "bin/tsc", "tsserver": "bin/tsserver" } }, "sha512-jl1vZzPDinLr9eUt3J/t7V6FgNEw9QjvBPdysz9KfQDD41fQrC2Y4vKQdiaUpFT4bXlb1RHhLpp8wtm6M5TgSw=="],
 
     "undici-types": ["undici-types@8.9.0", "", {}, "sha512-KTDyRTYX8sWmKXAikPHHSyc63CRPETMctyjKFupcC6OBLXT3xsN0e9aF7m+mIXutFWpUXuedtowG7iLOzp0kQg=="],
+
+    "spine-webgl-4.3/@esotericsoftware/spine-core": ["@esotericsoftware/spine-core@4.3.17", "", {}, "sha512-y4D0vR98umvmVFEOLqZYY28wAFq1flyXc82lcuZFFRRyD30TYGzkc42oscMvagNa6Jp//QFyA3jdWz12fwsUsA=="],
   }
 }

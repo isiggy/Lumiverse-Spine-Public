@@ -40,8 +40,14 @@ export const CLASSIFY_EXPRESSIONS = [
  * version has its own skeleton format, and the stage picks the runtime that
  * matches the model's version.
  */
-export const SUPPORTED_SPINE_VERSIONS = ['4.1', '3.8'] as const;
+export const SUPPORTED_SPINE_VERSIONS = ['3.8', '4.1', '4.3'] as const;
 export type SpineRuntimeVersion = (typeof SUPPORTED_SPINE_VERSIONS)[number];
+
+/** The supported versions as text, e.g. "3.8, 4.1 and 4.3" (each followed by `suffix`). */
+export function supportedVersionsText(suffix = ''): string {
+  const names = SUPPORTED_SPINE_VERSIONS.map((version) => `${version}${suffix}`);
+  return names.length > 1 ? `${names.slice(0, -1).join(', ')} and ${names[names.length - 1]}` : names.join('');
+}
 
 /** The runtime that plays skeletons exported from this editor version (e.g. "3.8.99"), or null. */
 export function spineRuntimeFor(version: string): SpineRuntimeVersion | null {
