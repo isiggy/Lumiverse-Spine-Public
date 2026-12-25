@@ -1,4 +1,4 @@
-/*! Includes the Spine Runtimes, Copyright (c) 2013-2019 Esoteric Software LLC, under the Spine Runtimes License Agreement in LICENSE-spine-runtimes. */
+/*! Includes the Spine Runtimes, Copyright (c) 2013-2025 Esoteric Software LLC, under the Spine Runtimes License Agreement in LICENSE-spine-runtimes. */
 var __defProp = Object.defineProperty;
 var __returnValue = (v) => v;
 function __exportSetter(name, newValue) {
@@ -165,6 +165,216 @@ __export(exports_dist, {
   VertexAttribute: () => VertexAttribute,
   VertexAttributeType: () => VertexAttributeType,
   WindowedMean: () => WindowedMean
+});
+
+// node_modules/spine-webgl-4.3/dist/index.js
+var exports_dist2 = {};
+__export(exports_dist2, {
+  ATTACH_RETAIN: () => ATTACH_RETAIN,
+  ATTACH_SETUP: () => ATTACH_SETUP,
+  AlphaTimeline: () => AlphaTimeline2,
+  Animation: () => Animation3,
+  AnimationState: () => AnimationState3,
+  AnimationStateAdapter: () => AnimationStateAdapter2,
+  AnimationStateData: () => AnimationStateData3,
+  AssetCache: () => AssetCache,
+  AssetManager: () => AssetManager3,
+  AssetManagerBase: () => AssetManagerBase3,
+  AtlasAttachmentLoader: () => AtlasAttachmentLoader3,
+  Attachment: () => Attachment3,
+  AttachmentTimeline: () => AttachmentTimeline2,
+  BinaryInput: () => BinaryInput2,
+  BlendMode: () => BlendMode2,
+  Bone: () => Bone3,
+  BoneData: () => BoneData3,
+  BonePose: () => BonePose,
+  BoneTimeline1: () => BoneTimeline1,
+  BoneTimeline2: () => BoneTimeline2,
+  BoundingBoxAttachment: () => BoundingBoxAttachment3,
+  CURRENT: () => CURRENT2,
+  CameraController: () => CameraController3,
+  ClippingAttachment: () => ClippingAttachment3,
+  Color: () => Color2,
+  Color2Attribute: () => Color2Attribute2,
+  ColorAttribute: () => ColorAttribute2,
+  Constraint: () => Constraint,
+  ConstraintData: () => ConstraintData3,
+  ConstraintTimeline1: () => ConstraintTimeline1,
+  CurveTimeline: () => CurveTimeline3,
+  CurveTimeline1: () => CurveTimeline12,
+  DebugUtils: () => DebugUtils2,
+  DeformTimeline: () => DeformTimeline2,
+  Downloader: () => Downloader2,
+  DrawOrder: () => DrawOrder,
+  DrawOrderFolderTimeline: () => DrawOrderFolderTimeline,
+  DrawOrderTimeline: () => DrawOrderTimeline2,
+  Event: () => Event3,
+  EventData: () => EventData3,
+  EventQueue: () => EventQueue2,
+  EventTimeline: () => EventTimeline2,
+  EventType: () => EventType2,
+  FIRST: () => FIRST2,
+  FakeTexture: () => FakeTexture2,
+  FromProperty: () => FromProperty,
+  FromRotate: () => FromRotate,
+  FromScaleX: () => FromScaleX,
+  FromScaleY: () => FromScaleY,
+  FromShearY: () => FromShearY,
+  FromX: () => FromX,
+  FromY: () => FromY,
+  GLTexture: () => GLTexture3,
+  HOLD: () => HOLD,
+  IkConstraint: () => IkConstraint3,
+  IkConstraintData: () => IkConstraintData3,
+  IkConstraintPose: () => IkConstraintPose,
+  IkConstraintTimeline: () => IkConstraintTimeline2,
+  Inherit: () => Inherit,
+  InheritTimeline: () => InheritTimeline,
+  Input: () => Input3,
+  IntSet: () => IntSet2,
+  Interpolation: () => Interpolation2,
+  LoadingScreen: () => LoadingScreen3,
+  M00: () => M002,
+  M01: () => M012,
+  M02: () => M022,
+  M03: () => M032,
+  M10: () => M102,
+  M11: () => M112,
+  M12: () => M122,
+  M13: () => M132,
+  M20: () => M202,
+  M21: () => M212,
+  M22: () => M222,
+  M23: () => M232,
+  M30: () => M302,
+  M31: () => M312,
+  M32: () => M322,
+  M33: () => M332,
+  MODE: () => MODE,
+  ManagedWebGLRenderingContext: () => ManagedWebGLRenderingContext2,
+  MathUtils: () => MathUtils2,
+  Matrix4: () => Matrix43,
+  Mesh: () => Mesh3,
+  MeshAttachment: () => MeshAttachment3,
+  MixFrom: () => MixFrom,
+  OrthoCamera: () => OrthoCamera2,
+  PathAttachment: () => PathAttachment3,
+  PathConstraint: () => PathConstraint3,
+  PathConstraintData: () => PathConstraintData3,
+  PathConstraintMixTimeline: () => PathConstraintMixTimeline2,
+  PathConstraintPose: () => PathConstraintPose,
+  PathConstraintPositionTimeline: () => PathConstraintPositionTimeline2,
+  PathConstraintSpacingTimeline: () => PathConstraintSpacingTimeline2,
+  Physics: () => Physics,
+  PhysicsConstraint: () => PhysicsConstraint,
+  PhysicsConstraintDampingTimeline: () => PhysicsConstraintDampingTimeline,
+  PhysicsConstraintData: () => PhysicsConstraintData,
+  PhysicsConstraintGravityTimeline: () => PhysicsConstraintGravityTimeline,
+  PhysicsConstraintInertiaTimeline: () => PhysicsConstraintInertiaTimeline,
+  PhysicsConstraintMassTimeline: () => PhysicsConstraintMassTimeline,
+  PhysicsConstraintMixTimeline: () => PhysicsConstraintMixTimeline,
+  PhysicsConstraintPose: () => PhysicsConstraintPose,
+  PhysicsConstraintResetTimeline: () => PhysicsConstraintResetTimeline,
+  PhysicsConstraintStrengthTimeline: () => PhysicsConstraintStrengthTimeline,
+  PhysicsConstraintTimeline: () => PhysicsConstraintTimeline,
+  PhysicsConstraintWindTimeline: () => PhysicsConstraintWindTimeline,
+  PointAttachment: () => PointAttachment3,
+  PolygonBatcher: () => PolygonBatcher3,
+  Pool: () => Pool2,
+  Posed: () => Posed,
+  PosedActive: () => PosedActive,
+  PosedData: () => PosedData,
+  Position2Attribute: () => Position2Attribute2,
+  Position3Attribute: () => Position3Attribute2,
+  PositionMode: () => PositionMode2,
+  Pow: () => Pow2,
+  PowOut: () => PowOut2,
+  Property: () => Property2,
+  RGB2Timeline: () => RGB2Timeline2,
+  RGBA2Timeline: () => RGBA2Timeline2,
+  RGBATimeline: () => RGBATimeline2,
+  RGBTimeline: () => RGBTimeline2,
+  RegionAttachment: () => RegionAttachment3,
+  ResizeMode: () => ResizeMode2,
+  RotateMode: () => RotateMode2,
+  RotateTimeline: () => RotateTimeline2,
+  SETUP: () => SETUP2,
+  ScaleTimeline: () => ScaleTimeline2,
+  ScaleXTimeline: () => ScaleXTimeline2,
+  ScaleYMode: () => ScaleYMode,
+  ScaleYTimeline: () => ScaleYTimeline2,
+  SceneRenderer: () => SceneRenderer3,
+  Sequence: () => Sequence2,
+  SequenceMode: () => SequenceMode2,
+  SequenceModeValues: () => SequenceModeValues2,
+  SequenceTimeline: () => SequenceTimeline2,
+  Shader: () => Shader3,
+  ShapeRenderer: () => ShapeRenderer3,
+  ShapeType: () => ShapeType2,
+  ShearTimeline: () => ShearTimeline2,
+  ShearXTimeline: () => ShearXTimeline2,
+  ShearYTimeline: () => ShearYTimeline2,
+  Skeleton: () => Skeleton3,
+  SkeletonBinary: () => SkeletonBinary3,
+  SkeletonBounds: () => SkeletonBounds3,
+  SkeletonClipping: () => SkeletonClipping3,
+  SkeletonData: () => SkeletonData3,
+  SkeletonDebugRenderer: () => SkeletonDebugRenderer3,
+  SkeletonJson: () => SkeletonJson3,
+  SkeletonPhysicsMovement: () => SkeletonPhysicsMovement,
+  SkeletonRenderer: () => SkeletonRenderer3,
+  SkeletonRendererCore: () => SkeletonRendererCore,
+  Skin: () => Skin3,
+  SkinEntry: () => SkinEntry2,
+  Slider: () => Slider,
+  SliderData: () => SliderData,
+  SliderMixTimeline: () => SliderMixTimeline,
+  SliderPose: () => SliderPose,
+  SliderTimeline: () => SliderTimeline,
+  Slot: () => Slot3,
+  SlotCurveTimeline: () => SlotCurveTimeline,
+  SlotData: () => SlotData3,
+  SlotPose: () => SlotPose,
+  SpacingMode: () => SpacingMode2,
+  SpineCanvas: () => SpineCanvas3,
+  StringSet: () => StringSet2,
+  TexCoordAttribute: () => TexCoordAttribute2,
+  Texture: () => Texture3,
+  TextureAtlas: () => TextureAtlas3,
+  TextureAtlasPage: () => TextureAtlasPage2,
+  TextureAtlasRegion: () => TextureAtlasRegion2,
+  TextureFilter: () => TextureFilter2,
+  TextureRegion: () => TextureRegion2,
+  TextureWrap: () => TextureWrap2,
+  TimeKeeper: () => TimeKeeper2,
+  Timeline: () => Timeline2,
+  ToProperty: () => ToProperty,
+  ToRotate: () => ToRotate,
+  ToScaleX: () => ToScaleX,
+  ToScaleY: () => ToScaleY,
+  ToShearY: () => ToShearY,
+  ToX: () => ToX,
+  ToY: () => ToY,
+  Touch: () => Touch2,
+  TrackEntry: () => TrackEntry2,
+  TransformConstraint: () => TransformConstraint3,
+  TransformConstraintData: () => TransformConstraintData3,
+  TransformConstraintPose: () => TransformConstraintPose,
+  TransformConstraintTimeline: () => TransformConstraintTimeline2,
+  TranslateTimeline: () => TranslateTimeline2,
+  TranslateXTimeline: () => TranslateXTimeline2,
+  TranslateYTimeline: () => TranslateYTimeline2,
+  Triangulator: () => Triangulator3,
+  Utils: () => Utils3,
+  Vector2: () => Vector22,
+  Vector3: () => Vector33,
+  VertexAttachment: () => VertexAttachment2,
+  VertexAttribute: () => VertexAttribute2,
+  VertexAttributeType: () => VertexAttributeType2,
+  WindowedMean: () => WindowedMean2,
+  isBoneTimeline: () => isBoneTimeline,
+  isConstraintTimeline: () => isConstraintTimeline,
+  isSlotTimeline: () => isSlotTimeline
 });
 
 // src/frontend/assets.ts
@@ -12587,6 +12797,14691 @@ class SpineCanvas {
     this.disposed = true;
   }
 }
+// node_modules/spine-webgl-4.3/node_modules/@esotericsoftware/spine-core/dist/Utils.js
+class IntSet2 {
+  array = [];
+  add(value) {
+    const contains = this.contains(value);
+    this.array[value | 0] = value | 0;
+    return !contains;
+  }
+  contains(value) {
+    return this.array[value | 0] !== undefined;
+  }
+  remove(value) {
+    this.array[value | 0] = undefined;
+  }
+  clear() {
+    this.array.length = 0;
+  }
+}
+
+class StringSet2 {
+  entries = {};
+  size = 0;
+  add(value) {
+    const contains = this.entries[value];
+    this.entries[value] = true;
+    if (!contains) {
+      this.size++;
+      return true;
+    }
+    return false;
+  }
+  addAll(values) {
+    const oldSize = this.size;
+    for (let i = 0, n = values.length;i < n; i++)
+      this.add(values[i]);
+    return oldSize !== this.size;
+  }
+  contains(value) {
+    return this.entries[value];
+  }
+  clear() {
+    this.entries = {};
+    this.size = 0;
+  }
+}
+
+class Color2 {
+  r;
+  g;
+  b;
+  a;
+  static WHITE = new Color2(1, 1, 1, 1);
+  static RED = new Color2(1, 0, 0, 1);
+  static GREEN = new Color2(0, 1, 0, 1);
+  static BLUE = new Color2(0, 0, 1, 1);
+  static MAGENTA = new Color2(1, 0, 1, 1);
+  constructor(r = 0, g = 0, b = 0, a = 0) {
+    this.r = r;
+    this.g = g;
+    this.b = b;
+    this.a = a;
+  }
+  set(r, g, b, a) {
+    this.r = r;
+    this.g = g;
+    this.b = b;
+    this.a = a;
+    return this.clamp();
+  }
+  setFromColor(c) {
+    this.r = c.r;
+    this.g = c.g;
+    this.b = c.b;
+    this.a = c.a;
+    return this;
+  }
+  setFromString(hex) {
+    hex = hex.charAt(0) === "#" ? hex.substr(1) : hex;
+    this.r = parseInt(hex.substr(0, 2), 16) / 255;
+    this.g = parseInt(hex.substr(2, 2), 16) / 255;
+    this.b = parseInt(hex.substr(4, 2), 16) / 255;
+    this.a = hex.length !== 8 ? 1 : parseInt(hex.substr(6, 2), 16) / 255;
+    return this;
+  }
+  add(r, g, b, a) {
+    this.r += r;
+    this.g += g;
+    this.b += b;
+    this.a += a;
+    return this.clamp();
+  }
+  clamp() {
+    if (this.r < 0)
+      this.r = 0;
+    else if (this.r > 1)
+      this.r = 1;
+    if (this.g < 0)
+      this.g = 0;
+    else if (this.g > 1)
+      this.g = 1;
+    if (this.b < 0)
+      this.b = 0;
+    else if (this.b > 1)
+      this.b = 1;
+    if (this.a < 0)
+      this.a = 0;
+    else if (this.a > 1)
+      this.a = 1;
+    return this;
+  }
+  static rgba8888ToColor(color, value) {
+    color.r = ((value & 4278190080) >>> 24) / 255;
+    color.g = ((value & 16711680) >>> 16) / 255;
+    color.b = ((value & 65280) >>> 8) / 255;
+    color.a = (value & 255) / 255;
+  }
+  static rgb888ToColor(color, value) {
+    color.r = ((value & 16711680) >>> 16) / 255;
+    color.g = ((value & 65280) >>> 8) / 255;
+    color.b = (value & 255) / 255;
+  }
+  toRgb888() {
+    const hex = (x) => `0${(x * 255).toString(16)}`.slice(-2);
+    return Number(`0x${hex(this.r)}${hex(this.g)}${hex(this.b)}`);
+  }
+  static fromString(hex, color = new Color2) {
+    return color.setFromString(hex);
+  }
+}
+
+class MathUtils2 {
+  static epsilon = 0.00001;
+  static epsilon2 = MathUtils2.epsilon * MathUtils2.epsilon;
+  static PI = 3.1415927;
+  static PI2 = MathUtils2.PI * 2;
+  static invPI2 = 1 / MathUtils2.PI2;
+  static radiansToDegrees = 180 / MathUtils2.PI;
+  static radDeg = MathUtils2.radiansToDegrees;
+  static degreesToRadians = MathUtils2.PI / 180;
+  static degRad = MathUtils2.degreesToRadians;
+  static clamp(value, min, max) {
+    if (value < min)
+      return min;
+    if (value > max)
+      return max;
+    return value;
+  }
+  static cosDeg(degrees) {
+    return Math.cos(degrees * MathUtils2.degRad);
+  }
+  static sinDeg(degrees) {
+    return Math.sin(degrees * MathUtils2.degRad);
+  }
+  static atan2Deg(y, x) {
+    return Math.atan2(y, x) * MathUtils2.radDeg;
+  }
+  static signum(value) {
+    return value > 0 ? 1 : value < 0 ? -1 : 0;
+  }
+  static toInt(x) {
+    return x > 0 ? Math.floor(x) : Math.ceil(x);
+  }
+  static cbrt(x) {
+    const y = Math.pow(Math.abs(x), 1 / 3);
+    return x < 0 ? -y : y;
+  }
+  static randomTriangular(min, max) {
+    return MathUtils2.randomTriangularWith(min, max, (min + max) * 0.5);
+  }
+  static randomTriangularWith(min, max, mode) {
+    const u = Math.random();
+    const d = max - min;
+    if (u <= (mode - min) / d)
+      return min + Math.sqrt(u * d * (mode - min));
+    return max - Math.sqrt((1 - u) * d * (max - mode));
+  }
+  static isPowerOfTwo(value) {
+    return value && (value & value - 1) === 0;
+  }
+}
+
+class Interpolation2 {
+  static linear = new class extends Interpolation2 {
+    applyInternal(a) {
+      return a;
+    }
+  };
+  static smooth = new class extends Interpolation2 {
+    applyInternal(a) {
+      return a * a * (3 - 2 * a);
+    }
+  };
+  static slowFast = new class extends Interpolation2 {
+    applyInternal(a) {
+      return a * a;
+    }
+  };
+  static fastSlow = new class extends Interpolation2 {
+    applyInternal(a) {
+      return (a - 1) * (a - 1) * -1 + 1;
+    }
+  };
+  static circle = new class extends Interpolation2 {
+    applyInternal(a) {
+      if (a <= 0.5) {
+        a *= 2;
+        return (1 - Math.sqrt(1 - a * a)) / 2;
+      }
+      a--;
+      a *= 2;
+      return (Math.sqrt(1 - a * a) + 1) / 2;
+    }
+  };
+  apply(start, end, a) {
+    if (end === undefined || a === undefined)
+      return this.applyInternal(start);
+    return start + (end - start) * this.applyInternal(a);
+  }
+}
+
+class Pow2 extends Interpolation2 {
+  power = 2;
+  constructor(power) {
+    super();
+    this.power = power;
+  }
+  applyInternal(a) {
+    if (a <= 0.5)
+      return Math.pow(a * 2, this.power) / 2;
+    return Math.pow((a - 1) * 2, this.power) / (this.power % 2 === 0 ? -2 : 2) + 1;
+  }
+}
+
+class PowOut2 extends Pow2 {
+  constructor(power) {
+    super(power);
+  }
+  applyInternal(a) {
+    return Math.pow(a - 1, this.power) * (this.power % 2 === 0 ? -1 : 1) + 1;
+  }
+}
+
+class Utils3 {
+  static SUPPORTS_TYPED_ARRAYS = typeof Float32Array !== "undefined";
+  static arrayCopy(source, sourceStart, dest, destStart, numElements) {
+    for (let i = sourceStart, j = destStart;i < sourceStart + numElements; i++, j++) {
+      dest[j] = source[i];
+    }
+  }
+  static arrayFill(array, fromIndex, toIndex, value) {
+    for (let i = fromIndex;i < toIndex; i++)
+      array[i] = value;
+  }
+  static setArraySize(array, size, value = 0) {
+    const oldSize = array.length;
+    if (oldSize === size)
+      return array;
+    array.length = size;
+    if (oldSize < size) {
+      for (let i = oldSize;i < size; i++)
+        array[i] = value;
+    }
+    return array;
+  }
+  static ensureArrayCapacity(array, size, value = 0) {
+    if (array.length >= size)
+      return array;
+    return Utils3.setArraySize(array, size, value);
+  }
+  static newArray(size, defaultValue) {
+    const array = [];
+    for (let i = 0;i < size; i++)
+      array[i] = defaultValue;
+    return array;
+  }
+  static newFloatArray(size) {
+    if (Utils3.SUPPORTS_TYPED_ARRAYS)
+      return new Float32Array(size);
+    else {
+      const array = [];
+      for (let i = 0;i < array.length; i++)
+        array[i] = 0;
+      return array;
+    }
+  }
+  static newShortArray(size) {
+    if (Utils3.SUPPORTS_TYPED_ARRAYS)
+      return new Int16Array(size);
+    else {
+      const array = [];
+      for (let i = 0;i < array.length; i++)
+        array[i] = 0;
+      return array;
+    }
+  }
+  static toFloatArray(array) {
+    return Utils3.SUPPORTS_TYPED_ARRAYS ? new Float32Array(array) : array;
+  }
+  static toSinglePrecision(value) {
+    return Utils3.SUPPORTS_TYPED_ARRAYS ? Math.fround(value) : value;
+  }
+  static webkit602BugfixHelper(alpha) {}
+  static contains(array, element, identity = true) {
+    for (let i = 0;i < array.length; i++)
+      if (array[i] === element)
+        return true;
+    return false;
+  }
+  static enumValue(type, name) {
+    return type[name[0].toUpperCase() + name.slice(1)];
+  }
+}
+
+class DebugUtils2 {
+  static logBones(skeleton) {
+    for (let i = 0;i < skeleton.bones.length; i++) {
+      const bone = skeleton.bones[i].appliedPose;
+      console.log(`${bone.bone.data.name}, ${bone.a}, ${bone.b}, ${bone.c}, ${bone.d}, ${bone.worldX}, ${bone.worldY}`);
+    }
+  }
+}
+
+class Pool2 {
+  items = [];
+  instantiator;
+  constructor(instantiator) {
+    this.instantiator = instantiator;
+  }
+  obtain() {
+    return this.items.length > 0 ? this.items.pop() : this.instantiator();
+  }
+  free(item) {
+    item.reset?.();
+    this.items.push(item);
+  }
+  freeAll(items) {
+    for (let i = 0;i < items.length; i++)
+      this.free(items[i]);
+  }
+  clear() {
+    this.items.length = 0;
+  }
+}
+
+class Vector22 {
+  x;
+  y;
+  constructor(x = 0, y = 0) {
+    this.x = x;
+    this.y = y;
+  }
+  set(x, y) {
+    this.x = x;
+    this.y = y;
+    return this;
+  }
+  length() {
+    const x = this.x;
+    const y = this.y;
+    return Math.sqrt(x * x + y * y);
+  }
+  normalize() {
+    const len = this.length();
+    if (len !== 0) {
+      this.x /= len;
+      this.y /= len;
+    }
+    return this;
+  }
+}
+
+class TimeKeeper2 {
+  maxDelta = 0.064;
+  framesPerSecond = 0;
+  delta = 0;
+  totalTime = 0;
+  lastTime = Date.now() / 1000;
+  frameCount = 0;
+  frameTime = 0;
+  update() {
+    const now = Date.now() / 1000;
+    this.delta = now - this.lastTime;
+    this.frameTime += this.delta;
+    this.totalTime += this.delta;
+    if (this.delta > this.maxDelta)
+      this.delta = this.maxDelta;
+    this.lastTime = now;
+    this.frameCount++;
+    if (this.frameTime > 1) {
+      this.framesPerSecond = this.frameCount / this.frameTime;
+      this.frameTime = 0;
+      this.frameCount = 0;
+    }
+  }
+}
+
+class WindowedMean2 {
+  values;
+  addedValues = 0;
+  lastValue = 0;
+  mean = 0;
+  dirty = true;
+  constructor(windowSize = 32) {
+    this.values = new Array(windowSize);
+  }
+  hasEnoughData() {
+    return this.addedValues >= this.values.length;
+  }
+  addValue(value) {
+    if (this.addedValues < this.values.length)
+      this.addedValues++;
+    this.values[this.lastValue++] = value;
+    if (this.lastValue > this.values.length - 1)
+      this.lastValue = 0;
+    this.dirty = true;
+  }
+  getMean() {
+    if (this.hasEnoughData()) {
+      if (this.dirty) {
+        let mean = 0;
+        for (let i = 0;i < this.values.length; i++)
+          mean += this.values[i];
+        this.mean = mean / this.values.length;
+        this.dirty = false;
+      }
+      return this.mean;
+    }
+    return 0;
+  }
+}
+
+// node_modules/spine-webgl-4.3/node_modules/@esotericsoftware/spine-core/dist/Texture.js
+class Texture3 {
+  _image;
+  constructor(image) {
+    this._image = image;
+  }
+  getImage() {
+    return this._image;
+  }
+}
+var TextureFilter2;
+(function(TextureFilter) {
+  TextureFilter[TextureFilter["Nearest"] = 9728] = "Nearest";
+  TextureFilter[TextureFilter["Linear"] = 9729] = "Linear";
+  TextureFilter[TextureFilter["MipMap"] = 9987] = "MipMap";
+  TextureFilter[TextureFilter["MipMapNearestNearest"] = 9984] = "MipMapNearestNearest";
+  TextureFilter[TextureFilter["MipMapLinearNearest"] = 9985] = "MipMapLinearNearest";
+  TextureFilter[TextureFilter["MipMapNearestLinear"] = 9986] = "MipMapNearestLinear";
+  TextureFilter[TextureFilter["MipMapLinearLinear"] = 9987] = "MipMapLinearLinear";
+})(TextureFilter2 || (TextureFilter2 = {}));
+var TextureWrap2;
+(function(TextureWrap) {
+  TextureWrap[TextureWrap["MirroredRepeat"] = 33648] = "MirroredRepeat";
+  TextureWrap[TextureWrap["ClampToEdge"] = 33071] = "ClampToEdge";
+  TextureWrap[TextureWrap["Repeat"] = 10497] = "Repeat";
+})(TextureWrap2 || (TextureWrap2 = {}));
+
+class TextureRegion2 {
+  texture;
+  u = 0;
+  v = 0;
+  u2 = 0;
+  v2 = 0;
+  width = 0;
+  height = 0;
+  degrees = 0;
+  offsetX = 0;
+  offsetY = 0;
+  originalWidth = 0;
+  originalHeight = 0;
+}
+
+class FakeTexture2 extends Texture3 {
+  setFilters(minFilter, magFilter) {}
+  setWraps(uWrap, vWrap) {}
+  dispose() {}
+}
+
+// node_modules/spine-webgl-4.3/node_modules/@esotericsoftware/spine-core/dist/TextureAtlas.js
+class TextureAtlas3 {
+  pages = [];
+  regions = [];
+  constructor(atlasText) {
+    const reader = new TextureAtlasReader2(atlasText);
+    const entry = new Array(4);
+    const pageFields = {};
+    pageFields.size = (page) => {
+      page.width = parseInt(entry[1]);
+      page.height = parseInt(entry[2]);
+    };
+    pageFields.format = () => {};
+    pageFields.filter = (page) => {
+      page.minFilter = Utils3.enumValue(TextureFilter2, entry[1]);
+      page.magFilter = Utils3.enumValue(TextureFilter2, entry[2]);
+    };
+    pageFields.repeat = (page) => {
+      if (entry[1].indexOf("x") !== -1)
+        page.uWrap = TextureWrap2.Repeat;
+      if (entry[1].indexOf("y") !== -1)
+        page.vWrap = TextureWrap2.Repeat;
+    };
+    pageFields.pma = (page) => {
+      page.pma = entry[1] === "true";
+    };
+    var regionFields = {};
+    regionFields.xy = (region) => {
+      region.x = parseInt(entry[1]);
+      region.y = parseInt(entry[2]);
+    };
+    regionFields.size = (region) => {
+      region.width = parseInt(entry[1]);
+      region.height = parseInt(entry[2]);
+    };
+    regionFields.bounds = (region) => {
+      region.x = parseInt(entry[1]);
+      region.y = parseInt(entry[2]);
+      region.width = parseInt(entry[3]);
+      region.height = parseInt(entry[4]);
+    };
+    regionFields.offset = (region) => {
+      region.offsetX = parseInt(entry[1]);
+      region.offsetY = parseInt(entry[2]);
+    };
+    regionFields.orig = (region) => {
+      region.originalWidth = parseInt(entry[1]);
+      region.originalHeight = parseInt(entry[2]);
+    };
+    regionFields.offsets = (region) => {
+      region.offsetX = parseInt(entry[1]);
+      region.offsetY = parseInt(entry[2]);
+      region.originalWidth = parseInt(entry[3]);
+      region.originalHeight = parseInt(entry[4]);
+    };
+    regionFields.rotate = (region) => {
+      const value = entry[1];
+      if (value === "true")
+        region.degrees = 90;
+      else if (value !== "false")
+        region.degrees = parseInt(value);
+    };
+    regionFields.index = (region) => {
+      region.index = parseInt(entry[1]);
+    };
+    let line = reader.readLine();
+    while (line && line.trim().length === 0)
+      line = reader.readLine();
+    while (true) {
+      if (!line || line.trim().length === 0)
+        break;
+      if (reader.readEntry(entry, line) === 0)
+        break;
+      line = reader.readLine();
+    }
+    let page = null;
+    let names = null;
+    let values = null;
+    while (true) {
+      if (line === null)
+        break;
+      if (line.trim().length === 0) {
+        page = null;
+        line = reader.readLine();
+      } else if (!page) {
+        page = new TextureAtlasPage2(line.trim());
+        while (true) {
+          if (reader.readEntry(entry, line = reader.readLine()) === 0)
+            break;
+          const field = pageFields[entry[0]];
+          if (field)
+            field(page);
+        }
+        this.pages.push(page);
+      } else {
+        const region = new TextureAtlasRegion2(page, line);
+        while (true) {
+          const count = reader.readEntry(entry, line = reader.readLine());
+          if (count === 0)
+            break;
+          const field = regionFields[entry[0]];
+          if (field)
+            field(region);
+          else {
+            if (!names)
+              names = [];
+            if (!values)
+              values = [];
+            names.push(entry[0]);
+            const entryValues = [];
+            for (let i = 0;i < count; i++)
+              entryValues.push(parseInt(entry[i + 1]));
+            values.push(entryValues);
+          }
+        }
+        if (region.originalWidth === 0 && region.originalHeight === 0) {
+          region.originalWidth = region.width;
+          region.originalHeight = region.height;
+        }
+        if (names && names.length > 0 && values && values.length > 0) {
+          region.names = names;
+          region.values = values;
+          names = null;
+          values = null;
+        }
+        region.u = region.x / page.width;
+        region.v = region.y / page.height;
+        if (region.degrees === 90) {
+          region.u2 = (region.x + region.height) / page.width;
+          region.v2 = (region.y + region.width) / page.height;
+        } else {
+          region.u2 = (region.x + region.width) / page.width;
+          region.v2 = (region.y + region.height) / page.height;
+        }
+        this.regions.push(region);
+      }
+    }
+  }
+  findRegion(name) {
+    for (let i = 0;i < this.regions.length; i++) {
+      if (this.regions[i].name === name) {
+        return this.regions[i];
+      }
+    }
+    return null;
+  }
+  setTextures(assetManager, pathPrefix = "") {
+    for (const page of this.pages)
+      page.setTexture(assetManager.get(pathPrefix + page.name));
+  }
+  dispose() {
+    for (let i = 0;i < this.pages.length; i++) {
+      this.pages[i].texture?.dispose();
+    }
+  }
+}
+
+class TextureAtlasReader2 {
+  lines;
+  index = 0;
+  constructor(text) {
+    this.lines = text.split(/\r\n|\r|\n/);
+  }
+  readLine() {
+    if (this.index >= this.lines.length)
+      return null;
+    return this.lines[this.index++];
+  }
+  readEntry(entry, line) {
+    if (!line)
+      return 0;
+    line = line.trim();
+    if (line.length === 0)
+      return 0;
+    const colon = line.indexOf(":");
+    if (colon === -1)
+      return 0;
+    entry[0] = line.substr(0, colon).trim();
+    for (let i = 1, lastMatch = colon + 1;; i++) {
+      const comma = line.indexOf(",", lastMatch);
+      if (comma === -1) {
+        entry[i] = line.substr(lastMatch).trim();
+        return i;
+      }
+      entry[i] = line.substr(lastMatch, comma - lastMatch).trim();
+      lastMatch = comma + 1;
+      if (i === 4)
+        return 4;
+    }
+  }
+}
+
+class TextureAtlasPage2 {
+  name;
+  minFilter = TextureFilter2.Nearest;
+  magFilter = TextureFilter2.Nearest;
+  uWrap = TextureWrap2.ClampToEdge;
+  vWrap = TextureWrap2.ClampToEdge;
+  texture = null;
+  width = 0;
+  height = 0;
+  pma = false;
+  regions = [];
+  constructor(name) {
+    this.name = name;
+  }
+  setTexture(texture) {
+    this.texture = texture;
+    texture.setFilters(this.minFilter, this.magFilter);
+    texture.setWraps(this.uWrap, this.vWrap);
+    for (const region of this.regions)
+      region.texture = texture;
+  }
+}
+
+class TextureAtlasRegion2 extends TextureRegion2 {
+  page;
+  name;
+  x = 0;
+  y = 0;
+  offsetX = 0;
+  offsetY = 0;
+  originalWidth = 0;
+  originalHeight = 0;
+  index = 0;
+  degrees = 0;
+  names = null;
+  values = null;
+  constructor(page, name) {
+    super();
+    this.page = page;
+    this.name = name;
+    page.regions.push(this);
+  }
+}
+
+// node_modules/spine-webgl-4.3/node_modules/@esotericsoftware/spine-core/dist/attachments/Attachment.js
+class Attachment3 {
+  static empty = [];
+  name;
+  timelineAttachment;
+  timelineSlots = Attachment3.empty;
+  constructor(name) {
+    if (!name)
+      throw new Error("name cannot be null.");
+    this.name = name;
+    this.timelineAttachment = this;
+  }
+  isTimelineActive(slots, slotIndex, appliedPose) {
+    let slot = slots[slotIndex];
+    if (slot.bone.isActive()) {
+      const other = (appliedPose ? slot.getAppliedPose() : slot.getPose()).getAttachment();
+      if (other != null && other.timelineAttachment === this)
+        return true;
+    }
+    for (let i = 0, n = this.timelineSlots.length;i < n; i++) {
+      slot = slots[this.timelineSlots[i]];
+      if (!slot.bone.isActive())
+        continue;
+      const other = (appliedPose ? slot.getAppliedPose() : slot.getPose()).getAttachment();
+      if (other != null && other.timelineAttachment === this)
+        return true;
+    }
+    return false;
+  }
+}
+
+class VertexAttachment2 extends Attachment3 {
+  static nextID = 0;
+  id = VertexAttachment2.nextID++;
+  bones = null;
+  vertices = [];
+  worldVerticesLength = 0;
+  constructor(name) {
+    super(name);
+  }
+  computeWorldVertices(skeleton, slot, start, count, worldVertices, offset, stride) {
+    count = offset + (count >> 1) * stride;
+    const deformArray = slot.appliedPose.deform;
+    let vertices = this.vertices;
+    const bones = this.bones;
+    if (!bones) {
+      if (deformArray.length > 0)
+        vertices = deformArray;
+      const bone = slot.bone.appliedPose;
+      const x = bone.worldX;
+      const y = bone.worldY;
+      const { a, b, c, d } = bone;
+      for (let v = start, w = offset;w < count; v += 2, w += stride) {
+        const vx = vertices[v], vy = vertices[v + 1];
+        worldVertices[w] = vx * a + vy * b + x;
+        worldVertices[w + 1] = vx * c + vy * d + y;
+      }
+      return;
+    }
+    let v = 0, skip = 0;
+    for (let i = 0;i < start; i += 2) {
+      const n = bones[v];
+      v += n + 1;
+      skip += n;
+    }
+    const skeletonBones = skeleton.bones;
+    if (deformArray.length === 0) {
+      for (let w = offset, b = skip * 3;w < count; w += stride) {
+        let wx = 0, wy = 0;
+        let n = bones[v++];
+        n += v;
+        for (;v < n; v++, b += 3) {
+          const bone = skeletonBones[bones[v]].appliedPose;
+          const vx = vertices[b], vy = vertices[b + 1], weight = vertices[b + 2];
+          wx += (vx * bone.a + vy * bone.b + bone.worldX) * weight;
+          wy += (vx * bone.c + vy * bone.d + bone.worldY) * weight;
+        }
+        worldVertices[w] = wx;
+        worldVertices[w + 1] = wy;
+      }
+    } else {
+      const deform = deformArray;
+      for (let w = offset, b = skip * 3, f = skip << 1;w < count; w += stride) {
+        let wx = 0, wy = 0;
+        let n = bones[v++];
+        n += v;
+        for (;v < n; v++, b += 3, f += 2) {
+          const bone = skeletonBones[bones[v]].appliedPose;
+          const vx = vertices[b] + deform[f], vy = vertices[b + 1] + deform[f + 1], weight = vertices[b + 2];
+          wx += (vx * bone.a + vy * bone.b + bone.worldX) * weight;
+          wy += (vx * bone.c + vy * bone.d + bone.worldY) * weight;
+        }
+        worldVertices[w] = wx;
+        worldVertices[w + 1] = wy;
+      }
+    }
+  }
+  copyTo(attachment) {
+    if (this.bones) {
+      attachment.bones = [];
+      Utils3.arrayCopy(this.bones, 0, attachment.bones, 0, this.bones.length);
+    } else
+      attachment.bones = null;
+    if (this.vertices) {
+      attachment.vertices = Utils3.newFloatArray(this.vertices.length);
+      Utils3.arrayCopy(this.vertices, 0, attachment.vertices, 0, this.vertices.length);
+    }
+    attachment.worldVerticesLength = this.worldVerticesLength;
+    attachment.timelineAttachment = this.timelineAttachment;
+    attachment.timelineSlots = this.timelineSlots;
+  }
+}
+
+// node_modules/spine-webgl-4.3/node_modules/@esotericsoftware/spine-core/dist/attachments/MeshAttachment.js
+class MeshAttachment3 extends VertexAttachment2 {
+  sequence;
+  regionUVs = [];
+  triangles = [];
+  hullLength = 0;
+  path;
+  color = new Color2(1, 1, 1, 1);
+  sourceMesh = null;
+  edges = [];
+  width = 0;
+  height = 0;
+  tempColor = new Color2(0, 0, 0, 0);
+  constructor(name, sequence) {
+    super(name);
+    this.sequence = sequence;
+  }
+  copy() {
+    if (this.sourceMesh)
+      return this.newLinkedMesh();
+    const copy = new MeshAttachment3(this.name, this.sequence.copy());
+    copy.path = this.path;
+    copy.color.setFromColor(this.color);
+    this.copyTo(copy);
+    copy.regionUVs = [];
+    Utils3.arrayCopy(this.regionUVs, 0, copy.regionUVs, 0, this.regionUVs.length);
+    copy.triangles = [];
+    Utils3.arrayCopy(this.triangles, 0, copy.triangles, 0, this.triangles.length);
+    copy.hullLength = this.hullLength;
+    if (this.edges) {
+      copy.edges = [];
+      Utils3.arrayCopy(this.edges, 0, copy.edges, 0, this.edges.length);
+    }
+    copy.width = this.width;
+    copy.height = this.height;
+    return copy;
+  }
+  updateSequence() {
+    this.sequence.update(this);
+  }
+  getSourceMesh() {
+    return this.sourceMesh;
+  }
+  setSourceMesh(sourceMesh) {
+    this.sourceMesh = sourceMesh;
+    if (sourceMesh) {
+      this.bones = sourceMesh.bones;
+      this.vertices = sourceMesh.vertices;
+      this.worldVerticesLength = sourceMesh.worldVerticesLength;
+      this.regionUVs = sourceMesh.regionUVs;
+      this.triangles = sourceMesh.triangles;
+      this.hullLength = sourceMesh.hullLength;
+      this.worldVerticesLength = sourceMesh.worldVerticesLength;
+      this.edges = sourceMesh.edges;
+      this.width = sourceMesh.width;
+      this.height = sourceMesh.height;
+    }
+  }
+  newLinkedMesh() {
+    const copy = new MeshAttachment3(this.name, this.sequence.copy());
+    copy.timelineAttachment = this.timelineAttachment;
+    copy.path = this.path;
+    copy.color.setFromColor(this.color);
+    copy.setSourceMesh(this.sourceMesh ? this.sourceMesh : this);
+    copy.updateSequence();
+    return copy;
+  }
+  static computeUVs(region, regionUVs, uvs) {
+    if (!region)
+      throw new Error("Region not set.");
+    const n = uvs.length;
+    let { u, v } = region, width = 0, height = 0;
+    if (region instanceof TextureAtlasRegion2) {
+      const page = region.page;
+      const { width: textureWidth, height: textureHeight } = page;
+      switch (region.degrees) {
+        case 90:
+          u -= (region.originalHeight - region.offsetY - region.height) / textureWidth;
+          v -= (region.originalWidth - region.offsetX - region.width) / textureHeight;
+          width = region.originalHeight / textureWidth;
+          height = region.originalWidth / textureHeight;
+          for (let i = 0;i < n; i += 2) {
+            uvs[i] = u + regionUVs[i + 1] * width;
+            uvs[i + 1] = v + (1 - regionUVs[i]) * height;
+          }
+          return;
+        case 180:
+          u -= (region.originalWidth - region.offsetX - region.width) / textureWidth;
+          v -= region.offsetY / textureHeight;
+          width = region.originalWidth / textureWidth;
+          height = region.originalHeight / textureHeight;
+          for (let i = 0;i < n; i += 2) {
+            uvs[i] = u + (1 - regionUVs[i]) * width;
+            uvs[i + 1] = v + (1 - regionUVs[i + 1]) * height;
+          }
+          return;
+        case 270:
+          u -= region.offsetY / textureWidth;
+          v -= region.offsetX / textureHeight;
+          width = region.originalHeight / textureWidth;
+          height = region.originalWidth / textureHeight;
+          for (let i = 0;i < n; i += 2) {
+            uvs[i] = u + (1 - regionUVs[i + 1]) * width;
+            uvs[i + 1] = v + regionUVs[i] * height;
+          }
+          return;
+        default:
+          u -= region.offsetX / textureWidth;
+          v -= (region.originalHeight - region.offsetY - region.height) / textureHeight;
+          width = region.originalWidth / textureWidth;
+          height = region.originalHeight / textureHeight;
+      }
+    } else if (!region) {
+      u = v = 0;
+      width = height = 1;
+    } else {
+      width = region.u2 - u;
+      height = region.v2 - v;
+    }
+    for (let i = 0;i < n; i += 2) {
+      uvs[i] = u + regionUVs[i] * width;
+      uvs[i + 1] = v + regionUVs[i + 1] * height;
+    }
+  }
+}
+
+// node_modules/spine-webgl-4.3/node_modules/@esotericsoftware/spine-core/dist/attachments/RegionAttachment.js
+class RegionAttachment3 extends Attachment3 {
+  sequence;
+  x = 0;
+  y = 0;
+  scaleX = 1;
+  scaleY = 1;
+  rotation = 0;
+  width = 0;
+  height = 0;
+  path;
+  color = new Color2(1, 1, 1, 1);
+  tempColor = new Color2(1, 1, 1, 1);
+  constructor(name, sequence) {
+    super(name);
+    this.sequence = sequence;
+  }
+  copy() {
+    const copy = new RegionAttachment3(this.name, this.sequence.copy());
+    copy.path = this.path;
+    copy.x = this.x;
+    copy.y = this.y;
+    copy.scaleX = this.scaleX;
+    copy.scaleY = this.scaleY;
+    copy.rotation = this.rotation;
+    copy.width = this.width;
+    copy.height = this.height;
+    copy.color.setFromColor(this.color);
+    return copy;
+  }
+  computeWorldVertices(slot, vertexOffsets, worldVertices, offset, stride) {
+    const bone = slot.bone.appliedPose;
+    const { worldX: x, worldY: y } = bone;
+    const { a, b, c, d } = bone;
+    let offsetX = vertexOffsets[0];
+    let offsetY = vertexOffsets[1];
+    worldVertices[offset] = offsetX * a + offsetY * b + x;
+    worldVertices[offset + 1] = offsetX * c + offsetY * d + y;
+    offset += stride;
+    offsetX = vertexOffsets[2];
+    offsetY = vertexOffsets[3];
+    worldVertices[offset] = offsetX * a + offsetY * b + x;
+    worldVertices[offset + 1] = offsetX * c + offsetY * d + y;
+    offset += stride;
+    offsetX = vertexOffsets[4];
+    offsetY = vertexOffsets[5];
+    worldVertices[offset] = offsetX * a + offsetY * b + x;
+    worldVertices[offset + 1] = offsetX * c + offsetY * d + y;
+    offset += stride;
+    offsetX = vertexOffsets[6];
+    offsetY = vertexOffsets[7];
+    worldVertices[offset] = offsetX * a + offsetY * b + x;
+    worldVertices[offset + 1] = offsetX * c + offsetY * d + y;
+  }
+  getOffsets(pose) {
+    return this.sequence.offsets[this.sequence.resolveIndex(pose)];
+  }
+  updateSequence() {
+    this.sequence.update(this);
+  }
+  static computeUVs(region, x, y, scaleX, scaleY, rotation, width, height, offset, uvs) {
+    if (!region)
+      throw new Error("Region not set.");
+    const regionScaleX = width / region.originalWidth * scaleX;
+    const regionScaleY = height / region.originalHeight * scaleY;
+    const localX = -width / 2 * scaleX + region.offsetX * regionScaleX;
+    const localY = -height / 2 * scaleY + region.offsetY * regionScaleY;
+    const localX2 = localX + region.width * regionScaleX;
+    const localY2 = localY + region.height * regionScaleY;
+    const radians = rotation * MathUtils2.degRad;
+    const cos = Math.cos(radians);
+    const sin = Math.sin(radians);
+    const localXCos = localX * cos + x;
+    const localXSin = localX * sin;
+    const localYCos = localY * cos + y;
+    const localYSin = localY * sin;
+    const localX2Cos = localX2 * cos + x;
+    const localX2Sin = localX2 * sin;
+    const localY2Cos = localY2 * cos + y;
+    const localY2Sin = localY2 * sin;
+    offset[0] = localXCos - localYSin;
+    offset[1] = localYCos + localXSin;
+    offset[2] = localXCos - localY2Sin;
+    offset[3] = localY2Cos + localXSin;
+    offset[4] = localX2Cos - localY2Sin;
+    offset[5] = localY2Cos + localX2Sin;
+    offset[6] = localX2Cos - localYSin;
+    offset[7] = localYCos + localX2Sin;
+    if (region == null) {
+      uvs[0] = 0;
+      uvs[1] = 0;
+      uvs[2] = 0;
+      uvs[3] = 1;
+      uvs[4] = 1;
+      uvs[5] = 1;
+      uvs[6] = 1;
+      uvs[7] = 0;
+    } else {
+      uvs[1] = region.v2;
+      uvs[2] = region.u;
+      uvs[5] = region.v;
+      uvs[6] = region.u2;
+      if (region.degrees === 90) {
+        uvs[0] = region.u2;
+        uvs[3] = region.v2;
+        uvs[4] = region.u;
+        uvs[7] = region.v;
+      } else {
+        uvs[0] = region.u;
+        uvs[3] = region.v;
+        uvs[4] = region.u2;
+        uvs[7] = region.v2;
+      }
+    }
+  }
+  static X1 = 0;
+  static Y1 = 1;
+  static C1R = 2;
+  static C1G = 3;
+  static C1B = 4;
+  static C1A = 5;
+  static U1 = 6;
+  static V1 = 7;
+  static X2 = 8;
+  static Y2 = 9;
+  static C2R = 10;
+  static C2G = 11;
+  static C2B = 12;
+  static C2A = 13;
+  static U2 = 14;
+  static V2 = 15;
+  static X3 = 16;
+  static Y3 = 17;
+  static C3R = 18;
+  static C3G = 19;
+  static C3B = 20;
+  static C3A = 21;
+  static U3 = 22;
+  static V3 = 23;
+  static X4 = 24;
+  static Y4 = 25;
+  static C4R = 26;
+  static C4G = 27;
+  static C4B = 28;
+  static C4A = 29;
+  static U4 = 30;
+  static V4 = 31;
+}
+
+// node_modules/spine-webgl-4.3/node_modules/@esotericsoftware/spine-core/dist/attachments/Sequence.js
+class Sequence2 {
+  static _nextID = 0;
+  id = Sequence2.nextID();
+  regions;
+  pathSuffix;
+  uvs;
+  offsets;
+  start = 0;
+  digits = 0;
+  setupIndex = 0;
+  constructor(count, pathSuffix) {
+    this.regions = new Array(count);
+    this.pathSuffix = pathSuffix;
+  }
+  copy() {
+    const regionCount = this.regions.length;
+    const copy = new Sequence2(regionCount, this.pathSuffix);
+    Utils3.arrayCopy(this.regions, 0, copy.regions, 0, regionCount);
+    copy.start = this.start;
+    copy.digits = this.digits;
+    copy.setupIndex = this.setupIndex;
+    if (this.uvs != null) {
+      const length = this.uvs[0].length;
+      copy.uvs = [];
+      for (let i = 0;i < regionCount; i++) {
+        copy.uvs[i] = Utils3.newFloatArray(length);
+        Utils3.arrayCopy(this.uvs[i], 0, copy.uvs[i], 0, length);
+      }
+    }
+    if (this.offsets != null) {
+      copy.offsets = [];
+      for (let i = 0;i < regionCount; i++) {
+        copy.offsets[i] = [];
+        Utils3.arrayCopy(this.offsets[i], 0, copy.offsets[i], 0, 8);
+      }
+    }
+    return copy;
+  }
+  update(attachment) {
+    const regionCount = this.regions.length;
+    if (attachment instanceof RegionAttachment3) {
+      this.uvs = [];
+      this.offsets = [];
+      for (let i = 0;i < regionCount; i++) {
+        this.uvs[i] = Utils3.newFloatArray(8);
+        this.offsets[i] = [];
+        RegionAttachment3.computeUVs(this.regions[i], attachment.x, attachment.y, attachment.scaleX, attachment.scaleY, attachment.rotation, attachment.width, attachment.height, this.offsets[i], this.uvs[i]);
+      }
+    } else if (attachment instanceof MeshAttachment3) {
+      const regionUVs = attachment.regionUVs;
+      this.uvs = [];
+      this.offsets = undefined;
+      for (let i = 0;i < regionCount; i++) {
+        this.uvs[i] = Utils3.newFloatArray(regionUVs.length);
+        MeshAttachment3.computeUVs(this.regions[i], regionUVs, this.uvs[i]);
+      }
+    }
+  }
+  resolveIndex(pose) {
+    let index = pose.sequenceIndex;
+    if (index === -1)
+      index = this.setupIndex;
+    if (index >= this.regions.length)
+      index = this.regions.length - 1;
+    return index;
+  }
+  getUVs(index) {
+    return this.uvs[index];
+  }
+  hasPathSuffix() {
+    return this.pathSuffix;
+  }
+  getPath(basePath, index) {
+    if (!this.pathSuffix)
+      return basePath;
+    let result = basePath;
+    const frame = (this.start + index).toString();
+    for (let i = this.digits - frame.length;i > 0; i--)
+      result += "0";
+    result += frame;
+    return result;
+  }
+  static nextID() {
+    return Sequence2._nextID++;
+  }
+}
+var SequenceMode2;
+(function(SequenceMode) {
+  SequenceMode[SequenceMode["hold"] = 0] = "hold";
+  SequenceMode[SequenceMode["once"] = 1] = "once";
+  SequenceMode[SequenceMode["loop"] = 2] = "loop";
+  SequenceMode[SequenceMode["pingpong"] = 3] = "pingpong";
+  SequenceMode[SequenceMode["onceReverse"] = 4] = "onceReverse";
+  SequenceMode[SequenceMode["loopReverse"] = 5] = "loopReverse";
+  SequenceMode[SequenceMode["pingpongReverse"] = 6] = "pingpongReverse";
+})(SequenceMode2 || (SequenceMode2 = {}));
+var SequenceModeValues2 = [
+  SequenceMode2.hold,
+  SequenceMode2.once,
+  SequenceMode2.loop,
+  SequenceMode2.pingpong,
+  SequenceMode2.onceReverse,
+  SequenceMode2.loopReverse,
+  SequenceMode2.pingpongReverse
+];
+
+// node_modules/spine-webgl-4.3/node_modules/@esotericsoftware/spine-core/dist/Animation.js
+class Animation3 {
+  name;
+  timelines = [];
+  timelineIds;
+  bones;
+  color = new Color2(1, 1, 1, 1);
+  duration;
+  constructor(name, timelines, duration) {
+    if (!name)
+      throw new Error("name cannot be null.");
+    this.name = name;
+    this.duration = duration;
+    this.timelineIds = new StringSet2;
+    this.bones = [];
+    this.setTimelines(timelines);
+  }
+  setTimelines(timelines) {
+    if (!timelines)
+      throw new Error("timelines cannot be null.");
+    this.timelines = timelines;
+    const n = timelines.length;
+    this.timelineIds.clear();
+    this.bones.length = 0;
+    const boneSet = new Set;
+    const items = timelines;
+    for (let i = 0;i < n; i++) {
+      const timeline = items[i];
+      this.timelineIds.addAll(timeline.propertyIds);
+      if (isBoneTimeline(timeline) && boneSet.add(timeline.boneIndex))
+        this.bones.push(timeline.boneIndex);
+    }
+  }
+  hasTimeline(ids) {
+    for (let i = 0;i < ids.length; i++)
+      if (this.timelineIds.contains(ids[i]))
+        return true;
+    return false;
+  }
+  apply(skeleton, lastTime, time, loop, events, alpha, from, add, out, appliedPose) {
+    if (!skeleton)
+      throw new Error("skeleton cannot be null.");
+    if (loop && this.duration !== 0) {
+      time %= this.duration;
+      if (lastTime > 0)
+        lastTime %= this.duration;
+    }
+    const timelines = this.timelines;
+    for (let i = 0, n = timelines.length;i < n; i++)
+      timelines[i].apply(skeleton, lastTime, time, events, alpha, from, add, out, appliedPose);
+  }
+}
+var MixFrom;
+(function(MixFrom) {
+  MixFrom[MixFrom["current"] = 0] = "current";
+  MixFrom[MixFrom["setup"] = 1] = "setup";
+  MixFrom[MixFrom["first"] = 2] = "first";
+})(MixFrom || (MixFrom = {}));
+var Property2;
+(function(Property) {
+  Property[Property["rotate"] = 0] = "rotate";
+  Property[Property["x"] = 1] = "x";
+  Property[Property["y"] = 2] = "y";
+  Property[Property["scaleX"] = 3] = "scaleX";
+  Property[Property["scaleY"] = 4] = "scaleY";
+  Property[Property["shearX"] = 5] = "shearX";
+  Property[Property["shearY"] = 6] = "shearY";
+  Property[Property["inherit"] = 7] = "inherit";
+  Property[Property["rgb"] = 8] = "rgb";
+  Property[Property["alpha"] = 9] = "alpha";
+  Property[Property["rgb2"] = 10] = "rgb2";
+  Property[Property["attachment"] = 11] = "attachment";
+  Property[Property["deform"] = 12] = "deform";
+  Property[Property["event"] = 13] = "event";
+  Property[Property["drawOrder"] = 14] = "drawOrder";
+  Property[Property["drawOrderFolder"] = 15] = "drawOrderFolder";
+  Property[Property["ikConstraint"] = 16] = "ikConstraint";
+  Property[Property["transformConstraint"] = 17] = "transformConstraint";
+  Property[Property["pathConstraintPosition"] = 18] = "pathConstraintPosition";
+  Property[Property["pathConstraintSpacing"] = 19] = "pathConstraintSpacing";
+  Property[Property["pathConstraintMix"] = 20] = "pathConstraintMix";
+  Property[Property["physicsConstraintInertia"] = 21] = "physicsConstraintInertia";
+  Property[Property["physicsConstraintStrength"] = 22] = "physicsConstraintStrength";
+  Property[Property["physicsConstraintDamping"] = 23] = "physicsConstraintDamping";
+  Property[Property["physicsConstraintMass"] = 24] = "physicsConstraintMass";
+  Property[Property["physicsConstraintWind"] = 25] = "physicsConstraintWind";
+  Property[Property["physicsConstraintGravity"] = 26] = "physicsConstraintGravity";
+  Property[Property["physicsConstraintMix"] = 27] = "physicsConstraintMix";
+  Property[Property["physicsConstraintReset"] = 28] = "physicsConstraintReset";
+  Property[Property["sequence"] = 29] = "sequence";
+  Property[Property["sliderTime"] = 30] = "sliderTime";
+  Property[Property["sliderMix"] = 31] = "sliderMix";
+})(Property2 || (Property2 = {}));
+
+class Timeline2 {
+  propertyIds;
+  frames;
+  additive = false;
+  instant = false;
+  constructor(frameCount, ...propertyIds) {
+    this.propertyIds = propertyIds;
+    this.frames = Utils3.newFloatArray(frameCount * this.getFrameEntries());
+  }
+  getPropertyIds() {
+    return this.propertyIds;
+  }
+  getFrameEntries() {
+    return 1;
+  }
+  getFrameCount() {
+    return this.frames.length / this.getFrameEntries();
+  }
+  getDuration() {
+    return this.frames[this.frames.length - this.getFrameEntries()];
+  }
+  static search(frames, time, step = 1) {
+    const n = frames.length;
+    for (let i = step;i < n; i += step)
+      if (frames[i] > time)
+        return i - step;
+    return n - step;
+  }
+}
+function isSlotTimeline(obj) {
+  return typeof obj === "object" && obj !== null && typeof obj.slotIndex === "number";
+}
+
+class CurveTimeline3 extends Timeline2 {
+  curves;
+  constructor(frameCount, bezierCount, ...propertyIds) {
+    super(frameCount, ...propertyIds);
+    this.curves = Utils3.newFloatArray(frameCount + bezierCount * 18);
+    this.curves[frameCount - 1] = 1;
+  }
+  setLinear(frame) {
+    this.curves[frame] = 0;
+  }
+  setStepped(frame) {
+    this.curves[frame] = 1;
+  }
+  shrink(bezierCount) {
+    const size = this.getFrameCount() + bezierCount * 18;
+    if (this.curves.length > size) {
+      const newCurves = Utils3.newFloatArray(size);
+      Utils3.arrayCopy(this.curves, 0, newCurves, 0, size);
+      this.curves = newCurves;
+    }
+  }
+  setBezier(bezier, frame, value, time1, value1, cx1, cy1, cx2, cy2, time2, value2) {
+    const curves = this.curves;
+    let i = this.getFrameCount() + bezier * 18;
+    if (value === 0)
+      curves[frame] = 2 + i;
+    const tmpx = (time1 - cx1 * 2 + cx2) * 0.03, tmpy = (value1 - cy1 * 2 + cy2) * 0.03;
+    const dddx = ((cx1 - cx2) * 3 - time1 + time2) * 0.006, dddy = ((cy1 - cy2) * 3 - value1 + value2) * 0.006;
+    let ddx = tmpx * 2 + dddx, ddy = tmpy * 2 + dddy;
+    let dx = (cx1 - time1) * 0.3 + tmpx + dddx * 0.16666667, dy = (cy1 - value1) * 0.3 + tmpy + dddy * 0.16666667;
+    let x = time1 + dx, y = value1 + dy;
+    for (let n = i + 18;i < n; i += 2) {
+      curves[i] = x;
+      curves[i + 1] = y;
+      dx += ddx;
+      dy += ddy;
+      ddx += dddx;
+      ddy += dddy;
+      x += dx;
+      y += dy;
+    }
+  }
+  getBezierValue(time, frameIndex, valueOffset, i) {
+    const curves = this.curves;
+    if (curves[i] > time) {
+      const x = this.frames[frameIndex], y = this.frames[frameIndex + valueOffset];
+      return y + (time - x) / (curves[i] - x) * (curves[i + 1] - y);
+    }
+    const n = i + 18;
+    for (i += 2;i < n; i += 2) {
+      if (curves[i] >= time) {
+        const x = curves[i - 2], y = curves[i - 1];
+        return y + (time - x) / (curves[i] - x) * (curves[i + 1] - y);
+      }
+    }
+    frameIndex += this.getFrameEntries();
+    const x = curves[n - 2], y = curves[n - 1];
+    return y + (time - x) / (this.frames[frameIndex] - x) * (this.frames[frameIndex + valueOffset] - y);
+  }
+}
+
+class CurveTimeline12 extends CurveTimeline3 {
+  constructor(frameCount, bezierCount, propertyId) {
+    super(frameCount, bezierCount, propertyId);
+  }
+  getFrameEntries() {
+    return 2;
+  }
+  setFrame(frame, time, value) {
+    frame <<= 1;
+    this.frames[frame] = time;
+    this.frames[frame + 1] = value;
+  }
+  getCurveValue(time) {
+    const frames = this.frames;
+    let i = frames.length - 2;
+    for (let ii = 2;ii <= i; ii += 2) {
+      if (frames[ii] > time) {
+        i = ii - 2;
+        break;
+      }
+    }
+    const curveType = this.curves[i >> 1];
+    switch (curveType) {
+      case 0: {
+        const before = frames[i], value = frames[i + 1];
+        return value + (time - before) / (frames[i + 2] - before) * (frames[i + 2 + 1] - value);
+      }
+      case 1:
+        return frames[i + 1];
+    }
+    return this.getBezierValue(time, i, 1, curveType - 2);
+  }
+  getRelativeValue(time, alpha, from, add, current, setup) {
+    if (time < this.frames[0])
+      return CurveTimeline12.beforeFirstKey(from, alpha, current, setup);
+    const value = this.getCurveValue(time);
+    return from === MixFrom.setup ? setup + value * alpha : current + (add ? value : value + setup - current) * alpha;
+  }
+  getAbsoluteValue(time, alpha, from, add, current, setup, value) {
+    if (value === undefined)
+      return this.getAbsoluteValue1(time, alpha, from, add, current, setup);
+    else
+      return this.getAbsoluteValue2(time, alpha, from, add, current, setup, value);
+  }
+  getAbsoluteValue1(time, alpha, from, add, current, setup) {
+    if (time < this.frames[0])
+      return CurveTimeline12.beforeFirstKey(from, alpha, current, setup);
+    const value = this.getCurveValue(time);
+    return from === MixFrom.setup ? setup + (add ? value : value - setup) * alpha : current + (add ? value : value - current) * alpha;
+  }
+  getAbsoluteValue2(time, alpha, from, add, current, setup, value) {
+    if (time < this.frames[0])
+      return CurveTimeline12.beforeFirstKey(from, alpha, current, setup);
+    return from === MixFrom.setup ? setup + (add ? value : value - setup) * alpha : current + (add ? value : value - current) * alpha;
+  }
+  getScaleValue(time, alpha, from, add, out, current, setup) {
+    if (time < this.frames[0])
+      return CurveTimeline12.beforeFirstKey(from, alpha, current, setup);
+    const value = this.getCurveValue(time) * setup;
+    if (alpha === 1 && !add)
+      return value;
+    let base = from === MixFrom.setup ? setup : current;
+    if (add)
+      return base + (value - setup) * alpha;
+    if (out)
+      return base + (Math.abs(value) * Math.sign(base) - base) * alpha;
+    base = Math.abs(base) * Math.sign(value);
+    return base + (value - base) * alpha;
+  }
+  static beforeFirstKey(from, alpha, current, setup) {
+    switch (from) {
+      case MixFrom.setup:
+        return setup;
+      case MixFrom.first:
+        return current + (setup - current) * alpha;
+      case MixFrom.current:
+        return current;
+    }
+  }
+}
+function isBoneTimeline(obj) {
+  return typeof obj === "object" && obj !== null && typeof obj.boneIndex === "number";
+}
+
+class BoneTimeline1 extends CurveTimeline12 {
+  boneIndex;
+  constructor(frameCount, bezierCount, boneIndex, property) {
+    super(frameCount, bezierCount, `${property}|${boneIndex}`);
+    this.boneIndex = boneIndex;
+    this.additive = true;
+  }
+  apply(skeleton, lastTime, time, events, alpha, from, add, out, appliedPose) {
+    const bone = skeleton.bones[this.boneIndex];
+    if (bone.active)
+      this.apply1(appliedPose ? bone.appliedPose : bone.pose, bone.data.setupPose, time, alpha, from, add, out);
+  }
+}
+
+class BoneTimeline2 extends CurveTimeline3 {
+  boneIndex;
+  constructor(frameCount, bezierCount, boneIndex, property1, property2) {
+    super(frameCount, bezierCount, `${property1}|${boneIndex}`, `${property2}|${boneIndex}`);
+    this.boneIndex = boneIndex;
+    this.additive = true;
+  }
+  getFrameEntries() {
+    return 3;
+  }
+  setFrame(frame, time, value1, value2) {
+    frame *= 3;
+    this.frames[frame] = time;
+    this.frames[frame + 1] = value1;
+    this.frames[frame + 2] = value2;
+  }
+  apply(skeleton, lastTime, time, events, alpha, from, add, out, appliedPose) {
+    const bone = skeleton.bones[this.boneIndex];
+    if (bone.active)
+      this.apply1(appliedPose ? bone.appliedPose : bone.pose, bone.data.setupPose, time, alpha, from, add, out);
+  }
+}
+
+class RotateTimeline2 extends BoneTimeline1 {
+  constructor(frameCount, bezierCount, boneIndex) {
+    super(frameCount, bezierCount, boneIndex, Property2.rotate);
+  }
+  apply1(pose, setup, time, alpha, from, add, out) {
+    pose.rotation = this.getRelativeValue(time, alpha, from, add, pose.rotation, setup.rotation);
+  }
+}
+
+class TranslateTimeline2 extends BoneTimeline2 {
+  constructor(frameCount, bezierCount, boneIndex) {
+    super(frameCount, bezierCount, boneIndex, Property2.x, Property2.y);
+  }
+  apply1(pose, setup, time, alpha, from, add, out) {
+    const frames = this.frames;
+    if (time < frames[0]) {
+      switch (from) {
+        case MixFrom.setup:
+          pose.x = setup.x;
+          pose.y = setup.y;
+          break;
+        case MixFrom.first:
+          pose.x += (setup.x - pose.x) * alpha;
+          pose.y += (setup.y - pose.y) * alpha;
+          break;
+      }
+      return;
+    }
+    let x = 0, y = 0;
+    const i = Timeline2.search(frames, time, 3);
+    const curveType = this.curves[i / 3];
+    switch (curveType) {
+      case 0: {
+        const before = frames[i];
+        x = frames[i + 1];
+        y = frames[i + 2];
+        const t = (time - before) / (frames[i + 3] - before);
+        x += (frames[i + 3 + 1] - x) * t;
+        y += (frames[i + 3 + 2] - y) * t;
+        break;
+      }
+      case 1:
+        x = frames[i + 1];
+        y = frames[i + 2];
+        break;
+      default:
+        x = this.getBezierValue(time, i, 1, curveType - 2);
+        y = this.getBezierValue(time, i, 2, curveType + 18 - 2);
+    }
+    if (from === MixFrom.setup) {
+      pose.x = setup.x + x * alpha;
+      pose.y = setup.y + y * alpha;
+    } else if (add) {
+      pose.x += x * alpha;
+      pose.y += y * alpha;
+    } else {
+      pose.x += (setup.x + x - pose.x) * alpha;
+      pose.y += (setup.y + y - pose.y) * alpha;
+    }
+  }
+}
+
+class TranslateXTimeline2 extends BoneTimeline1 {
+  constructor(frameCount, bezierCount, boneIndex) {
+    super(frameCount, bezierCount, boneIndex, Property2.x);
+  }
+  apply1(pose, setup, time, alpha, from, add, out) {
+    pose.x = this.getRelativeValue(time, alpha, from, add, pose.x, setup.x);
+  }
+}
+
+class TranslateYTimeline2 extends BoneTimeline1 {
+  constructor(frameCount, bezierCount, boneIndex) {
+    super(frameCount, bezierCount, boneIndex, Property2.y);
+  }
+  apply1(pose, setup, time, alpha, from, add, out) {
+    pose.y = this.getRelativeValue(time, alpha, from, add, pose.y, setup.y);
+  }
+}
+
+class ScaleTimeline2 extends BoneTimeline2 {
+  constructor(frameCount, bezierCount, boneIndex) {
+    super(frameCount, bezierCount, boneIndex, Property2.scaleX, Property2.scaleY);
+  }
+  apply1(pose, setup, time, alpha, from, add, out) {
+    const frames = this.frames;
+    if (time < frames[0]) {
+      switch (from) {
+        case MixFrom.setup:
+          pose.scaleX = setup.scaleX;
+          pose.scaleY = setup.scaleY;
+          break;
+        case MixFrom.first:
+          pose.scaleX += (setup.scaleX - pose.scaleX) * alpha;
+          pose.scaleY += (setup.scaleY - pose.scaleY) * alpha;
+          break;
+      }
+      return;
+    }
+    let x, y;
+    const i = Timeline2.search(frames, time, 3);
+    const curveType = this.curves[i / 3];
+    switch (curveType) {
+      case 0: {
+        const before = frames[i];
+        x = frames[i + 1];
+        y = frames[i + 2];
+        const t = (time - before) / (frames[i + 3] - before);
+        x += (frames[i + 3 + 1] - x) * t;
+        y += (frames[i + 3 + 2] - y) * t;
+        break;
+      }
+      case 1:
+        x = frames[i + 1];
+        y = frames[i + 2];
+        break;
+      default:
+        x = this.getBezierValue(time, i, 1, curveType - 2);
+        y = this.getBezierValue(time, i, 2, curveType + 18 - 2);
+    }
+    x *= setup.scaleX;
+    y *= setup.scaleY;
+    if (alpha === 1 && !add) {
+      pose.scaleX = x;
+      pose.scaleY = y;
+    } else {
+      let bx = 0, by = 0;
+      if (from === MixFrom.setup) {
+        bx = setup.scaleX;
+        by = setup.scaleY;
+      } else {
+        bx = pose.scaleX;
+        by = pose.scaleY;
+      }
+      if (add) {
+        pose.scaleX = bx + (x - setup.scaleX) * alpha;
+        pose.scaleY = by + (y - setup.scaleY) * alpha;
+      } else if (out) {
+        pose.scaleX = bx + (Math.abs(x) * Math.sign(bx) - bx) * alpha;
+        pose.scaleY = by + (Math.abs(y) * Math.sign(by) - by) * alpha;
+      } else {
+        bx = Math.abs(bx) * Math.sign(x);
+        by = Math.abs(by) * Math.sign(y);
+        pose.scaleX = bx + (x - bx) * alpha;
+        pose.scaleY = by + (y - by) * alpha;
+      }
+    }
+  }
+}
+
+class ScaleXTimeline2 extends BoneTimeline1 {
+  constructor(frameCount, bezierCount, boneIndex) {
+    super(frameCount, bezierCount, boneIndex, Property2.scaleX);
+  }
+  apply1(pose, setup, time, alpha, from, add, out) {
+    pose.scaleX = this.getScaleValue(time, alpha, from, add, out, pose.scaleX, setup.scaleX);
+  }
+}
+
+class ScaleYTimeline2 extends BoneTimeline1 {
+  constructor(frameCount, bezierCount, boneIndex) {
+    super(frameCount, bezierCount, boneIndex, Property2.scaleY);
+  }
+  apply1(pose, setup, time, alpha, from, add, out) {
+    pose.scaleY = this.getScaleValue(time, alpha, from, add, out, pose.scaleY, setup.scaleY);
+  }
+}
+
+class ShearTimeline2 extends BoneTimeline2 {
+  constructor(frameCount, bezierCount, boneIndex) {
+    super(frameCount, bezierCount, boneIndex, Property2.shearX, Property2.shearY);
+  }
+  apply1(pose, setup, time, alpha, from, add, out) {
+    const frames = this.frames;
+    if (time < frames[0]) {
+      switch (from) {
+        case MixFrom.setup:
+          pose.shearX = setup.shearX;
+          pose.shearY = setup.shearY;
+          break;
+        case MixFrom.first:
+          pose.shearX += (setup.shearX - pose.shearX) * alpha;
+          pose.shearY += (setup.shearY - pose.shearY) * alpha;
+          break;
+      }
+      return;
+    }
+    let x = 0, y = 0;
+    const i = Timeline2.search(frames, time, 3);
+    const curveType = this.curves[i / 3];
+    switch (curveType) {
+      case 0: {
+        const before = frames[i];
+        x = frames[i + 1];
+        y = frames[i + 2];
+        const t = (time - before) / (frames[i + 3] - before);
+        x += (frames[i + 3 + 1] - x) * t;
+        y += (frames[i + 3 + 2] - y) * t;
+        break;
+      }
+      case 1:
+        x = frames[i + 1];
+        y = frames[i + 2];
+        break;
+      default:
+        x = this.getBezierValue(time, i, 1, curveType - 2);
+        y = this.getBezierValue(time, i, 2, curveType + 18 - 2);
+    }
+    if (from === MixFrom.setup) {
+      pose.shearX = setup.shearX + x * alpha;
+      pose.shearY = setup.shearY + y * alpha;
+    } else if (add) {
+      pose.shearX += x * alpha;
+      pose.shearY += y * alpha;
+    } else {
+      pose.shearX += (setup.shearX + x - pose.shearX) * alpha;
+      pose.shearY += (setup.shearY + y - pose.shearY) * alpha;
+    }
+  }
+}
+
+class ShearXTimeline2 extends BoneTimeline1 {
+  constructor(frameCount, bezierCount, boneIndex) {
+    super(frameCount, bezierCount, boneIndex, Property2.shearX);
+  }
+  apply1(pose, setup, time, alpha, from, add, out) {
+    pose.shearX = this.getRelativeValue(time, alpha, from, add, pose.shearX, setup.shearX);
+  }
+}
+
+class ShearYTimeline2 extends BoneTimeline1 {
+  constructor(frameCount, bezierCount, boneIndex) {
+    super(frameCount, bezierCount, boneIndex, Property2.shearY);
+  }
+  apply1(pose, setup, time, alpha, from, add, out) {
+    pose.shearY = this.getRelativeValue(time, alpha, from, add, pose.shearY, setup.shearY);
+  }
+}
+
+class InheritTimeline extends Timeline2 {
+  boneIndex;
+  constructor(frameCount, boneIndex) {
+    super(frameCount, `${Property2.inherit}|${boneIndex}`);
+    this.boneIndex = boneIndex;
+    this.instant = true;
+  }
+  getFrameEntries() {
+    return 2;
+  }
+  setFrame(frame, time, inherit) {
+    frame *= 2;
+    this.frames[frame] = time;
+    this.frames[frame + 1] = inherit;
+  }
+  apply(skeleton, lastTime, time, events, alpha, from, add, out, appliedPose) {
+    const bone = skeleton.bones[this.boneIndex];
+    if (!bone.active)
+      return;
+    const pose = appliedPose ? bone.appliedPose : bone.pose;
+    if (out) {
+      if (from !== MixFrom.current)
+        pose.inherit = bone.data.setupPose.inherit;
+    } else {
+      const frames = this.frames;
+      if (time < frames[0]) {
+        if (from !== MixFrom.current)
+          pose.inherit = bone.data.setupPose.inherit;
+      } else
+        pose.inherit = this.frames[Timeline2.search(frames, time, 2) + 1];
+    }
+  }
+}
+
+class SlotCurveTimeline extends CurveTimeline3 {
+  slotIndex;
+  constructor(frameCount, bezierCount, slotIndex, ...propertyIds) {
+    super(frameCount, bezierCount, ...propertyIds);
+    this.slotIndex = slotIndex;
+  }
+  apply(skeleton, lastTime, time, events, alpha, from, add, out, appliedPose) {
+    const slot = skeleton.slots[this.slotIndex];
+    if (slot.bone.active)
+      this.apply1(slot, appliedPose ? slot.appliedPose : slot.pose, time, alpha, from, add);
+  }
+}
+
+class RGBATimeline2 extends SlotCurveTimeline {
+  constructor(frameCount, bezierCount, slotIndex) {
+    super(frameCount, bezierCount, slotIndex, `${Property2.rgb}|${slotIndex}`, `${Property2.alpha}|${slotIndex}`);
+  }
+  getFrameEntries() {
+    return 5;
+  }
+  setFrame(frame, time, r, g, b, a) {
+    frame *= 5;
+    this.frames[frame] = time;
+    this.frames[frame + 1] = r;
+    this.frames[frame + 2] = g;
+    this.frames[frame + 3] = b;
+    this.frames[frame + 4] = a;
+  }
+  apply1(slot, pose, time, alpha, from, add) {
+    const color = pose.color;
+    const frames = this.frames;
+    if (time < frames[0]) {
+      const setup = slot.data.setupPose.color;
+      switch (from) {
+        case MixFrom.setup:
+          color.setFromColor(setup);
+          break;
+        case MixFrom.first:
+          color.add((setup.r - color.r) * alpha, (setup.g - color.g) * alpha, (setup.b - color.b) * alpha, (setup.a - color.a) * alpha);
+          break;
+      }
+      return;
+    }
+    let r = 0, g = 0, b = 0, a = 0;
+    const i = Timeline2.search(frames, time, 5);
+    const curveType = this.curves[i / 5];
+    switch (curveType) {
+      case 0: {
+        const before = frames[i];
+        r = frames[i + 1];
+        g = frames[i + 2];
+        b = frames[i + 3];
+        a = frames[i + 4];
+        const t = (time - before) / (frames[i + 5] - before);
+        r += (frames[i + 5 + 1] - r) * t;
+        g += (frames[i + 5 + 2] - g) * t;
+        b += (frames[i + 5 + 3] - b) * t;
+        a += (frames[i + 5 + 4] - a) * t;
+        break;
+      }
+      case 1:
+        r = frames[i + 1];
+        g = frames[i + 2];
+        b = frames[i + 3];
+        a = frames[i + 4];
+        break;
+      default:
+        r = this.getBezierValue(time, i, 1, curveType - 2);
+        g = this.getBezierValue(time, i, 2, curveType + 18 - 2);
+        b = this.getBezierValue(time, i, 3, curveType + 18 * 2 - 2);
+        a = this.getBezierValue(time, i, 4, curveType + 18 * 3 - 2);
+    }
+    if (alpha === 1)
+      color.set(r, g, b, a);
+    else {
+      if (from === MixFrom.setup) {
+        const setup = slot.data.setupPose.color;
+        color.set(setup.r + (r - setup.r) * alpha, setup.g + (g - setup.g) * alpha, setup.b + (b - setup.b) * alpha, setup.a + (a - setup.a) * alpha);
+      } else
+        color.add((r - color.r) * alpha, (g - color.g) * alpha, (b - color.b) * alpha, (a - color.a) * alpha);
+    }
+  }
+}
+
+class RGBTimeline2 extends SlotCurveTimeline {
+  constructor(frameCount, bezierCount, slotIndex) {
+    super(frameCount, bezierCount, slotIndex, `${Property2.rgb}|${slotIndex}`);
+  }
+  getFrameEntries() {
+    return 4;
+  }
+  setFrame(frame, time, r, g, b) {
+    frame <<= 2;
+    this.frames[frame] = time;
+    this.frames[frame + 1] = r;
+    this.frames[frame + 2] = g;
+    this.frames[frame + 3] = b;
+  }
+  apply1(slot, pose, time, alpha, from, add) {
+    const color = pose.color;
+    let r = 0, g = 0, b = 0;
+    const frames = this.frames;
+    if (time < frames[0]) {
+      const setup = slot.data.setupPose.color;
+      switch (from) {
+        case MixFrom.setup: {
+          color.r = setup.r;
+          color.g = setup.g;
+          color.b = setup.b;
+          break;
+        }
+        case MixFrom.first: {
+          color.r += (setup.r - color.r) * alpha;
+          color.g += (setup.g - color.g) * alpha;
+          color.b += (setup.b - color.b) * alpha;
+          break;
+        }
+      }
+      return;
+    }
+    const i = Timeline2.search(frames, time, 4);
+    const curveType = this.curves[i >> 2];
+    switch (curveType) {
+      case 0: {
+        const before = frames[i];
+        r = frames[i + 1];
+        g = frames[i + 2];
+        b = frames[i + 3];
+        const t = (time - before) / (frames[i + 4] - before);
+        r += (frames[i + 4 + 1] - r) * t;
+        g += (frames[i + 4 + 2] - g) * t;
+        b += (frames[i + 4 + 3] - b) * t;
+        break;
+      }
+      case 1:
+        r = frames[i + 1];
+        g = frames[i + 2];
+        b = frames[i + 3];
+        break;
+      default:
+        r = this.getBezierValue(time, i, 1, curveType - 2);
+        g = this.getBezierValue(time, i, 2, curveType + 18 - 2);
+        b = this.getBezierValue(time, i, 3, curveType + 18 * 2 - 2);
+    }
+    if (alpha !== 1) {
+      if (from === MixFrom.setup) {
+        const setup = slot.data.setupPose.color;
+        r = setup.r + (r - setup.r) * alpha;
+        g = setup.g + (g - setup.g) * alpha;
+        b = setup.b + (b - setup.b) * alpha;
+      } else {
+        r = color.r + (r - color.r) * alpha;
+        g = color.g + (g - color.g) * alpha;
+        b = color.b + (b - color.b) * alpha;
+      }
+    }
+    color.r = r < 0 ? 0 : r > 1 ? 1 : r;
+    color.g = g < 0 ? 0 : g > 1 ? 1 : g;
+    color.b = b < 0 ? 0 : b > 1 ? 1 : b;
+  }
+}
+
+class AlphaTimeline2 extends CurveTimeline12 {
+  slotIndex = 0;
+  constructor(frameCount, bezierCount, slotIndex) {
+    super(frameCount, bezierCount, `${Property2.alpha}|${slotIndex}`);
+    this.slotIndex = slotIndex;
+  }
+  apply(skeleton, lastTime, time, events, alpha, from, add, out, appliedPose) {
+    const slot = skeleton.slots[this.slotIndex];
+    if (!slot.bone.active)
+      return;
+    const color = (appliedPose ? slot.appliedPose : slot.pose).color;
+    let a = 0;
+    const frames = this.frames;
+    if (time < frames[0]) {
+      const setup = slot.data.setupPose.color.a;
+      switch (from) {
+        case MixFrom.setup:
+          color.a = setup;
+          break;
+        case MixFrom.first:
+          color.a += (setup - color.a) * alpha;
+          break;
+      }
+      return;
+    }
+    a = this.getCurveValue(time);
+    if (alpha !== 1) {
+      if (from === MixFrom.setup) {
+        const setup = slot.data.setupPose.color;
+        a = setup.a + (a - setup.a) * alpha;
+      } else
+        a = color.a + (a - color.a) * alpha;
+    }
+    color.a = a < 0 ? 0 : a > 1 ? 1 : a;
+  }
+}
+
+class RGBA2Timeline2 extends SlotCurveTimeline {
+  constructor(frameCount, bezierCount, slotIndex) {
+    super(frameCount, bezierCount, slotIndex, `${Property2.rgb}|${slotIndex}`, `${Property2.alpha}|${slotIndex}`, `${Property2.rgb2}|${slotIndex}`);
+  }
+  getFrameEntries() {
+    return 8;
+  }
+  setFrame(frame, time, r, g, b, a, r2, g2, b2) {
+    frame <<= 3;
+    this.frames[frame] = time;
+    this.frames[frame + 1] = r;
+    this.frames[frame + 2] = g;
+    this.frames[frame + 3] = b;
+    this.frames[frame + 4] = a;
+    this.frames[frame + 5] = r2;
+    this.frames[frame + 6] = g2;
+    this.frames[frame + 7] = b2;
+  }
+  apply1(slot, pose, time, alpha, from, add) {
+    const { color: light, darkColor: dark } = pose;
+    let r2 = 0, g2 = 0, b2 = 0;
+    const frames = this.frames;
+    if (time < frames[0]) {
+      const setup = slot.data.setupPose;
+      const { color: setupLight, darkColor: setupDark } = setup;
+      switch (from) {
+        case MixFrom.setup: {
+          light.setFromColor(setupLight);
+          dark.r = setupDark.r;
+          dark.g = setupDark.g;
+          dark.b = setupDark.b;
+          break;
+        }
+        case MixFrom.first: {
+          light.add((setupLight.r - light.r) * alpha, (setupLight.g - light.g) * alpha, (setupLight.b - light.b) * alpha, (setupLight.a - light.a) * alpha);
+          dark.r += (setupDark.r - dark.r) * alpha;
+          dark.g += (setupDark.g - dark.g) * alpha;
+          dark.b += (setupDark.b - dark.b) * alpha;
+          break;
+        }
+      }
+      return;
+    }
+    let r = 0, g = 0, b = 0, a = 0;
+    const i = Timeline2.search(frames, time, 8);
+    const curveType = this.curves[i >> 3];
+    switch (curveType) {
+      case 0: {
+        const before = frames[i];
+        r = frames[i + 1];
+        g = frames[i + 2];
+        b = frames[i + 3];
+        a = frames[i + 4];
+        r2 = frames[i + 5];
+        g2 = frames[i + 6];
+        b2 = frames[i + 7];
+        const t = (time - before) / (frames[i + 8] - before);
+        r += (frames[i + 8 + 1] - r) * t;
+        g += (frames[i + 8 + 2] - g) * t;
+        b += (frames[i + 8 + 3] - b) * t;
+        a += (frames[i + 8 + 4] - a) * t;
+        r2 += (frames[i + 8 + 5] - r2) * t;
+        g2 += (frames[i + 8 + 6] - g2) * t;
+        b2 += (frames[i + 8 + 7] - b2) * t;
+        break;
+      }
+      case 1:
+        r = frames[i + 1];
+        g = frames[i + 2];
+        b = frames[i + 3];
+        a = frames[i + 4];
+        r2 = frames[i + 5];
+        g2 = frames[i + 6];
+        b2 = frames[i + 7];
+        break;
+      default:
+        r = this.getBezierValue(time, i, 1, curveType - 2);
+        g = this.getBezierValue(time, i, 2, curveType + 18 - 2);
+        b = this.getBezierValue(time, i, 3, curveType + 18 * 2 - 2);
+        a = this.getBezierValue(time, i, 4, curveType + 18 * 3 - 2);
+        r2 = this.getBezierValue(time, i, 5, curveType + 18 * 4 - 2);
+        g2 = this.getBezierValue(time, i, 6, curveType + 18 * 5 - 2);
+        b2 = this.getBezierValue(time, i, 7, curveType + 18 * 6 - 2);
+    }
+    if (alpha === 1)
+      light.set(r, g, b, a);
+    else if (from === MixFrom.setup) {
+      const setupPose = slot.data.setupPose;
+      let setup = setupPose.color;
+      light.set(setup.r + (r - setup.r) * alpha, setup.g + (g - setup.g) * alpha, setup.b + (b - setup.b) * alpha, setup.a + (a - setup.a) * alpha);
+      setup = setupPose.darkColor;
+      r2 = setup.r + (r2 - setup.r) * alpha;
+      g2 = setup.g + (g2 - setup.g) * alpha;
+      b2 = setup.b + (b2 - setup.b) * alpha;
+    } else {
+      light.add((r - light.r) * alpha, (g - light.g) * alpha, (b - light.b) * alpha, (a - light.a) * alpha);
+      r2 = dark.r + (r2 - dark.r) * alpha;
+      g2 = dark.g + (g2 - dark.g) * alpha;
+      b2 = dark.b + (b2 - dark.b) * alpha;
+    }
+    dark.r = r2 < 0 ? 0 : r2 > 1 ? 1 : r2;
+    dark.g = g2 < 0 ? 0 : g2 > 1 ? 1 : g2;
+    dark.b = b2 < 0 ? 0 : b2 > 1 ? 1 : b2;
+  }
+}
+
+class RGB2Timeline2 extends SlotCurveTimeline {
+  constructor(frameCount, bezierCount, slotIndex) {
+    super(frameCount, bezierCount, slotIndex, `${Property2.rgb}|${slotIndex}`, `${Property2.rgb2}|${slotIndex}`);
+  }
+  getFrameEntries() {
+    return 7;
+  }
+  setFrame(frame, time, r, g, b, r2, g2, b2) {
+    frame *= 7;
+    this.frames[frame] = time;
+    this.frames[frame + 1] = r;
+    this.frames[frame + 2] = g;
+    this.frames[frame + 3] = b;
+    this.frames[frame + 4] = r2;
+    this.frames[frame + 5] = g2;
+    this.frames[frame + 6] = b2;
+  }
+  apply1(slot, pose, time, alpha, from, add) {
+    const { color: light, darkColor: dark } = pose;
+    let r = 0, g = 0, b = 0, r2 = 0, g2 = 0, b2 = 0;
+    const frames = this.frames;
+    if (time < frames[0]) {
+      const setup = slot.data.setupPose;
+      const { color: setupLight, darkColor: setupDark } = setup;
+      switch (from) {
+        case MixFrom.setup:
+          light.r = setupLight.r;
+          light.g = setupLight.g;
+          light.b = setupLight.b;
+          dark.r = setupDark.r;
+          dark.g = setupDark.g;
+          dark.b = setupDark.b;
+          break;
+        case MixFrom.first:
+          light.r += (setupLight.r - light.r) * alpha;
+          light.g += (setupLight.g - light.g) * alpha;
+          light.b += (setupLight.b - light.b) * alpha;
+          dark.r += (setupDark.r - dark.r) * alpha;
+          dark.g += (setupDark.g - dark.g) * alpha;
+          dark.b += (setupDark.b - dark.b) * alpha;
+          break;
+      }
+      return;
+    }
+    const i = Timeline2.search(frames, time, 7);
+    const curveType = this.curves[i / 7];
+    switch (curveType) {
+      case 0: {
+        const before = frames[i];
+        r = frames[i + 1];
+        g = frames[i + 2];
+        b = frames[i + 3];
+        r2 = frames[i + 4];
+        g2 = frames[i + 5];
+        b2 = frames[i + 6];
+        const t = (time - before) / (frames[i + 7] - before);
+        r += (frames[i + 7 + 1] - r) * t;
+        g += (frames[i + 7 + 2] - g) * t;
+        b += (frames[i + 7 + 3] - b) * t;
+        r2 += (frames[i + 7 + 4] - r2) * t;
+        g2 += (frames[i + 7 + 5] - g2) * t;
+        b2 += (frames[i + 7 + 6] - b2) * t;
+        break;
+      }
+      case 1:
+        r = frames[i + 1];
+        g = frames[i + 2];
+        b = frames[i + 3];
+        r2 = frames[i + 4];
+        g2 = frames[i + 5];
+        b2 = frames[i + 6];
+        break;
+      default:
+        r = this.getBezierValue(time, i, 1, curveType - 2);
+        g = this.getBezierValue(time, i, 2, curveType + 18 - 2);
+        b = this.getBezierValue(time, i, 3, curveType + 18 * 2 - 2);
+        r2 = this.getBezierValue(time, i, 4, curveType + 18 * 3 - 2);
+        g2 = this.getBezierValue(time, i, 5, curveType + 18 * 4 - 2);
+        b2 = this.getBezierValue(time, i, 6, curveType + 18 * 5 - 2);
+    }
+    if (alpha !== 1) {
+      if (from === MixFrom.setup) {
+        const setupPose = slot.data.setupPose;
+        let setup = setupPose.color;
+        r = setup.r + (r - setup.r) * alpha;
+        g = setup.g + (g - setup.g) * alpha;
+        b = setup.b + (b - setup.b) * alpha;
+        setup = setupPose.darkColor;
+        r2 = setup.r + (r2 - setup.r) * alpha;
+        g2 = setup.g + (g2 - setup.g) * alpha;
+        b2 = setup.b + (b2 - setup.b) * alpha;
+      } else {
+        r = light.r + (r - light.r) * alpha;
+        g = light.g + (g - light.g) * alpha;
+        b = light.b + (b - light.b) * alpha;
+        r2 = dark.r + (r2 - dark.r) * alpha;
+        g2 = dark.g + (g2 - dark.g) * alpha;
+        b2 = dark.b + (b2 - dark.b) * alpha;
+      }
+    }
+    light.r = r < 0 ? 0 : r > 1 ? 1 : r;
+    light.g = g < 0 ? 0 : g > 1 ? 1 : g;
+    light.b = b < 0 ? 0 : b > 1 ? 1 : b;
+    dark.r = r2 < 0 ? 0 : r2 > 1 ? 1 : r2;
+    dark.g = g2 < 0 ? 0 : g2 > 1 ? 1 : g2;
+    dark.b = b2 < 0 ? 0 : b2 > 1 ? 1 : b2;
+  }
+}
+
+class AttachmentTimeline2 extends Timeline2 {
+  slotIndex = 0;
+  attachmentNames;
+  constructor(frameCount, slotIndex) {
+    super(frameCount, `${Property2.attachment}|${slotIndex}`);
+    this.slotIndex = slotIndex;
+    this.attachmentNames = new Array(frameCount);
+    this.instant = true;
+  }
+  getFrameCount() {
+    return this.frames.length;
+  }
+  setFrame(frame, time, attachmentName) {
+    this.frames[frame] = time;
+    this.attachmentNames[frame] = attachmentName;
+  }
+  apply(skeleton, lastTime, time, events, alpha, from, add, out, appliedPose) {
+    const slot = skeleton.slots[this.slotIndex];
+    if (!slot.bone.active)
+      return;
+    const pose = appliedPose ? slot.appliedPose : slot.pose;
+    if (out || time < this.frames[0]) {
+      if (from !== MixFrom.current)
+        this.setAttachment(skeleton, pose, slot.data.attachmentName);
+    } else
+      this.setAttachment(skeleton, pose, this.attachmentNames[Timeline2.search(this.frames, time)]);
+  }
+  setAttachment(skeleton, pose, attachmentName) {
+    pose.setAttachment(!attachmentName ? null : skeleton.getAttachment(this.slotIndex, attachmentName));
+  }
+}
+
+class DeformTimeline2 extends CurveTimeline3 {
+  slotIndex;
+  attachment;
+  vertices;
+  constructor(frameCount, bezierCount, slotIndex, attachment) {
+    super(frameCount, bezierCount, `${Property2.deform}|${slotIndex}|${attachment.id}`);
+    this.slotIndex = slotIndex;
+    this.attachment = attachment;
+    this.vertices = new Array(frameCount);
+    this.additive = true;
+  }
+  getFrameCount() {
+    return this.frames.length;
+  }
+  setFrame(frame, time, vertices) {
+    this.frames[frame] = time;
+    this.vertices[frame] = vertices;
+  }
+  setBezier(bezier, frame, value, time1, value1, cx1, cy1, cx2, cy2, time2, value2) {
+    const curves = this.curves;
+    let i = this.getFrameCount() + bezier * 18;
+    if (value === 0)
+      curves[frame] = 2 + i;
+    const tmpx = (time1 - cx1 * 2 + cx2) * 0.03, tmpy = cy2 * 0.03 - cy1 * 0.06;
+    const dddx = ((cx1 - cx2) * 3 - time1 + time2) * 0.006, dddy = (cy1 - cy2 + 0.33333333) * 0.018;
+    let ddx = tmpx * 2 + dddx, ddy = tmpy * 2 + dddy;
+    let dx = (cx1 - time1) * 0.3 + tmpx + dddx * 0.16666667, dy = cy1 * 0.3 + tmpy + dddy * 0.16666667;
+    let x = time1 + dx, y = dy;
+    for (let n = i + 18;i < n; i += 2) {
+      curves[i] = x;
+      curves[i + 1] = y;
+      dx += ddx;
+      dy += ddy;
+      ddx += dddx;
+      ddy += dddy;
+      x += dx;
+      y += dy;
+    }
+  }
+  getCurvePercent(time, frame) {
+    const curves = this.curves;
+    let i = curves[frame];
+    switch (i) {
+      case 0: {
+        const x = this.frames[frame];
+        return (time - x) / (this.frames[frame + this.getFrameEntries()] - x);
+      }
+      case 1:
+        return 0;
+    }
+    i -= 2;
+    if (curves[i] > time) {
+      const x = this.frames[frame];
+      return curves[i + 1] * (time - x) / (curves[i] - x);
+    }
+    const n = i + 18;
+    for (i += 2;i < n; i += 2) {
+      if (curves[i] >= time) {
+        const x = curves[i - 2], y = curves[i - 1];
+        return y + (time - x) / (curves[i] - x) * (curves[i + 1] - y);
+      }
+    }
+    const x = curves[n - 2], y = curves[n - 1];
+    return y + (1 - y) * (time - x) / (this.frames[frame + this.getFrameEntries()] - x);
+  }
+  apply(skeleton, lastTime, time, events, alpha, from, add, out, appliedPose) {
+    const slots = skeleton.slots;
+    if (!this.attachment.isTimelineActive(slots, this.slotIndex, appliedPose))
+      return;
+    const timelineSlots = this.attachment.timelineSlots;
+    const frames = this.frames;
+    if (time < frames[0]) {
+      this.applyBeforeFirst(slots[this.slotIndex], appliedPose, alpha, from);
+      for (const slotIndex of timelineSlots)
+        this.applyBeforeFirst(slots[slotIndex], appliedPose, alpha, from);
+      return;
+    }
+    let v1, v2;
+    let percent;
+    if (time >= frames[frames.length - 1]) {
+      percent = 0;
+      v1 = this.vertices[frames.length - 1];
+      v2 = null;
+    } else {
+      const frame = Timeline2.search(frames, time);
+      percent = this.getCurvePercent(time, frame);
+      v1 = this.vertices[frame];
+      v2 = this.vertices[frame + 1];
+    }
+    const vertexCount = this.vertices[0].length;
+    this.applyToSlot(slots[this.slotIndex], appliedPose, v1, v2, percent, vertexCount, alpha, from, add);
+    for (const slotIndex of timelineSlots)
+      this.applyToSlot(slots[slotIndex], appliedPose, v1, v2, percent, vertexCount, alpha, from, add);
+  }
+  applyBeforeFirst(slot, appliedPose, alpha, from) {
+    if (!slot.bone.active)
+      return;
+    const pose = appliedPose ? slot.appliedPose : slot.pose;
+    if (pose.attachment == null || pose.attachment.timelineAttachment !== this.attachment)
+      return;
+    const deformArray = pose.deform;
+    if (deformArray.length === 0)
+      from = MixFrom.setup;
+    switch (from) {
+      case MixFrom.setup:
+        deformArray.length = 0;
+        break;
+      case MixFrom.first: {
+        if (alpha === 1) {
+          deformArray.length = 0;
+          return;
+        }
+        const vertexCount = this.vertices[0].length;
+        deformArray.length = vertexCount;
+        const deform = deformArray;
+        const vertexAttachment = pose.attachment;
+        if (vertexAttachment.bones === null) {
+          const setupVertices = vertexAttachment.vertices;
+          for (let i = 0;i < vertexCount; i++)
+            deform[i] += (setupVertices[i] - deform[i]) * alpha;
+        } else {
+          alpha = 1 - alpha;
+          for (let i = 0;i < vertexCount; i++)
+            deform[i] *= alpha;
+        }
+      }
+    }
+  }
+  applyToSlot(slot, appliedPose, v1, v2, percent, vertexCount, alpha, from, add) {
+    if (!slot.bone.active)
+      return;
+    const pose = appliedPose ? slot.appliedPose : slot.pose;
+    if (pose.attachment === null || pose.attachment.timelineAttachment !== this.attachment)
+      return;
+    const vertexAttachment = pose.attachment;
+    const deform = pose.deform;
+    if (deform.length === 0)
+      from = MixFrom.setup;
+    const fromSetup = from === MixFrom.setup;
+    deform.length = vertexCount;
+    if (v2 === null) {
+      if (alpha === 1) {
+        if (add && !fromSetup) {
+          if (!vertexAttachment.bones) {
+            const setupVertices = vertexAttachment.vertices;
+            for (let i = 0;i < vertexCount; i++)
+              deform[i] += v1[i] - setupVertices[i];
+          } else {
+            for (let i = 0;i < vertexCount; i++)
+              deform[i] += v1[i];
+          }
+        } else
+          Utils3.arrayCopy(v1, 0, deform, 0, vertexCount);
+      } else if (fromSetup) {
+        if (!vertexAttachment.bones) {
+          const setupVertices = vertexAttachment.vertices;
+          for (let i = 0;i < vertexCount; i++) {
+            const setup = setupVertices[i];
+            deform[i] = setup + (v1[i] - setup) * alpha;
+          }
+        } else {
+          for (let i = 0;i < vertexCount; i++)
+            deform[i] = v1[i] * alpha;
+        }
+      } else if (add) {
+        if (!vertexAttachment.bones) {
+          const setupVertices = vertexAttachment.vertices;
+          for (let i = 0;i < vertexCount; i++)
+            deform[i] += (v1[i] - setupVertices[i]) * alpha;
+        } else {
+          for (let i = 0;i < vertexCount; i++)
+            deform[i] += v1[i] * alpha;
+        }
+      } else {
+        for (let i = 0;i < vertexCount; i++)
+          deform[i] += (v1[i] - deform[i]) * alpha;
+      }
+    } else {
+      if (alpha === 1) {
+        if (add && !fromSetup) {
+          if (!vertexAttachment.bones) {
+            const setupVertices = vertexAttachment.vertices;
+            for (let i = 0;i < vertexCount; i++) {
+              const prev = v1[i];
+              deform[i] += prev + (v2[i] - prev) * percent - setupVertices[i];
+            }
+          } else {
+            for (let i = 0;i < vertexCount; i++) {
+              const prev = v1[i];
+              deform[i] += prev + (v2[i] - prev) * percent;
+            }
+          }
+        } else if (percent === 0)
+          Utils3.arrayCopy(v1, 0, deform, 0, vertexCount);
+        else {
+          for (let i = 0;i < vertexCount; i++) {
+            const prev = v1[i];
+            deform[i] = prev + (v2[i] - prev) * percent;
+          }
+        }
+      } else if (fromSetup) {
+        if (!vertexAttachment.bones) {
+          const setupVertices = vertexAttachment.vertices;
+          for (let i = 0;i < vertexCount; i++) {
+            const prev = v1[i], setup = setupVertices[i];
+            deform[i] = setup + (prev + (v2[i] - prev) * percent - setup) * alpha;
+          }
+        } else {
+          for (let i = 0;i < vertexCount; i++) {
+            const prev = v1[i];
+            deform[i] = (prev + (v2[i] - prev) * percent) * alpha;
+          }
+        }
+      } else if (add) {
+        if (!vertexAttachment.bones) {
+          const setupVertices = vertexAttachment.vertices;
+          for (let i = 0;i < vertexCount; i++) {
+            const prev = v1[i];
+            deform[i] += (prev + (v2[i] - prev) * percent - setupVertices[i]) * alpha;
+          }
+        } else {
+          for (let i = 0;i < vertexCount; i++) {
+            const prev = v1[i];
+            deform[i] += (prev + (v2[i] - prev) * percent) * alpha;
+          }
+        }
+      } else {
+        for (let i = 0;i < vertexCount; i++) {
+          const prev = v1[i];
+          deform[i] += (prev + (v2[i] - prev) * percent - deform[i]) * alpha;
+        }
+      }
+    }
+  }
+}
+
+class SequenceTimeline2 extends Timeline2 {
+  static ENTRIES = 3;
+  static MODE = 1;
+  static DELAY = 2;
+  slotIndex;
+  attachment;
+  constructor(frameCount, slotIndex, attachment) {
+    super(frameCount, `${Property2.sequence}|${slotIndex}|${attachment.sequence.id}`);
+    this.slotIndex = slotIndex;
+    this.attachment = attachment;
+    this.instant = true;
+  }
+  getFrameEntries() {
+    return SequenceTimeline2.ENTRIES;
+  }
+  getSlotIndex() {
+    return this.slotIndex;
+  }
+  getAttachment() {
+    return this.attachment;
+  }
+  setFrame(frame, time, mode, index, delay) {
+    const frames = this.frames;
+    frame *= SequenceTimeline2.ENTRIES;
+    frames[frame] = time;
+    frames[frame + SequenceTimeline2.MODE] = mode | index << 4;
+    frames[frame + SequenceTimeline2.DELAY] = delay;
+  }
+  apply(skeleton, lastTime, time, events, alpha, from, add, out, appliedPose) {
+    const slots = skeleton.slots;
+    if (!this.attachment.isTimelineActive(slots, this.slotIndex, appliedPose))
+      return;
+    const timelineSlots = this.attachment.timelineSlots;
+    const frames = this.frames;
+    if (out || time < frames[0]) {
+      if (from !== MixFrom.current) {
+        this.setupPose(slots[this.slotIndex], appliedPose);
+        for (const slotIndex of timelineSlots)
+          this.setupPose(slots[slotIndex], appliedPose);
+      }
+      return;
+    }
+    const i = Timeline2.search(frames, time, SequenceTimeline2.ENTRIES);
+    const before = frames[i];
+    const modeAndIndex = frames[i + SequenceTimeline2.MODE];
+    const delay = frames[i + SequenceTimeline2.DELAY];
+    this.applyToSlot(slots[this.slotIndex], appliedPose, time, before, modeAndIndex, delay);
+    for (const slotIndex of timelineSlots)
+      this.applyToSlot(slots[slotIndex], appliedPose, time, before, modeAndIndex, delay);
+  }
+  setupPose(slot, appliedPose) {
+    if (!slot.bone.active)
+      return;
+    const pose = appliedPose ? slot.appliedPose : slot.pose;
+    if (pose.attachment === null || pose.attachment.timelineAttachment !== this.attachment)
+      return;
+    pose.sequenceIndex = -1;
+  }
+  applyToSlot(slot, appliedPose, time, before, modeAndIndex, delay) {
+    if (!slot.bone.active)
+      return;
+    const pose = appliedPose ? slot.appliedPose : slot.pose;
+    if (pose.attachment === null || pose.attachment.timelineAttachment !== this.attachment)
+      return;
+    let index = modeAndIndex >> 4, count = pose.attachment.sequence.regions.length;
+    const mode = SequenceModeValues2[modeAndIndex & 15];
+    if (mode !== SequenceMode2.hold) {
+      index += (time - before) / delay + 0.00001 | 0;
+      switch (mode) {
+        case SequenceMode2.once:
+          index = Math.min(count - 1, index);
+          break;
+        case SequenceMode2.loop:
+          index %= count;
+          break;
+        case SequenceMode2.pingpong: {
+          const n = (count << 1) - 2;
+          index = n === 0 ? 0 : index % n;
+          if (index >= count)
+            index = n - index;
+          break;
+        }
+        case SequenceMode2.onceReverse:
+          index = Math.max(count - 1 - index, 0);
+          break;
+        case SequenceMode2.loopReverse:
+          index = count - 1 - index % count;
+          break;
+        case SequenceMode2.pingpongReverse: {
+          const n = (count << 1) - 2;
+          index = n === 0 ? 0 : (index + count - 1) % n;
+          if (index >= count)
+            index = n - index;
+        }
+      }
+    }
+    pose.sequenceIndex = index;
+  }
+}
+
+class EventTimeline2 extends Timeline2 {
+  static propertyIds = [`${Property2.event}`];
+  events;
+  constructor(frameCount) {
+    super(frameCount, ...EventTimeline2.propertyIds);
+    this.events = new Array(frameCount);
+    this.instant = true;
+  }
+  getFrameCount() {
+    return this.frames.length;
+  }
+  setFrame(frame, event) {
+    this.frames[frame] = event.time;
+    this.events[frame] = event;
+  }
+  apply(skeleton, lastTime, time, firedEvents, alpha, from, add, out, appliedPose) {
+    if (!firedEvents)
+      return;
+    const frames = this.frames;
+    const frameCount = this.frames.length;
+    if (lastTime > time) {
+      this.apply(null, lastTime, Number.MAX_VALUE, firedEvents, 0, from, false, false, false);
+      lastTime = -1;
+    } else if (lastTime >= frames[frameCount - 1])
+      return;
+    if (time < frames[0])
+      return;
+    let i = 0;
+    if (lastTime < frames[0])
+      i = 0;
+    else {
+      i = Timeline2.search(frames, lastTime) + 1;
+      const frameTime = frames[i];
+      while (i > 0) {
+        if (frames[i - 1] !== frameTime)
+          break;
+        i--;
+      }
+    }
+    for (;i < frameCount && time >= frames[i]; i++)
+      firedEvents.push(this.events[i]);
+  }
+}
+
+class DrawOrderTimeline2 extends Timeline2 {
+  static propertyID = `${Property2.drawOrder}`;
+  static propertyIds = [DrawOrderTimeline2.propertyID];
+  drawOrders;
+  constructor(frameCount) {
+    super(frameCount, ...DrawOrderTimeline2.propertyIds);
+    this.drawOrders = new Array(frameCount);
+    this.instant = true;
+  }
+  getFrameCount() {
+    return this.frames.length;
+  }
+  setFrame(frame, time, drawOrder) {
+    this.frames[frame] = time;
+    this.drawOrders[frame] = drawOrder;
+  }
+  apply(skeleton, lastTime, time, firedEvents, alpha, from, add, out, appliedPose) {
+    const pose = appliedPose ? skeleton.drawOrder.appliedPose : skeleton.drawOrder.pose;
+    const setup = skeleton.slots;
+    if (out || time < this.frames[0]) {
+      if (from !== MixFrom.current)
+        Utils3.arrayCopy(setup, 0, pose, 0, skeleton.slots.length);
+      return;
+    }
+    const order = this.drawOrders[Timeline2.search(this.frames, time)];
+    if (!order)
+      Utils3.arrayCopy(setup, 0, pose, 0, skeleton.slots.length);
+    else {
+      for (let i = 0, n = order.length;i < n; i++)
+        pose[i] = setup[order[i]];
+    }
+  }
+}
+
+class DrawOrderFolderTimeline extends Timeline2 {
+  static propertyID = `${Property2.drawOrderFolder}`;
+  slots;
+  inFolder;
+  drawOrders;
+  constructor(frameCount, slots, slotCount) {
+    super(frameCount, ...DrawOrderFolderTimeline.propertyIds(slots));
+    this.slots = slots;
+    this.drawOrders = new Array(frameCount);
+    this.inFolder = new Array(slotCount);
+    for (const i of slots)
+      this.inFolder[i] = true;
+    this.instant = true;
+  }
+  static propertyIds(slots) {
+    const n = slots.length;
+    const ids = new Array(n);
+    for (let i = 0;i < n; i++)
+      ids[i] = `${DrawOrderFolderTimeline.propertyID}|${slots[i]}`;
+    return ids;
+  }
+  getFrameCount() {
+    return this.frames.length;
+  }
+  getSlots() {
+    return this.slots;
+  }
+  getDrawOrders() {
+    return this.drawOrders;
+  }
+  setFrame(frame, time, drawOrder) {
+    this.frames[frame] = time;
+    this.drawOrders[frame] = drawOrder;
+  }
+  apply(skeleton, lastTime, time, events, alpha, from, add, out, appliedPose) {
+    const pose = appliedPose ? skeleton.drawOrder.appliedPose : skeleton.drawOrder.pose;
+    const setup = skeleton.slots;
+    if (out || time < this.frames[0]) {
+      if (from !== MixFrom.current)
+        this.setup(pose, setup);
+    } else {
+      const order = this.drawOrders[Timeline2.search(this.frames, time)];
+      if (!order)
+        this.setup(pose, setup);
+      else {
+        const inFolder = this.inFolder;
+        const slots = this.slots;
+        for (let i = 0, found = 0, done = slots.length;; i++) {
+          if (inFolder[pose[i].data.index]) {
+            pose[i] = setup[slots[order[found]]];
+            if (++found === done)
+              break;
+          }
+        }
+      }
+    }
+  }
+  setup(pose, setup) {
+    const { inFolder, slots } = this;
+    for (let i = 0, found = 0, done = slots.length;; i++) {
+      if (inFolder[pose[i].data.index]) {
+        pose[i] = setup[slots[found]];
+        if (++found === done)
+          break;
+      }
+    }
+  }
+}
+function isConstraintTimeline(obj) {
+  return typeof obj === "object" && obj !== null && typeof obj.constraintIndex === "number";
+}
+
+class IkConstraintTimeline2 extends CurveTimeline3 {
+  constraintIndex = 0;
+  constructor(frameCount, bezierCount, constraintIndex) {
+    super(frameCount, bezierCount, `${Property2.ikConstraint}|${constraintIndex}`);
+    this.constraintIndex = constraintIndex;
+  }
+  getFrameEntries() {
+    return 6;
+  }
+  setFrame(frame, time, mix, softness, bendDirection, compress, stretch) {
+    frame *= 6;
+    this.frames[frame] = time;
+    this.frames[frame + 1] = mix;
+    this.frames[frame + 2] = softness;
+    this.frames[frame + 3] = bendDirection;
+    this.frames[frame + 4] = compress ? 1 : 0;
+    this.frames[frame + 5] = stretch ? 1 : 0;
+  }
+  apply(skeleton, lastTime, time, firedEvents, alpha, from, add, out, appliedPose) {
+    const constraint = skeleton.constraints[this.constraintIndex];
+    if (!constraint.active)
+      return;
+    const pose = appliedPose ? constraint.appliedPose : constraint.pose;
+    const frames = this.frames;
+    if (time < frames[0]) {
+      const setup = constraint.data.setupPose;
+      switch (from) {
+        case MixFrom.setup: {
+          pose.mix = setup.mix;
+          pose.softness = setup.softness;
+          pose.bendDirection = setup.bendDirection;
+          pose.compress = setup.compress;
+          pose.stretch = setup.stretch;
+          break;
+        }
+        case MixFrom.first: {
+          pose.mix += (setup.mix - pose.mix) * alpha;
+          pose.softness += (setup.softness - pose.softness) * alpha;
+          pose.bendDirection = setup.bendDirection;
+          pose.compress = setup.compress;
+          pose.stretch = setup.stretch;
+          break;
+        }
+      }
+      return;
+    }
+    let mix = 0, softness = 0;
+    const i = Timeline2.search(frames, time, 6);
+    const curveType = this.curves[i / 6];
+    switch (curveType) {
+      case 0: {
+        const before = frames[i];
+        mix = frames[i + 1];
+        softness = frames[i + 2];
+        const t = (time - before) / (frames[i + 6] - before);
+        mix += (frames[i + 6 + 1] - mix) * t;
+        softness += (frames[i + 6 + 2] - softness) * t;
+        break;
+      }
+      case 1:
+        mix = frames[i + 1];
+        softness = frames[i + 2];
+        break;
+      default:
+        mix = this.getBezierValue(time, i, 1, curveType - 2);
+        softness = this.getBezierValue(time, i, 2, curveType + 18 - 2);
+    }
+    const base = from === MixFrom.setup ? constraint.data.setupPose : pose;
+    pose.mix = base.mix + (mix - base.mix) * alpha;
+    pose.softness = base.softness + (softness - base.softness) * alpha;
+    if (out) {
+      if (from === MixFrom.setup) {
+        pose.bendDirection = base.bendDirection;
+        pose.compress = base.compress;
+        pose.stretch = base.stretch;
+      }
+    } else {
+      pose.bendDirection = frames[i + 3];
+      pose.compress = frames[i + 4] !== 0;
+      pose.stretch = frames[i + 5] !== 0;
+    }
+  }
+}
+
+class TransformConstraintTimeline2 extends CurveTimeline3 {
+  constraintIndex = 0;
+  constructor(frameCount, bezierCount, constraintIndex) {
+    super(frameCount, bezierCount, `${Property2.transformConstraint}|${constraintIndex}`);
+    this.constraintIndex = constraintIndex;
+    this.additive = true;
+  }
+  getFrameEntries() {
+    return 7;
+  }
+  setFrame(frame, time, mixRotate, mixX, mixY, mixScaleX, mixScaleY, mixShearY) {
+    const frames = this.frames;
+    frame *= 7;
+    frames[frame] = time;
+    frames[frame + 1] = mixRotate;
+    frames[frame + 2] = mixX;
+    frames[frame + 3] = mixY;
+    frames[frame + 4] = mixScaleX;
+    frames[frame + 5] = mixScaleY;
+    frames[frame + 6] = mixShearY;
+  }
+  apply(skeleton, lastTime, time, firedEvents, alpha, from, add, out, appliedPose) {
+    const constraint = skeleton.constraints[this.constraintIndex];
+    if (!constraint.active)
+      return;
+    const pose = appliedPose ? constraint.appliedPose : constraint.pose;
+    const frames = this.frames;
+    if (time < frames[0]) {
+      const setup = constraint.data.setupPose;
+      switch (from) {
+        case MixFrom.setup: {
+          pose.mixRotate = setup.mixRotate;
+          pose.mixX = setup.mixX;
+          pose.mixY = setup.mixY;
+          pose.mixScaleX = setup.mixScaleX;
+          pose.mixScaleY = setup.mixScaleY;
+          pose.mixShearY = setup.mixShearY;
+          break;
+        }
+        case MixFrom.first: {
+          pose.mixRotate += (setup.mixRotate - pose.mixRotate) * alpha;
+          pose.mixX += (setup.mixX - pose.mixX) * alpha;
+          pose.mixY += (setup.mixY - pose.mixY) * alpha;
+          pose.mixScaleX += (setup.mixScaleX - pose.mixScaleX) * alpha;
+          pose.mixScaleY += (setup.mixScaleY - pose.mixScaleY) * alpha;
+          pose.mixShearY += (setup.mixShearY - pose.mixShearY) * alpha;
+          break;
+        }
+      }
+      return;
+    }
+    let rotate, x, y, scaleX, scaleY, shearY;
+    const i = Timeline2.search(frames, time, 7);
+    const curveType = this.curves[i / 7];
+    switch (curveType) {
+      case 0: {
+        const before = frames[i];
+        rotate = frames[i + 1];
+        x = frames[i + 2];
+        y = frames[i + 3];
+        scaleX = frames[i + 4];
+        scaleY = frames[i + 5];
+        shearY = frames[i + 6];
+        const t = (time - before) / (frames[i + 7] - before);
+        rotate += (frames[i + 7 + 1] - rotate) * t;
+        x += (frames[i + 7 + 2] - x) * t;
+        y += (frames[i + 7 + 3] - y) * t;
+        scaleX += (frames[i + 7 + 4] - scaleX) * t;
+        scaleY += (frames[i + 7 + 5] - scaleY) * t;
+        shearY += (frames[i + 7 + 6] - shearY) * t;
+        break;
+      }
+      case 1:
+        rotate = frames[i + 1];
+        x = frames[i + 2];
+        y = frames[i + 3];
+        scaleX = frames[i + 4];
+        scaleY = frames[i + 5];
+        shearY = frames[i + 6];
+        break;
+      default:
+        rotate = this.getBezierValue(time, i, 1, curveType - 2);
+        x = this.getBezierValue(time, i, 2, curveType + 18 - 2);
+        y = this.getBezierValue(time, i, 3, curveType + 18 * 2 - 2);
+        scaleX = this.getBezierValue(time, i, 4, curveType + 18 * 3 - 2);
+        scaleY = this.getBezierValue(time, i, 5, curveType + 18 * 4 - 2);
+        shearY = this.getBezierValue(time, i, 6, curveType + 18 * 5 - 2);
+    }
+    const base = from === MixFrom.setup ? constraint.data.setupPose : pose;
+    if (add) {
+      pose.mixRotate = base.mixRotate + rotate * alpha;
+      pose.mixX = base.mixX + x * alpha;
+      pose.mixY = base.mixY + y * alpha;
+      pose.mixScaleX = base.mixScaleX + scaleX * alpha;
+      pose.mixScaleY = base.mixScaleY + scaleY * alpha;
+      pose.mixShearY = base.mixShearY + shearY * alpha;
+    } else {
+      pose.mixRotate = base.mixRotate + (rotate - base.mixRotate) * alpha;
+      pose.mixX = base.mixX + (x - base.mixX) * alpha;
+      pose.mixY = base.mixY + (y - base.mixY) * alpha;
+      pose.mixScaleX = base.mixScaleX + (scaleX - base.mixScaleX) * alpha;
+      pose.mixScaleY = base.mixScaleY + (scaleY - base.mixScaleY) * alpha;
+      pose.mixShearY = base.mixShearY + (shearY - base.mixShearY) * alpha;
+    }
+  }
+}
+
+class ConstraintTimeline1 extends CurveTimeline12 {
+  constraintIndex;
+  constructor(frameCount, bezierCount, constraintIndex, property) {
+    super(frameCount, bezierCount, `${property}|${constraintIndex}`);
+    this.constraintIndex = constraintIndex;
+  }
+}
+
+class PathConstraintPositionTimeline2 extends ConstraintTimeline1 {
+  constructor(frameCount, bezierCount, constraintIndex) {
+    super(frameCount, bezierCount, constraintIndex, Property2.pathConstraintPosition);
+    this.additive = true;
+  }
+  apply(skeleton, lastTime, time, firedEvents, alpha, from, add, out, appliedPose) {
+    const constraint = skeleton.constraints[this.constraintIndex];
+    if (constraint.active) {
+      const pose = appliedPose ? constraint.appliedPose : constraint.pose;
+      pose.position = this.getAbsoluteValue(time, alpha, from, add, pose.position, constraint.data.setupPose.position);
+    }
+  }
+}
+
+class PathConstraintSpacingTimeline2 extends ConstraintTimeline1 {
+  constructor(frameCount, bezierCount, constraintIndex) {
+    super(frameCount, bezierCount, constraintIndex, Property2.pathConstraintSpacing);
+  }
+  apply(skeleton, lastTime, time, firedEvents, alpha, from, add, out, appliedPose) {
+    const constraint = skeleton.constraints[this.constraintIndex];
+    if (constraint.active) {
+      const pose = appliedPose ? constraint.appliedPose : constraint.pose;
+      pose.spacing = this.getAbsoluteValue(time, alpha, from, false, pose.spacing, constraint.data.setupPose.spacing);
+    }
+  }
+}
+
+class PathConstraintMixTimeline2 extends CurveTimeline3 {
+  constraintIndex;
+  constructor(frameCount, bezierCount, constraintIndex) {
+    super(frameCount, bezierCount, `${Property2.pathConstraintMix}|${constraintIndex}`);
+    this.constraintIndex = constraintIndex;
+  }
+  getFrameEntries() {
+    return 4;
+  }
+  setFrame(frame, time, mixRotate, mixX, mixY) {
+    const frames = this.frames;
+    frame <<= 2;
+    frames[frame] = time;
+    frames[frame + 1] = mixRotate;
+    frames[frame + 2] = mixX;
+    frames[frame + 3] = mixY;
+  }
+  apply(skeleton, lastTime, time, firedEvents, alpha, from, add, out, appliedPose) {
+    const constraint = skeleton.constraints[this.constraintIndex];
+    if (!constraint.active)
+      return;
+    const pose = appliedPose ? constraint.appliedPose : constraint.pose;
+    const frames = this.frames;
+    if (time < frames[0]) {
+      const setup = constraint.data.setupPose;
+      switch (from) {
+        case MixFrom.setup: {
+          pose.mixRotate = setup.mixRotate;
+          pose.mixX = setup.mixX;
+          pose.mixY = setup.mixY;
+          break;
+        }
+        case MixFrom.first: {
+          pose.mixRotate += (setup.mixRotate - pose.mixRotate) * alpha;
+          pose.mixX += (setup.mixX - pose.mixX) * alpha;
+          pose.mixY += (setup.mixY - pose.mixY) * alpha;
+          break;
+        }
+      }
+      return;
+    }
+    let rotate, x, y;
+    const i = Timeline2.search(frames, time, 4);
+    const curveType = this.curves[i >> 2];
+    switch (curveType) {
+      case 0: {
+        const before = frames[i];
+        rotate = frames[i + 1];
+        x = frames[i + 2];
+        y = frames[i + 3];
+        const t = (time - before) / (frames[i + 4] - before);
+        rotate += (frames[i + 4 + 1] - rotate) * t;
+        x += (frames[i + 4 + 2] - x) * t;
+        y += (frames[i + 4 + 3] - y) * t;
+        break;
+      }
+      case 1:
+        rotate = frames[i + 1];
+        x = frames[i + 2];
+        y = frames[i + 3];
+        break;
+      default:
+        rotate = this.getBezierValue(time, i, 1, curveType - 2);
+        x = this.getBezierValue(time, i, 2, curveType + 18 - 2);
+        y = this.getBezierValue(time, i, 3, curveType + 18 * 2 - 2);
+    }
+    const base = from === MixFrom.setup ? constraint.data.setupPose : pose;
+    if (add) {
+      pose.mixRotate = base.mixRotate + rotate * alpha;
+      pose.mixX = base.mixX + x * alpha;
+      pose.mixY = base.mixY + y * alpha;
+    } else {
+      pose.mixRotate = base.mixRotate + (rotate - base.mixRotate) * alpha;
+      pose.mixX = base.mixX + (x - base.mixX) * alpha;
+      pose.mixY = base.mixY + (y - base.mixY) * alpha;
+    }
+  }
+}
+
+class PhysicsConstraintTimeline extends ConstraintTimeline1 {
+  constructor(frameCount, bezierCount, constraintIndex, property) {
+    super(frameCount, bezierCount, constraintIndex, property);
+  }
+  apply(skeleton, lastTime, time, firedEvents, alpha, from, add, out, appliedPose) {
+    if (add && !this.additive)
+      add = false;
+    if (this.constraintIndex === -1) {
+      const value = time >= this.frames[0] ? this.getCurveValue(time) : 0;
+      const constraints = skeleton.physics;
+      for (const constraint of constraints) {
+        if (constraint.active && this.global(constraint.data)) {
+          const pose = appliedPose ? constraint.appliedPose : constraint.pose;
+          this.set(pose, this.getAbsoluteValue(time, alpha, from, add, this.get(pose), this.get(constraint.data.setupPose), value));
+        }
+      }
+    } else {
+      const constraint = skeleton.constraints[this.constraintIndex];
+      if (constraint.active) {
+        const pose = appliedPose ? constraint.appliedPose : constraint.pose;
+        this.set(pose, this.getAbsoluteValue(time, alpha, from, add, this.get(pose), this.get(constraint.data.setupPose)));
+      }
+    }
+  }
+}
+
+class PhysicsConstraintInertiaTimeline extends PhysicsConstraintTimeline {
+  constructor(frameCount, bezierCount, constraintIndex) {
+    super(frameCount, bezierCount, constraintIndex, Property2.physicsConstraintInertia);
+  }
+  get(pose) {
+    return pose.inertia;
+  }
+  set(pose, value) {
+    pose.inertia = value;
+  }
+  global(constraint) {
+    return constraint.inertiaGlobal;
+  }
+}
+
+class PhysicsConstraintStrengthTimeline extends PhysicsConstraintTimeline {
+  constructor(frameCount, bezierCount, constraintIndex) {
+    super(frameCount, bezierCount, constraintIndex, Property2.physicsConstraintStrength);
+  }
+  get(pose) {
+    return pose.strength;
+  }
+  set(pose, value) {
+    pose.strength = value;
+  }
+  global(constraint) {
+    return constraint.strengthGlobal;
+  }
+}
+
+class PhysicsConstraintDampingTimeline extends PhysicsConstraintTimeline {
+  constructor(frameCount, bezierCount, constraintIndex) {
+    super(frameCount, bezierCount, constraintIndex, Property2.physicsConstraintDamping);
+  }
+  get(pose) {
+    return pose.damping;
+  }
+  set(pose, value) {
+    pose.damping = value;
+  }
+  global(constraint) {
+    return constraint.dampingGlobal;
+  }
+}
+
+class PhysicsConstraintMassTimeline extends PhysicsConstraintTimeline {
+  constructor(frameCount, bezierCount, constraintIndex) {
+    super(frameCount, bezierCount, constraintIndex, Property2.physicsConstraintMass);
+  }
+  get(pose) {
+    return 1 / pose.massInverse;
+  }
+  set(pose, value) {
+    pose.massInverse = 1 / value;
+  }
+  global(constraint) {
+    return constraint.massGlobal;
+  }
+}
+
+class PhysicsConstraintWindTimeline extends PhysicsConstraintTimeline {
+  constructor(frameCount, bezierCount, constraintIndex) {
+    super(frameCount, bezierCount, constraintIndex, Property2.physicsConstraintWind);
+    this.additive = true;
+  }
+  get(pose) {
+    return pose.wind;
+  }
+  set(pose, value) {
+    pose.wind = value;
+  }
+  global(constraint) {
+    return constraint.windGlobal;
+  }
+}
+
+class PhysicsConstraintGravityTimeline extends PhysicsConstraintTimeline {
+  constructor(frameCount, bezierCount, constraintIndex) {
+    super(frameCount, bezierCount, constraintIndex, Property2.physicsConstraintGravity);
+    this.additive = true;
+  }
+  get(pose) {
+    return pose.gravity;
+  }
+  set(pose, value) {
+    pose.gravity = value;
+  }
+  global(constraint) {
+    return constraint.gravityGlobal;
+  }
+}
+
+class PhysicsConstraintMixTimeline extends PhysicsConstraintTimeline {
+  constructor(frameCount, bezierCount, constraintIndex) {
+    super(frameCount, bezierCount, constraintIndex, Property2.physicsConstraintMix);
+  }
+  get(pose) {
+    return pose.mix;
+  }
+  set(pose, value) {
+    pose.mix = value;
+  }
+  global(constraint) {
+    return constraint.mixGlobal;
+  }
+}
+
+class PhysicsConstraintResetTimeline extends Timeline2 {
+  static propertyIds = [Property2.physicsConstraintReset.toString()];
+  constraintIndex;
+  constructor(frameCount, constraintIndex) {
+    super(frameCount, ...PhysicsConstraintResetTimeline.propertyIds);
+    this.constraintIndex = constraintIndex;
+    this.instant = true;
+  }
+  getFrameCount() {
+    return this.frames.length;
+  }
+  setFrame(frame, time) {
+    this.frames[frame] = time;
+  }
+  apply(skeleton, lastTime, time, firedEvents, alpha, from, add, out, appliedPose) {
+    let constraint;
+    if (this.constraintIndex !== -1) {
+      constraint = skeleton.constraints[this.constraintIndex];
+      if (!constraint.active)
+        return;
+    }
+    const frames = this.frames;
+    if (lastTime > time) {
+      this.apply(skeleton, lastTime, Number.MAX_VALUE, [], alpha, from, false, false, false);
+      lastTime = -1;
+    } else if (lastTime >= frames[frames.length - 1])
+      return;
+    if (time < frames[0])
+      return;
+    if (lastTime < frames[0] || time >= frames[Timeline2.search(frames, lastTime) + 1]) {
+      if (constraint != null)
+        constraint.reset(skeleton);
+      else {
+        for (const constraint of skeleton.physics) {
+          if (constraint.active)
+            constraint.reset(skeleton);
+        }
+      }
+    }
+  }
+}
+
+class SliderTimeline extends ConstraintTimeline1 {
+  constructor(frameCount, bezierCount, constraintIndex) {
+    super(frameCount, bezierCount, constraintIndex, Property2.sliderTime);
+  }
+  apply(skeleton, lastTime, time, firedEvents, alpha, from, add, out, appliedPose) {
+    const constraint = skeleton.constraints[this.constraintIndex];
+    if (constraint.active) {
+      const pose = appliedPose ? constraint.appliedPose : constraint.pose;
+      pose.time = this.getAbsoluteValue(time, alpha, from, add, pose.time, constraint.data.setupPose.time);
+    }
+  }
+}
+
+class SliderMixTimeline extends ConstraintTimeline1 {
+  constructor(frameCount, bezierCount, constraintIndex) {
+    super(frameCount, bezierCount, constraintIndex, Property2.sliderMix);
+    this.additive = true;
+  }
+  apply(skeleton, lastTime, time, firedEvents, alpha, from, add, out, appliedPose) {
+    const constraint = skeleton.constraints[this.constraintIndex];
+    if (constraint.active) {
+      const pose = appliedPose ? constraint.appliedPose : constraint.pose;
+      pose.mix = this.getAbsoluteValue(time, alpha, from, add, pose.mix, constraint.data.setupPose.mix);
+    }
+  }
+}
+// node_modules/spine-webgl-4.3/node_modules/@esotericsoftware/spine-core/dist/AnimationState.js
+class AnimationState3 {
+  static emptyAnimation = new Animation3("<empty>", [], 0);
+  data;
+  tracks = [];
+  timeScale = 1;
+  unkeyedState = 0;
+  events = [];
+  listeners = [];
+  queue = new EventQueue2(this);
+  propertyIds = new Map;
+  animationsChanged = false;
+  trackEntryPool = new Pool2(() => new TrackEntry2);
+  constructor(data) {
+    this.data = data;
+  }
+  update(delta) {
+    delta *= this.timeScale;
+    const tracks = this.tracks;
+    for (let i = 0, n = tracks.length;i < n; i++) {
+      const current = tracks[i];
+      if (!current)
+        continue;
+      current.animationLast = current.nextAnimationLast;
+      current.trackLast = current.nextTrackLast;
+      let currentDelta = delta * current.timeScale;
+      if (current.delay > 0) {
+        current.delay -= currentDelta;
+        if (current.delay > 0)
+          continue;
+        currentDelta = -current.delay;
+        current.delay = 0;
+        this.animationsChanged = true;
+      }
+      let next = current.next;
+      if (next) {
+        const nextTime = current.trackLast - next.delay;
+        if (nextTime >= 0) {
+          next.delay = 0;
+          next.trackTime += current.timeScale === 0 ? 0 : (nextTime / current.timeScale + delta) * next.timeScale;
+          current.trackTime += currentDelta;
+          this.setTrack(i, next, true);
+          while (next.mixingFrom) {
+            next.mixTime += delta;
+            next = next.mixingFrom;
+          }
+          continue;
+        }
+      } else if (current.trackLast >= current.trackEnd && current.mixedOut) {
+        tracks[i] = null;
+        this.queue.end(current);
+        this.clearNext(current);
+        continue;
+      }
+      if (current.mixingFrom && this.updateMixingFrom(current, delta)) {
+        let from = current.mixingFrom;
+        current.mixingFrom = null;
+        if (from)
+          from.mixingTo = null;
+        while (from) {
+          this.queue.end(from);
+          from = from.mixingFrom;
+        }
+      }
+      current.trackTime += currentDelta;
+    }
+    this.queue.drain();
+  }
+  updateMixingFrom(to, delta) {
+    const from = to.mixingFrom;
+    if (!from)
+      return true;
+    const finished = this.updateMixingFrom(from, delta);
+    from.animationLast = from.nextAnimationLast;
+    from.trackLast = from.nextTrackLast;
+    if (from.mixedOut && to.mixTime >= to.mixDuration) {
+      if (from.totalAlpha === 0 || to.mixDuration === 0) {
+        to.mixingFrom = from.mixingFrom;
+        if (from.mixingFrom != null)
+          from.mixingFrom.mixingTo = to;
+        this.queue.end(from);
+      }
+      return finished;
+    }
+    from.trackTime += delta * from.timeScale;
+    to.mixTime += delta;
+    return false;
+  }
+  apply(skeleton) {
+    if (!skeleton)
+      throw new Error("skeleton cannot be null.");
+    if (this.animationsChanged)
+      this._animationsChanged();
+    const events = this.events;
+    const tracks = this.tracks;
+    let applied = false;
+    for (let i = 0, n = tracks.length;i < n; i++) {
+      const current = tracks[i];
+      if (!current || current.delay > 0)
+        continue;
+      applied = true;
+      let alpha = current.alpha, out = false;
+      if (current.mixingFrom)
+        alpha *= this.applyMixingFrom(current, skeleton);
+      else if (current.trackTime >= current.trackEnd && !current.next) {
+        alpha = 0;
+        out = true;
+      }
+      current.mixedOut = out;
+      let animationLast = current.animationLast, animationTime = current.getAnimationTime(), applyTime = animationTime;
+      let applyEvents = events;
+      if (current.reverse) {
+        applyTime = current.animation.duration - applyTime;
+        applyEvents = null;
+      }
+      const timelines = current.animation.timelines;
+      const timelineCount = timelines.length;
+      if (i === 0 && alpha === 1) {
+        for (let ii = 0;ii < timelineCount; ii++) {
+          Utils3.webkit602BugfixHelper(alpha);
+          const timeline = timelines[ii];
+          if (timeline instanceof AttachmentTimeline2)
+            this.applyAttachmentTimeline(timeline, skeleton, applyTime, MixFrom.setup, true);
+          else
+            timeline.apply(skeleton, animationLast, applyTime, applyEvents, alpha, MixFrom.setup, false, false, false);
+        }
+      } else {
+        const timelineMode = current.timelineMode;
+        const retainAttachments = !out && alpha >= current.alphaAttachmentThreshold;
+        const add = current.additive, shortestRotation = add || current.shortestRotation;
+        const firstFrame = !shortestRotation && current.timelinesRotation.length !== timelineCount << 1;
+        if (firstFrame)
+          current.timelinesRotation.length = timelineCount << 1;
+        for (let ii = 0;ii < timelineCount; ii++) {
+          const timeline = timelines[ii];
+          const from = timelineMode[ii] & MODE;
+          if (!shortestRotation && timeline instanceof RotateTimeline2) {
+            this.applyRotateTimeline(timeline, skeleton, applyTime, alpha, from, current.timelinesRotation, ii << 1, firstFrame);
+          } else if (timeline instanceof AttachmentTimeline2) {
+            this.applyAttachmentTimeline(timeline, skeleton, applyTime, from, retainAttachments);
+          } else {
+            Utils3.webkit602BugfixHelper(alpha);
+            timeline.apply(skeleton, animationLast, applyTime, applyEvents, alpha, from, add, out, false);
+          }
+        }
+      }
+      if (current.reverse)
+        this.eventsReverse(current, animationLast, animationTime);
+      this.queueEvents(current, animationTime);
+      events.length = 0;
+      current.nextAnimationLast = animationTime;
+      current.nextTrackLast = current.trackTime;
+    }
+    const setupState = this.unkeyedState + ATTACH_SETUP;
+    const slots = skeleton.slots;
+    for (let i = 0, n = skeleton.slots.length;i < n; i++) {
+      const slot = slots[i];
+      if (slot.attachmentState === setupState) {
+        const attachmentName = slot.data.attachmentName;
+        slot.pose.setAttachment(!attachmentName ? null : skeleton.getAttachment(slot.data.index, attachmentName));
+      }
+    }
+    this.unkeyedState += 2;
+    this.queue.drain();
+    return applied;
+  }
+  applyMixingFrom(to, skeleton) {
+    const from = to.mixingFrom;
+    const fromMix = from.mixingFrom !== null ? this.applyMixingFrom(from, skeleton) : 1;
+    const mix = to.mix();
+    const a = from.alpha * fromMix, keep = 1 - mix * to.alpha;
+    const alphaMix = a * (1 - mix), alphaHold = keep > 0 ? alphaMix / keep : a;
+    const timelines = from.animation.timelines;
+    const timelineCount = timelines.length;
+    const timelineMode = from.timelineMode;
+    const timelineHoldMix = from.timelineHoldMix;
+    const retainAttachments = mix < from.mixAttachmentThreshold, drawOrder = mix < from.mixDrawOrderThreshold;
+    const add = from.additive, shortestRotation = add || from.shortestRotation;
+    const firstFrame = !shortestRotation && from.timelinesRotation.length !== timelineCount << 1;
+    if (firstFrame)
+      from.timelinesRotation.length = timelineCount << 1;
+    const timelinesRotation = from.timelinesRotation;
+    let animationLast = from.animationLast, animationTime = from.getAnimationTime(), applyTime = animationTime;
+    let events = null;
+    if (from.reverse)
+      applyTime = from.animation.duration - applyTime;
+    else if (mix < from.eventThreshold)
+      events = this.events;
+    from.totalAlpha = 0;
+    for (let i = 0;i < timelineCount; i++) {
+      const timeline = timelines[i];
+      const mode = timelineMode[i];
+      const mixFrom = mode & MODE;
+      let alpha = 0;
+      if ((mode & HOLD) !== 0) {
+        const holdMix = timelineHoldMix[i];
+        alpha = holdMix == null ? alphaHold : alphaHold * (1 - holdMix.mix());
+      } else {
+        if (!drawOrder && timeline instanceof DrawOrderTimeline2 && mixFrom === MixFrom.current)
+          continue;
+        alpha = alphaMix;
+      }
+      from.totalAlpha += alpha;
+      if (!shortestRotation && timeline instanceof RotateTimeline2) {
+        this.applyRotateTimeline(timeline, skeleton, applyTime, alpha, mixFrom, timelinesRotation, i << 1, firstFrame);
+      } else if (timeline instanceof AttachmentTimeline2)
+        this.applyAttachmentTimeline(timeline, skeleton, applyTime, mixFrom, retainAttachments && alpha >= from.alphaAttachmentThreshold);
+      else {
+        const out = !drawOrder || !(timeline instanceof DrawOrderTimeline2) || mixFrom === MixFrom.current;
+        timeline.apply(skeleton, animationLast, applyTime, events, alpha, mixFrom, add, out, false);
+      }
+    }
+    if (from.reverse && mix < from.eventThreshold)
+      this.eventsReverse(from, animationLast, animationTime);
+    if (to.mixDuration > 0)
+      this.queueEvents(from, animationTime);
+    this.events.length = 0;
+    from.nextAnimationLast = animationTime;
+    from.nextTrackLast = from.trackTime;
+    from.mixedOut = mix === 1;
+    return mix;
+  }
+  applyAttachmentTimeline(timeline, skeleton, time, from, retain) {
+    const slot = skeleton.slots[timeline.slotIndex];
+    if (!slot.bone.active)
+      return;
+    if (!retain && slot.attachmentState === this.unkeyedState + ATTACH_RETAIN)
+      return;
+    let setup = time < timeline.frames[0];
+    let name = null;
+    if (!setup) {
+      name = timeline.attachmentNames[Timeline2.search(timeline.frames, time)];
+      setup = !retain && name == null;
+    }
+    if (setup) {
+      if (from === MixFrom.current)
+        return;
+      name = slot.data.attachmentName;
+    }
+    slot.pose.setAttachment(name == null ? null : skeleton.getAttachment(slot.data.index, name));
+    if (retain)
+      slot.attachmentState = this.unkeyedState + ATTACH_RETAIN;
+    else if (!setup)
+      slot.attachmentState = this.unkeyedState + ATTACH_SETUP;
+  }
+  applyRotateTimeline(timeline, skeleton, time, alpha, from, timelinesRotation, i, firstFrame) {
+    if (firstFrame)
+      timelinesRotation[i] = 0;
+    if (alpha === 1) {
+      timeline.apply(skeleton, 0, time, null, 1, from, false, false, false);
+      return;
+    }
+    const bone = skeleton.bones[timeline.boneIndex];
+    if (!bone.active)
+      return;
+    const pose = bone.pose, setup = bone.data.setupPose;
+    const frames = timeline.frames;
+    let r1, r2;
+    if (time < frames[0]) {
+      switch (from) {
+        case MixFrom.setup: {
+          pose.rotation = setup.rotation;
+          return;
+        }
+        case MixFrom.current: {
+          return;
+        }
+      }
+      r1 = pose.rotation;
+      r2 = setup.rotation;
+    } else {
+      r1 = from === MixFrom.setup ? setup.rotation : pose.rotation;
+      r2 = setup.rotation + timeline.getCurveValue(time);
+    }
+    let total = 0, diff = r2 - r1;
+    diff -= Math.ceil(diff / 360 - 0.5) * 360;
+    if (diff === 0) {
+      total = timelinesRotation[i];
+      total = timelinesRotation[i] = MathUtils2.signum(total) * Math.ceil(Math.abs(total) / 360 - 0.5) * 360;
+    } else {
+      let lastTotal = 0, lastDiff = 0;
+      if (firstFrame) {
+        lastTotal = 0;
+        lastDiff = diff;
+      } else {
+        lastTotal = timelinesRotation[i];
+        lastDiff = timelinesRotation[i + 1];
+      }
+      const loops = lastTotal - lastTotal % 360;
+      total = diff + loops;
+      let current = diff >= 0, dir = lastTotal >= 0;
+      if (Math.abs(lastDiff) <= 90 && MathUtils2.signum(lastDiff) !== MathUtils2.signum(diff)) {
+        if (Math.abs(lastTotal - loops) > 180) {
+          total += 360 * MathUtils2.signum(lastTotal);
+          dir = current;
+        } else if (loops !== 0)
+          total -= 360 * MathUtils2.signum(lastTotal);
+        else
+          dir = current;
+      }
+      if (dir !== current)
+        total += 360 * MathUtils2.signum(lastTotal);
+      timelinesRotation[i] = total;
+    }
+    timelinesRotation[i + 1] = diff;
+    pose.rotation = r1 + total * alpha;
+  }
+  queueEvents(entry, animationTime) {
+    const { animationStart, animationEnd } = entry, duration = animationEnd - animationStart;
+    const reverse = entry.reverse;
+    let split = entry.trackLast % duration;
+    if (reverse)
+      split = duration - split;
+    const events = this.events;
+    let i = 0, n = events.length;
+    for (;i < n; i++) {
+      const event = events[i];
+      if (event.time < split !== reverse)
+        break;
+      if (event.time >= animationStart && event.time <= animationEnd)
+        this.queue.event(entry, event);
+    }
+    let complete = false;
+    if (entry.loop) {
+      if (duration === 0)
+        complete = true;
+      else {
+        const cycles = Math.floor(entry.trackTime / duration);
+        complete = cycles > 0 && cycles > Math.floor(entry.trackLast / duration);
+      }
+    } else
+      complete = animationTime >= animationEnd && entry.animationLast < animationEnd;
+    if (complete)
+      this.queue.complete(entry);
+    for (;i < n; i++) {
+      const event = events[i];
+      if (event.time >= animationStart && event.time <= animationEnd)
+        this.queue.event(entry, event);
+    }
+  }
+  eventsReverse(entry, animationLast, animationTime) {
+    const duration = entry.animation.duration, from = duration - animationLast, to = duration - animationTime;
+    const timelines = entry.animation.timelines;
+    for (let i = 0, n = entry.animation.timelines.length;i < n; i++) {
+      const eventTimeline = timelines[i];
+      if (!(eventTimeline instanceof EventTimeline2))
+        continue;
+      const timelineEvents = eventTimeline.events;
+      const frames = eventTimeline.frames;
+      const frameCount = frames.length;
+      if (from >= to) {
+        for (let ii = 0;ii < frameCount; ii++) {
+          if (frames[ii] < to)
+            continue;
+          if (frames[ii] >= from)
+            break;
+          this.events.push(timelineEvents[ii]);
+        }
+      } else {
+        for (let ii = 0;ii < frameCount; ii++) {
+          if (frames[ii] >= from)
+            break;
+          this.events.push(timelineEvents[ii]);
+        }
+        let ii = 0;
+        for (;ii < frameCount; ii++)
+          if (frames[ii] >= to)
+            break;
+        for (;ii < frameCount; ii++)
+          this.events.push(timelineEvents[ii]);
+      }
+    }
+  }
+  clearTracks() {
+    const oldDrainDisabled = this.queue.drainDisabled;
+    this.queue.drainDisabled = true;
+    for (let i = 0, n = this.tracks.length;i < n; i++)
+      this.clearTrack(i);
+    this.tracks.length = 0;
+    this.queue.drainDisabled = oldDrainDisabled;
+    this.queue.drain();
+  }
+  clearTrack(trackIndex) {
+    if (trackIndex < 0)
+      throw new Error("trackIndex must be >= 0.");
+    if (trackIndex >= this.tracks.length)
+      return;
+    const current = this.tracks[trackIndex];
+    if (!current)
+      return;
+    this.queue.end(current);
+    this.clearNext(current);
+    let entry = current;
+    while (true) {
+      const from = entry.mixingFrom;
+      if (!from)
+        break;
+      this.queue.end(from);
+      entry.mixingFrom = null;
+      entry.mixingTo = null;
+      entry = from;
+    }
+    this.tracks[current.trackIndex] = null;
+    this.queue.drain();
+  }
+  setTrack(index, current, interrupt) {
+    const from = this.expandToIndex(index);
+    this.tracks[index] = current;
+    current.previous = null;
+    if (from) {
+      from.next = null;
+      if (interrupt)
+        this.queue.interrupt(from);
+      current.mixingFrom = from;
+      from.mixingTo = current;
+      current.mixTime = 0;
+      from.timelinesRotation.length = 0;
+      from.mixedOut = false;
+    }
+    this.queue.start(current);
+  }
+  setAnimation(trackIndex, animationNameOrAnimation, loop = false) {
+    if (typeof animationNameOrAnimation === "string")
+      return this.setAnimation1(trackIndex, animationNameOrAnimation, loop);
+    return this.setAnimation2(trackIndex, animationNameOrAnimation, loop);
+  }
+  setAnimation1(trackIndex, animationName, loop = false) {
+    const animation = this.data.skeletonData.findAnimation(animationName);
+    if (!animation)
+      throw new Error(`Animation not found: ${animationName}`);
+    return this.setAnimation2(trackIndex, animation, loop);
+  }
+  setAnimation2(trackIndex, animation, loop = false) {
+    if (trackIndex < 0)
+      throw new Error("trackIndex must be >= 0.");
+    if (!animation)
+      throw new Error("animation cannot be null.");
+    let interrupt = true;
+    let current = this.expandToIndex(trackIndex);
+    if (current) {
+      if (current.nextTrackLast === -1 && current.animation === animation) {
+        this.tracks[trackIndex] = current.mixingFrom;
+        this.queue.interrupt(current);
+        this.queue.end(current);
+        this.clearNext(current);
+        current = current.mixingFrom;
+        interrupt = false;
+      } else
+        this.clearNext(current);
+    }
+    const entry = this.trackEntry(trackIndex, animation, loop, current);
+    this.setTrack(trackIndex, entry, interrupt);
+    this.queue.drain();
+    return entry;
+  }
+  addAnimation(trackIndex, animationNameOrAnimation, loop = false, delay = 0) {
+    if (typeof animationNameOrAnimation === "string")
+      return this.addAnimation1(trackIndex, animationNameOrAnimation, loop, delay);
+    return this.addAnimation2(trackIndex, animationNameOrAnimation, loop, delay);
+  }
+  addAnimation1(trackIndex, animationName, loop = false, delay = 0) {
+    const animation = this.data.skeletonData.findAnimation(animationName);
+    if (!animation)
+      throw new Error(`Animation not found: ${animationName}`);
+    return this.addAnimation2(trackIndex, animation, loop, delay);
+  }
+  addAnimation2(trackIndex, animation, loop = false, delay = 0) {
+    if (trackIndex < 0)
+      throw new Error("trackIndex must be >= 0.");
+    if (!animation)
+      throw new Error("animation cannot be null.");
+    let last = this.expandToIndex(trackIndex);
+    if (last) {
+      while (last.next)
+        last = last.next;
+    }
+    const entry = this.trackEntry(trackIndex, animation, loop, last);
+    if (!last) {
+      this.setTrack(trackIndex, entry, true);
+      this.queue.drain();
+      if (delay < 0)
+        delay = 0;
+    } else {
+      last.next = entry;
+      entry.previous = last;
+      if (delay <= 0)
+        delay = Math.max(delay + last.getTrackComplete() - entry.mixDuration, 0);
+    }
+    entry.delay = delay;
+    return entry;
+  }
+  setEmptyAnimation(trackIndex, mixDuration = 0) {
+    const entry = this.setAnimation(trackIndex, AnimationState3.emptyAnimation, false);
+    entry.mixDuration = mixDuration;
+    entry.trackEnd = mixDuration;
+    return entry;
+  }
+  addEmptyAnimation(trackIndex, mixDuration = 0, delay = 0) {
+    const entry = this.addAnimation(trackIndex, AnimationState3.emptyAnimation, false, delay);
+    if (delay <= 0)
+      entry.delay = Math.max(entry.delay + entry.mixDuration - mixDuration, 0);
+    entry.mixDuration = mixDuration;
+    entry.trackEnd = mixDuration;
+    return entry;
+  }
+  setEmptyAnimations(mixDuration = 0) {
+    const oldDrainDisabled = this.queue.drainDisabled;
+    this.queue.drainDisabled = true;
+    for (let i = 0, n = this.tracks.length;i < n; i++) {
+      const current = this.tracks[i];
+      if (current)
+        this.setEmptyAnimation(current.trackIndex, mixDuration);
+    }
+    this.queue.drainDisabled = oldDrainDisabled;
+    this.queue.drain();
+  }
+  expandToIndex(index) {
+    if (index < this.tracks.length)
+      return this.tracks[index];
+    Utils3.ensureArrayCapacity(this.tracks, index + 1, null);
+    this.tracks.length = index + 1;
+    return null;
+  }
+  trackEntry(trackIndex, animation, loop, last) {
+    const entry = this.trackEntryPool.obtain();
+    entry.reset();
+    entry.trackIndex = trackIndex;
+    entry.animation = animation;
+    entry.loop = loop;
+    entry.additive = false;
+    entry.reverse = false;
+    entry.shortestRotation = false;
+    entry.eventThreshold = 0;
+    entry.alphaAttachmentThreshold = 0;
+    entry.mixAttachmentThreshold = 0;
+    entry.mixDrawOrderThreshold = 0;
+    entry.animationStart = 0;
+    entry.animationEnd = animation.duration;
+    entry.animationLast = -1;
+    entry.nextAnimationLast = -1;
+    entry.delay = 0;
+    entry.trackTime = 0;
+    entry.trackLast = -1;
+    entry.nextTrackLast = -1;
+    entry.trackEnd = Number.MAX_VALUE;
+    entry.timeScale = 1;
+    entry.alpha = 1;
+    entry.mixTime = 0;
+    entry.mixDuration = !last ? 0 : this.data.getMix(last.animation, animation);
+    entry.totalAlpha = 0;
+    entry.mixedOut = false;
+    return entry;
+  }
+  clearNext(entry) {
+    let next = entry.next;
+    while (next) {
+      this.queue.dispose(next);
+      next = next.next;
+    }
+    entry.next = null;
+  }
+  _animationsChanged() {
+    this.animationsChanged = false;
+    const tracks = this.tracks;
+    for (let i = 0, n = tracks.length;i < n; i++) {
+      const track = tracks[i];
+      if (!track || track.delay > 0)
+        continue;
+      let entry = track;
+      while (entry.mixingFrom)
+        entry = entry.mixingFrom;
+      do {
+        this.computeHold(entry, track);
+        entry = entry.mixingTo;
+      } while (entry);
+    }
+    this.propertyIds.clear();
+  }
+  computeHold(entry, track) {
+    const timelines = entry.animation.timelines;
+    const timelinesCount = entry.animation.timelines.length;
+    const timelineMode = entry.timelineMode;
+    timelineMode.length = timelinesCount;
+    const timelineHoldMix = entry.timelineHoldMix;
+    timelineHoldMix.length = 0;
+    const add = entry.additive;
+    const to = entry.mixingTo;
+    for (let i = 0;i < timelinesCount; i++) {
+      const timeline = timelines[i];
+      const ids = timeline.propertyIds;
+      const from = this.from(track, timeline, ids);
+      if (add && timeline.additive) {
+        timelineMode[i] = from;
+        continue;
+      }
+      if (to === null || timeline.instant || to.additive && timeline.additive || !to.animation?.hasTimeline(ids))
+        timelineMode[i] = from;
+      else {
+        timelineMode[i] = from | HOLD;
+        for (let next = to.mixingTo;next != null; next = next.mixingTo) {
+          if (next.additive && timeline.additive || !next.animation?.hasTimeline(ids)) {
+            timelineHoldMix[i] = next;
+            break;
+          }
+        }
+      }
+    }
+  }
+  from(track, timeline, ids) {
+    const propertyIds = this.propertyIds;
+    let from = SETUP2;
+    for (let i = 0, n = ids.length;i < n; i++) {
+      const owner = propertyIds.get(ids[i]);
+      if (owner === undefined) {
+        propertyIds.set(ids[i], track);
+      } else {
+        if (owner !== track) {
+          while (++i < n)
+            if (!propertyIds.has(ids[i]))
+              propertyIds.set(ids[i], track);
+          return CURRENT2;
+        }
+        from = FIRST2;
+      }
+    }
+    if (timeline instanceof DrawOrderFolderTimeline) {
+      const first = propertyIds.get(DrawOrderTimeline2.propertyID);
+      if (first != null)
+        return first !== track ? CURRENT2 : FIRST2;
+    }
+    return from;
+  }
+  getTrack(trackIndex) {
+    if (trackIndex < 0)
+      throw new Error("trackIndex must be >= 0.");
+    if (trackIndex >= this.tracks.length)
+      return null;
+    return this.tracks[trackIndex];
+  }
+  addListener(listener) {
+    if (!listener)
+      throw new Error("listener cannot be null.");
+    this.listeners.push(listener);
+  }
+  removeListener(listener) {
+    const index = this.listeners.indexOf(listener);
+    if (index >= 0)
+      this.listeners.splice(index, 1);
+  }
+  clearListeners() {
+    this.listeners.length = 0;
+  }
+  clearListenerNotifications() {
+    this.queue.clear();
+  }
+}
+
+class TrackEntry2 {
+  animation = null;
+  previous = null;
+  next = null;
+  mixingFrom = null;
+  mixingTo = null;
+  listener = null;
+  trackIndex = 0;
+  loop = false;
+  additive = false;
+  reverse = false;
+  shortestRotation = false;
+  eventThreshold = 0;
+  mixAttachmentThreshold = 0;
+  alphaAttachmentThreshold = 0;
+  mixDrawOrderThreshold = 0;
+  animationStart = 0;
+  animationEnd = 0;
+  animationLast = 0;
+  nextAnimationLast = 0;
+  delay = 0;
+  trackTime = 0;
+  trackLast = 0;
+  nextTrackLast = 0;
+  trackEnd = 0;
+  timeScale = 0;
+  alpha = 0;
+  mixTime = 0;
+  mixDuration = 0;
+  totalAlpha = 0;
+  mixedOut = false;
+  mixInterpolation = Interpolation2.linear;
+  setMixDuration(mixDuration, delay) {
+    this.mixDuration = mixDuration;
+    if (delay !== undefined) {
+      if (delay <= 0)
+        delay = this.previous == null ? 0 : Math.max(delay + this.previous.getTrackComplete() - mixDuration, 0);
+      this.delay = delay;
+    }
+  }
+  setMixInterpolation(mixInterpolation) {
+    if (!mixInterpolation)
+      throw new Error("mixInterpolation cannot be null.");
+    this.mixInterpolation = mixInterpolation;
+  }
+  mix() {
+    if (this.mixDuration === 0)
+      return 1;
+    let mix = this.mixTime / this.mixDuration;
+    if (mix >= 1)
+      return 1;
+    if (this.mixInterpolation === Interpolation2.linear)
+      return mix;
+    mix = this.mixInterpolation.apply(mix);
+    if (mix < 0)
+      return 0;
+    if (mix > 1)
+      return 1;
+    return mix;
+  }
+  timelineMode = [];
+  timelineHoldMix = [];
+  timelinesRotation = [];
+  reset() {
+    this.next = null;
+    this.previous = null;
+    this.mixingFrom = null;
+    this.mixingTo = null;
+    this.mixInterpolation = Interpolation2.linear;
+    this.animation = null;
+    this.listener = null;
+    this.timelineMode.length = 0;
+    this.timelineHoldMix.length = 0;
+    this.timelinesRotation.length = 0;
+  }
+  getAnimationTime() {
+    if (!this.loop)
+      return Math.min(this.trackTime + this.animationStart, this.animationEnd);
+    const duration = this.animationEnd - this.animationStart;
+    if (duration === 0)
+      return this.animationStart;
+    return this.trackTime % duration + this.animationStart;
+  }
+  setAnimationLast(animationLast) {
+    this.animationLast = animationLast;
+    this.nextAnimationLast = animationLast;
+  }
+  isComplete() {
+    return this.trackTime >= this.animationEnd - this.animationStart;
+  }
+  resetRotationDirections() {
+    this.timelinesRotation.length = 0;
+  }
+  getTrackComplete() {
+    const duration = this.animationEnd - this.animationStart;
+    if (duration !== 0) {
+      if (this.loop)
+        return duration * (1 + (this.trackTime / duration | 0));
+      if (this.trackTime < duration)
+        return duration;
+    }
+    return this.trackTime;
+  }
+  wasApplied() {
+    return this.nextTrackLast !== -1;
+  }
+  isNextReady() {
+    return this.next != null && this.nextTrackLast - this.next.delay >= 0;
+  }
+}
+
+class EventQueue2 {
+  objects = [];
+  drainDisabled = false;
+  animState;
+  constructor(animState) {
+    this.animState = animState;
+  }
+  start(entry) {
+    this.objects.push(EventType2.start);
+    this.objects.push(entry);
+    this.animState.animationsChanged = true;
+  }
+  interrupt(entry) {
+    this.objects.push(EventType2.interrupt);
+    this.objects.push(entry);
+  }
+  end(entry) {
+    this.objects.push(EventType2.end);
+    this.objects.push(entry);
+    this.animState.animationsChanged = true;
+  }
+  dispose(entry) {
+    this.objects.push(EventType2.dispose);
+    this.objects.push(entry);
+  }
+  complete(entry) {
+    this.objects.push(EventType2.complete);
+    this.objects.push(entry);
+  }
+  event(entry, event) {
+    this.objects.push(EventType2.event);
+    this.objects.push(entry);
+    this.objects.push(event);
+  }
+  drain() {
+    if (this.drainDisabled)
+      return;
+    this.drainDisabled = true;
+    for (let i = 0;i < this.objects.length; i += 2) {
+      const objects = this.objects;
+      const type = objects[i];
+      const entry = objects[i + 1];
+      const listeners = this.animState.listeners.slice();
+      switch (type) {
+        case EventType2.start:
+          if (entry.listener?.start)
+            entry.listener.start(entry);
+          for (let ii = 0;ii < listeners.length; ii++) {
+            const listener = listeners[ii];
+            if (listener.start)
+              listener.start(entry);
+          }
+          break;
+        case EventType2.interrupt:
+          if (entry.listener?.interrupt)
+            entry.listener.interrupt(entry);
+          for (let ii = 0;ii < listeners.length; ii++) {
+            const listener = listeners[ii];
+            if (listener.interrupt)
+              listener.interrupt(entry);
+          }
+          break;
+        case EventType2.end:
+          if (entry.listener?.end)
+            entry.listener.end(entry);
+          for (let ii = 0;ii < listeners.length; ii++) {
+            const listener = listeners[ii];
+            if (listener.end)
+              listener.end(entry);
+          }
+        case EventType2.dispose:
+          if (entry.listener?.dispose)
+            entry.listener.dispose(entry);
+          for (let ii = 0;ii < listeners.length; ii++) {
+            const listener = listeners[ii];
+            if (listener.dispose)
+              listener.dispose(entry);
+          }
+          this.animState.trackEntryPool.free(entry);
+          break;
+        case EventType2.complete:
+          if (entry.listener?.complete)
+            entry.listener.complete(entry);
+          for (let ii = 0;ii < listeners.length; ii++) {
+            const listener = listeners[ii];
+            if (listener.complete)
+              listener.complete(entry);
+          }
+          break;
+        case EventType2.event: {
+          const event = objects[i++ + 2];
+          if (entry.listener?.event)
+            entry.listener.event(entry, event);
+          for (let ii = 0;ii < listeners.length; ii++) {
+            const listener = listeners[ii];
+            if (listener.event)
+              listener.event(entry, event);
+          }
+          break;
+        }
+      }
+    }
+    this.clear();
+    this.drainDisabled = false;
+  }
+  clear() {
+    this.objects.length = 0;
+  }
+}
+var EventType2;
+(function(EventType) {
+  EventType[EventType["start"] = 0] = "start";
+  EventType[EventType["interrupt"] = 1] = "interrupt";
+  EventType[EventType["end"] = 2] = "end";
+  EventType[EventType["dispose"] = 3] = "dispose";
+  EventType[EventType["complete"] = 4] = "complete";
+  EventType[EventType["event"] = 5] = "event";
+})(EventType2 || (EventType2 = {}));
+
+class AnimationStateAdapter2 {
+  start(entry) {}
+  interrupt(entry) {}
+  end(entry) {}
+  dispose(entry) {}
+  complete(entry) {}
+  event(entry, event) {}
+}
+var CURRENT2 = 0;
+var SETUP2 = 1;
+var FIRST2 = 2;
+var MODE = 3;
+var HOLD = 4;
+var ATTACH_SETUP = 1;
+var ATTACH_RETAIN = 2;
+// node_modules/spine-webgl-4.3/node_modules/@esotericsoftware/spine-core/dist/AnimationStateData.js
+class AnimationStateData3 {
+  skeletonData;
+  animationToMixTime = {};
+  defaultMix = 0;
+  constructor(skeletonData) {
+    if (!skeletonData)
+      throw new Error("skeletonData cannot be null.");
+    this.skeletonData = skeletonData;
+  }
+  setMix(from, to, duration) {
+    if (typeof from === "string")
+      return this.setMix1(from, to, duration);
+    return this.setMix2(from, to, duration);
+  }
+  setMix1(fromName, toName, duration) {
+    const from = this.skeletonData.findAnimation(fromName);
+    if (!from)
+      throw new Error(`Animation not found: ${fromName}`);
+    const to = this.skeletonData.findAnimation(toName);
+    if (!to)
+      throw new Error(`Animation not found: ${toName}`);
+    this.setMix2(from, to, duration);
+  }
+  setMix2(from, to, duration) {
+    if (!from)
+      throw new Error("from cannot be null.");
+    if (!to)
+      throw new Error("to cannot be null.");
+    const key = `${from.name}.${to.name}`;
+    this.animationToMixTime[key] = duration;
+  }
+  getMix(from, to) {
+    const key = `${from.name}.${to.name}`;
+    const value = this.animationToMixTime[key];
+    return value === undefined ? this.defaultMix : value;
+  }
+}
+// node_modules/spine-webgl-4.3/node_modules/@esotericsoftware/spine-core/dist/AssetManagerBase.js
+class AssetManagerBase3 {
+  textureLoader;
+  pathPrefix;
+  downloader;
+  cache;
+  errors = {};
+  toLoad = 0;
+  loaded = 0;
+  texturePmaInfo = {};
+  constructor(textureLoader, pathPrefix = "", downloader = new Downloader2, cache = new AssetCache) {
+    this.textureLoader = textureLoader;
+    this.pathPrefix = pathPrefix;
+    this.downloader = downloader;
+    this.cache = cache;
+  }
+  start(path) {
+    this.toLoad++;
+    return this.pathPrefix + path;
+  }
+  success(callback, path, asset) {
+    this.toLoad--;
+    this.loaded++;
+    this.cache.assets[path] = asset;
+    this.cache.assetsRefCount[path] = (this.cache.assetsRefCount[path] || 0) + 1;
+    if (callback)
+      callback(path, asset);
+  }
+  error(callback, path, message) {
+    this.toLoad--;
+    this.loaded++;
+    this.errors[path] = message;
+    if (callback)
+      callback(path, message);
+  }
+  loadAll() {
+    const promise = new Promise((resolve, reject) => {
+      const check = () => {
+        if (this.isLoadingComplete()) {
+          if (this.hasErrors())
+            reject(this.errors);
+          else
+            resolve(this);
+          return;
+        }
+        requestAnimationFrame(check);
+      };
+      requestAnimationFrame(check);
+    });
+    return promise;
+  }
+  setRawDataURI(path, data) {
+    this.downloader.rawDataUris[this.pathPrefix + path] = data;
+  }
+  loadBinary(path, success = () => {}, error = () => {}) {
+    path = this.start(path);
+    if (this.reuseAssets(path, success, error))
+      return;
+    this.cache.assetsLoaded[path] = new Promise((resolve, reject) => {
+      this.downloader.downloadBinary(path, (data) => {
+        this.success(success, path, data);
+        resolve(data);
+      }, (status2, responseText) => {
+        const errorMsg = `Couldn't load binary ${path}: status ${status2}, ${responseText}`;
+        this.error(error, path, errorMsg);
+        reject(errorMsg);
+      });
+    });
+  }
+  loadText(path, success = () => {}, error = () => {}) {
+    path = this.start(path);
+    this.downloader.downloadText(path, (data) => {
+      this.success(success, path, data);
+    }, (status2, responseText) => {
+      this.error(error, path, `Couldn't load text ${path}: status ${status2}, ${responseText}`);
+    });
+  }
+  loadJson(path, success = () => {}, error = () => {}) {
+    path = this.start(path);
+    if (this.reuseAssets(path, success, error))
+      return;
+    this.cache.assetsLoaded[path] = new Promise((resolve, reject) => {
+      this.downloader.downloadJson(path, (data) => {
+        this.success(success, path, data);
+        resolve(data);
+      }, (status2, responseText) => {
+        const errorMsg = `Couldn't load JSON ${path}: status ${status2}, ${responseText}`;
+        this.error(error, path, errorMsg);
+        reject(errorMsg);
+      });
+    });
+  }
+  reuseAssets(path, success = () => {}, error = () => {}) {
+    const loadedStatus = this.cache.getAsset(path);
+    const alreadyExistsOrLoading = loadedStatus !== undefined;
+    if (alreadyExistsOrLoading) {
+      this.cache.assetsLoaded[path] = loadedStatus.then((data) => {
+        data = data instanceof Image || data instanceof ImageBitmap ? this.textureLoader(data) : data;
+        this.success(success, path, data);
+        return data;
+      }).catch((errorMsg) => {
+        this.error(error, path, errorMsg);
+        return;
+      });
+    }
+    return alreadyExistsOrLoading;
+  }
+  loadTexture(path, success = () => {}, error = () => {}) {
+    path = this.start(path);
+    if (this.reuseAssets(path, success, error))
+      return;
+    const pma = this.texturePmaInfo[path];
+    this.cache.assetsLoaded[path] = new Promise((resolve, reject) => {
+      const isBrowser = !!(typeof window !== "undefined" && typeof navigator !== "undefined" && window.document);
+      const isWebWorker = !isBrowser;
+      if (isWebWorker) {
+        fetch(path, { mode: "cors" }).then((response) => {
+          if (response.ok)
+            return response.blob();
+          const errorMsg = `Couldn't load image: ${path}`;
+          this.error(error, path, `Couldn't load image: ${path}`);
+          reject(errorMsg);
+        }).then((blob) => {
+          return blob ? createImageBitmap(blob, { premultiplyAlpha: "none", colorSpaceConversion: "none" }) : null;
+        }).then((bitmap) => {
+          if (bitmap) {
+            const texture = this.createTexture(path, pma, bitmap);
+            this.success(success, path, texture);
+            resolve(texture);
+          }
+        });
+      } else {
+        const image = new Image;
+        image.crossOrigin = "anonymous";
+        image.onload = () => {
+          const texture = this.createTexture(path, pma, image);
+          this.success(success, path, texture);
+          resolve(texture);
+        };
+        image.onerror = () => {
+          const errorMsg = `Couldn't load image: ${path}`;
+          this.error(error, path, errorMsg);
+          reject(errorMsg);
+        };
+        if (this.downloader.rawDataUris[path])
+          path = this.downloader.rawDataUris[path];
+        image.src = path;
+      }
+    });
+  }
+  loadTextureAtlas(path, success = () => {}, error = () => {}, fileAlias) {
+    const index = path.lastIndexOf("/");
+    const parent = index >= 0 ? path.substring(0, index + 1) : "";
+    path = this.start(path);
+    if (this.reuseAssets(path, success, error))
+      return;
+    this.cache.assetsLoaded[path] = new Promise((resolve, reject) => {
+      this.downloader.downloadText(path, (atlasText) => {
+        try {
+          const atlas = this.createTextureAtlas(atlasText, parent, path, fileAlias);
+          let toLoad = atlas.pages.length, abort = false;
+          if (toLoad === 0) {
+            this.success(success, path, atlas);
+            resolve(atlas);
+            return;
+          }
+          for (const page of atlas.pages) {
+            this.loadTexture(this.texturePath(parent, page.name, fileAlias), (imagePath, texture) => {
+              if (!abort) {
+                page.setTexture(texture);
+                if (--toLoad === 0) {
+                  this.success(success, path, atlas);
+                  resolve(atlas);
+                }
+              }
+            }, (imagePath, message) => {
+              if (!abort) {
+                const errorMsg = `Couldn't load texture ${path} page image: ${imagePath}`;
+                this.error(error, path, errorMsg);
+                reject(errorMsg);
+              }
+              abort = true;
+            });
+          }
+        } catch (e) {
+          const errorMsg = `Couldn't parse texture atlas ${path}: ${e.message}`;
+          this.error(error, path, errorMsg);
+          reject(errorMsg);
+        }
+      }, (status2, responseText) => {
+        const errorMsg = `Couldn't load texture atlas ${path}: status ${status2}, ${responseText}`;
+        this.error(error, path, errorMsg);
+        reject(errorMsg);
+      });
+    });
+  }
+  loadTextureAtlasButNoTextures(path, success = () => {}, error = () => {}) {
+    const index = path.lastIndexOf("/");
+    const parent = index >= 0 ? path.substring(0, index + 1) : "";
+    path = this.start(path);
+    if (this.reuseAssets(path, success, error))
+      return;
+    this.cache.assetsLoaded[path] = new Promise((resolve, reject) => {
+      this.downloader.downloadText(path, (atlasText) => {
+        try {
+          const atlas = this.createTextureAtlas(atlasText, parent, path);
+          this.success(success, path, atlas);
+          resolve(atlas);
+        } catch (e) {
+          const errorMsg = `Couldn't parse texture atlas ${path}: ${e.message}`;
+          this.error(error, path, errorMsg);
+          reject(errorMsg);
+        }
+      }, (status2, responseText) => {
+        const errorMsg = `Couldn't load texture atlas ${path}: status ${status2}, ${responseText}`;
+        this.error(error, path, errorMsg);
+        reject(errorMsg);
+      });
+    });
+  }
+  async loadBinaryAsync(path) {
+    return new Promise((resolve, reject) => {
+      this.loadBinary(path, (_, binary) => resolve(binary), (_, message) => reject(message));
+    });
+  }
+  async loadJsonAsync(path) {
+    return new Promise((resolve, reject) => {
+      this.loadJson(path, (_, object) => resolve(object), (_, message) => reject(message));
+    });
+  }
+  async loadTextureAsync(path) {
+    return new Promise((resolve, reject) => {
+      this.loadTexture(path, (_, texture) => resolve(texture), (_, message) => reject(message));
+    });
+  }
+  async loadTextureAtlasAsync(path) {
+    return new Promise((resolve, reject) => {
+      this.loadTextureAtlas(path, (_, atlas) => resolve(atlas), (_, message) => reject(message));
+    });
+  }
+  async loadTextureAtlasButNoTexturesAsync(path) {
+    return new Promise((resolve, reject) => {
+      this.loadTextureAtlasButNoTextures(path, (_, atlas) => resolve(atlas), (_, message) => reject(message));
+    });
+  }
+  setCache(cache) {
+    this.cache = cache;
+  }
+  get(path) {
+    return this.cache.assets[this.pathPrefix + path];
+  }
+  require(path) {
+    path = this.pathPrefix + path;
+    const asset = this.cache.assets[path];
+    if (asset)
+      return asset;
+    const error = this.errors[path];
+    throw Error(`Asset not found: ${path}${error ? `
+${error}` : ""}`);
+  }
+  remove(path) {
+    path = this.pathPrefix + path;
+    const asset = this.cache.assets[path];
+    if (asset.dispose)
+      asset.dispose();
+    delete this.cache.assets[path];
+    delete this.cache.assetsRefCount[path];
+    delete this.cache.assetsLoaded[path];
+    return asset;
+  }
+  removeAll() {
+    for (const path in this.cache.assets) {
+      const asset = this.cache.assets[path];
+      if (asset.dispose)
+        asset.dispose();
+    }
+    this.cache.assets = {};
+    this.cache.assetsLoaded = {};
+    this.cache.assetsRefCount = {};
+  }
+  isLoadingComplete() {
+    return this.toLoad === 0;
+  }
+  getToLoad() {
+    return this.toLoad;
+  }
+  getLoaded() {
+    return this.loaded;
+  }
+  dispose() {
+    this.removeAll();
+  }
+  disposeAsset(path) {
+    const asset = this.cache.assets[path];
+    if (asset instanceof TextureAtlas3) {
+      asset.dispose();
+      return;
+    }
+    this.disposeAssetInternal(path);
+  }
+  hasErrors() {
+    return Object.keys(this.errors).length > 0;
+  }
+  getErrors() {
+    return this.errors;
+  }
+  disposeAssetInternal(path) {
+    if (this.cache.assetsRefCount[path] > 0 && --this.cache.assetsRefCount[path] === 0) {
+      return this.remove(path);
+    }
+  }
+  createTextureAtlas(atlasText, parentPath, path, fileAlias) {
+    const atlas = new TextureAtlas3(atlasText);
+    atlas.dispose = () => {
+      if (this.cache.assetsRefCount[path] <= 0)
+        return;
+      this.disposeAssetInternal(path);
+      for (const page of atlas.pages) {
+        page.texture?.dispose();
+      }
+    };
+    for (const page of atlas.pages) {
+      const texturePath = this.texturePath(parentPath, page.name, fileAlias);
+      this.texturePmaInfo[this.pathPrefix + texturePath] = page.pma;
+    }
+    return atlas;
+  }
+  createTexture(path, pma, image) {
+    const texture = this.textureLoader(image, pma);
+    const textureDispose = texture.dispose.bind(texture);
+    texture.dispose = () => {
+      if (this.disposeAssetInternal(path))
+        textureDispose();
+    };
+    return texture;
+  }
+  texturePath(parentPath, pageName, fileAlias) {
+    if (!fileAlias)
+      return parentPath + pageName;
+    return fileAlias[pageName];
+  }
+}
+
+class AssetCache {
+  assets = {};
+  assetsRefCount = {};
+  assetsLoaded = {};
+  static AVAILABLE_CACHES = new Map;
+  static getCache(id) {
+    const cache = AssetCache.AVAILABLE_CACHES.get(id);
+    if (cache)
+      return cache;
+    const newCache = new AssetCache;
+    AssetCache.AVAILABLE_CACHES.set(id, newCache);
+    return newCache;
+  }
+  async addAsset(path, asset) {
+    this.assetsLoaded[path] = Promise.resolve(asset);
+    this.assets[path] = asset;
+    return asset;
+  }
+  getAsset(path) {
+    return this.assetsLoaded[path];
+  }
+}
+
+class Downloader2 {
+  callbacks = {};
+  rawDataUris = {};
+  dataUriToString(dataUri) {
+    if (!dataUri.startsWith("data:")) {
+      throw new Error("Not a data URI.");
+    }
+    let base64Idx = dataUri.indexOf("base64,");
+    if (base64Idx !== -1) {
+      base64Idx += "base64,".length;
+      return new TextDecoder("utf-8").decode(this.base64ToUint8Array(dataUri.substr(base64Idx)));
+    } else {
+      return dataUri.substr(dataUri.indexOf(",") + 1);
+    }
+  }
+  base64ToUint8Array(base64) {
+    var binary_string = atob(base64);
+    var len = binary_string.length;
+    var bytes = new Uint8Array(len);
+    for (let i = 0;i < len; i++) {
+      bytes[i] = binary_string.charCodeAt(i);
+    }
+    return bytes;
+  }
+  dataUriToUint8Array(dataUri) {
+    if (!dataUri.startsWith("data:")) {
+      throw new Error("Not a data URI.");
+    }
+    let base64Idx = dataUri.indexOf("base64,");
+    if (base64Idx === -1)
+      throw new Error("Not a binary data URI.");
+    base64Idx += "base64,".length;
+    return this.base64ToUint8Array(dataUri.substr(base64Idx));
+  }
+  downloadText(url, success, error) {
+    if (this.start(url, success, error))
+      return;
+    const rawDataUri = this.rawDataUris[url];
+    if (rawDataUri && !rawDataUri.includes(".")) {
+      try {
+        this.finish(url, 200, this.dataUriToString(rawDataUri));
+      } catch (e) {
+        this.finish(url, 400, JSON.stringify(e));
+      }
+      return;
+    }
+    const request = new XMLHttpRequest;
+    request.overrideMimeType("text/html");
+    request.open("GET", rawDataUri ? rawDataUri : url, true);
+    const done = () => {
+      this.finish(url, request.status, request.responseText);
+    };
+    request.onload = done;
+    request.onerror = done;
+    request.send();
+  }
+  downloadJson(url, success, error) {
+    this.downloadText(url, (data) => {
+      success(JSON.parse(data));
+    }, error);
+  }
+  downloadBinary(url, success, error) {
+    if (this.start(url, success, error))
+      return;
+    const rawDataUri = this.rawDataUris[url];
+    if (rawDataUri && !rawDataUri.includes(".")) {
+      try {
+        this.finish(url, 200, this.dataUriToUint8Array(rawDataUri));
+      } catch (e) {
+        this.finish(url, 400, JSON.stringify(e));
+      }
+      return;
+    }
+    const request = new XMLHttpRequest;
+    request.open("GET", rawDataUri ? rawDataUri : url, true);
+    request.responseType = "arraybuffer";
+    const onerror = () => {
+      this.finish(url, request.status, request.response);
+    };
+    request.onload = () => {
+      if (request.status === 200 || request.status === 0)
+        this.finish(url, 200, new Uint8Array(request.response));
+      else
+        onerror();
+    };
+    request.onerror = onerror;
+    request.send();
+  }
+  start(url, success, error) {
+    let callbacks = this.callbacks[url];
+    try {
+      if (callbacks)
+        return true;
+      this.callbacks[url] = callbacks = [];
+    } finally {
+      callbacks.push(success, error);
+    }
+  }
+  finish(url, status2, data) {
+    const callbacks = this.callbacks[url];
+    delete this.callbacks[url];
+    if (status2 === 200 || status2 === 0) {
+      for (let i = 0, n = callbacks.length;i < n; i += 2)
+        callbacks[i](data);
+    } else {
+      for (let i = 1, n = callbacks.length;i < n; i += 2)
+        callbacks[i](status2, data);
+    }
+  }
+}
+// node_modules/spine-webgl-4.3/node_modules/@esotericsoftware/spine-core/dist/attachments/BoundingBoxAttachment.js
+class BoundingBoxAttachment3 extends VertexAttachment2 {
+  color = new Color2(1, 1, 1, 1);
+  constructor(name) {
+    super(name);
+  }
+  copy() {
+    const copy = new BoundingBoxAttachment3(this.name);
+    this.copyTo(copy);
+    copy.color.setFromColor(this.color);
+    return copy;
+  }
+}
+
+// node_modules/spine-webgl-4.3/node_modules/@esotericsoftware/spine-core/dist/attachments/ClippingAttachment.js
+class ClippingAttachment3 extends VertexAttachment2 {
+  endSlot = null;
+  convex = false;
+  inverse = false;
+  color = new Color2(0.2275, 0.2275, 0.8078, 1);
+  constructor(name) {
+    super(name);
+  }
+  copy() {
+    const copy = new ClippingAttachment3(this.name);
+    this.copyTo(copy);
+    copy.endSlot = this.endSlot;
+    copy.convex = this.convex;
+    copy.inverse = this.inverse;
+    copy.color.setFromColor(this.color);
+    return copy;
+  }
+}
+
+// node_modules/spine-webgl-4.3/node_modules/@esotericsoftware/spine-core/dist/attachments/PathAttachment.js
+class PathAttachment3 extends VertexAttachment2 {
+  lengths = [];
+  closed = false;
+  constantSpeed = false;
+  color = new Color2(1, 1, 1, 1);
+  constructor(name) {
+    super(name);
+  }
+  copy() {
+    const copy = new PathAttachment3(this.name);
+    this.copyTo(copy);
+    copy.lengths = [];
+    Utils3.arrayCopy(this.lengths, 0, copy.lengths, 0, this.lengths.length);
+    copy.closed = this.closed;
+    copy.constantSpeed = this.constantSpeed;
+    copy.color.setFromColor(this.color);
+    return copy;
+  }
+}
+
+// node_modules/spine-webgl-4.3/node_modules/@esotericsoftware/spine-core/dist/attachments/PointAttachment.js
+class PointAttachment3 extends VertexAttachment2 {
+  x = 0;
+  y = 0;
+  rotation = 0;
+  color = new Color2(0.38, 0.94, 0, 1);
+  constructor(name) {
+    super(name);
+  }
+  computeWorldPosition(bone, point) {
+    point.x = this.x * bone.a + this.y * bone.b + bone.worldX;
+    point.y = this.x * bone.c + this.y * bone.d + bone.worldY;
+    return point;
+  }
+  computeWorldRotation(bone) {
+    const r = this.rotation * MathUtils2.degRad, cos = Math.cos(r), sin = Math.sin(r);
+    const x = cos * bone.a + sin * bone.b;
+    const y = cos * bone.c + sin * bone.d;
+    return MathUtils2.atan2Deg(y, x);
+  }
+  copy() {
+    const copy = new PointAttachment3(this.name);
+    copy.x = this.x;
+    copy.y = this.y;
+    copy.rotation = this.rotation;
+    copy.color.setFromColor(this.color);
+    return copy;
+  }
+}
+
+// node_modules/spine-webgl-4.3/node_modules/@esotericsoftware/spine-core/dist/AtlasAttachmentLoader.js
+class AtlasAttachmentLoader3 {
+  atlas;
+  allowMissingRegions;
+  constructor(atlas, allowMissingRegions = false) {
+    this.atlas = atlas;
+    this.allowMissingRegions = allowMissingRegions;
+  }
+  findRegions(name, basePath, sequence) {
+    const regions = sequence.regions;
+    for (let i = 0, n = regions.length;i < n; i++)
+      regions[i] = this.findRegion(name, sequence.getPath(basePath, i));
+  }
+  findRegion(name, path) {
+    const region = this.atlas.findRegion(path);
+    if (!region && !this.allowMissingRegions)
+      throw new Error(`Region not found in atlas: ${path} (attachment: ${name})`);
+    return region;
+  }
+  newRegionAttachment(skin, placeholder, name, path, sequence) {
+    this.findRegions(name, path, sequence);
+    return new RegionAttachment3(name, sequence);
+  }
+  newMeshAttachment(skin, placeholder, name, path, sequence) {
+    this.findRegions(name, path, sequence);
+    return new MeshAttachment3(name, sequence);
+  }
+  newBoundingBoxAttachment(skin, placeholder, name) {
+    return new BoundingBoxAttachment3(name);
+  }
+  newPathAttachment(skin, placeholder, name) {
+    return new PathAttachment3(name);
+  }
+  newPointAttachment(skin, placeholder, name) {
+    return new PointAttachment3(name);
+  }
+  newClippingAttachment(skin, placeholder, name) {
+    return new ClippingAttachment3(name);
+  }
+}
+// node_modules/spine-webgl-4.3/node_modules/@esotericsoftware/spine-core/dist/PosedData.js
+class PosedData {
+  name;
+  setupPose;
+  skinRequired = false;
+  constructor(name, setupPose) {
+    if (name == null)
+      throw new Error("name cannot be null.");
+    this.name = name;
+    this.setupPose = setupPose;
+  }
+}
+
+// node_modules/spine-webgl-4.3/node_modules/@esotericsoftware/spine-core/dist/BoneData.js
+class BoneData3 extends PosedData {
+  index = 0;
+  parent = null;
+  length = 0;
+  color = new Color2;
+  icon;
+  iconSize = 1;
+  iconRotation = 0;
+  visible = false;
+  constructor(index, name, parent) {
+    super(name, new BonePose);
+    if (index < 0)
+      throw new Error("index must be >= 0.");
+    if (!name)
+      throw new Error("name cannot be null.");
+    this.index = index;
+    this.parent = parent;
+  }
+  copy(parent) {
+    const copy = new BoneData3(this.index, this.name, parent);
+    copy.length = this.length;
+    copy.setupPose.set(this.setupPose);
+    return copy;
+  }
+}
+var Inherit;
+(function(Inherit) {
+  Inherit[Inherit["Normal"] = 0] = "Normal";
+  Inherit[Inherit["OnlyTranslation"] = 1] = "OnlyTranslation";
+  Inherit[Inherit["NoRotationOrReflection"] = 2] = "NoRotationOrReflection";
+  Inherit[Inherit["NoScale"] = 3] = "NoScale";
+  Inherit[Inherit["NoScaleOrReflection"] = 4] = "NoScaleOrReflection";
+})(Inherit || (Inherit = {}));
+
+// node_modules/spine-webgl-4.3/node_modules/@esotericsoftware/spine-core/dist/BonePose.js
+class BonePose {
+  bone;
+  x = 0;
+  y = 0;
+  rotation = 0;
+  scaleX = 0;
+  scaleY = 0;
+  shearX = 0;
+  shearY = 0;
+  inherit = Inherit.Normal;
+  a = 0;
+  b = 0;
+  c = 0;
+  d = 0;
+  worldY = 0;
+  worldX = 0;
+  world = 0;
+  local = 0;
+  set(pose) {
+    if (pose == null)
+      throw new Error("pose cannot be null.");
+    this.x = pose.x;
+    this.y = pose.y;
+    this.rotation = pose.rotation;
+    this.scaleX = pose.scaleX;
+    this.scaleY = pose.scaleY;
+    this.shearX = pose.shearX;
+    this.shearY = pose.shearY;
+    this.inherit = pose.inherit;
+  }
+  setPosition(x, y) {
+    this.x = x;
+    this.y = y;
+  }
+  setScale(scaleOrX, scaleY) {
+    this.scaleX = scaleOrX;
+    this.scaleY = scaleY === undefined ? scaleOrX : scaleY;
+  }
+  getInherit() {
+    return this.inherit;
+  }
+  setInherit(inherit) {
+    if (inherit == null)
+      throw new Error("inherit cannot be null.");
+    this.inherit = inherit;
+  }
+  update(skeleton, physics) {
+    if (this.world !== skeleton._update)
+      this.updateWorldTransform(skeleton);
+  }
+  updateWorldTransform(skeleton) {
+    if (this.local === skeleton._update)
+      this.updateLocalTransform(skeleton);
+    else
+      this.world = skeleton._update;
+    const rotation = this.rotation;
+    const scaleX = this.scaleX;
+    const scaleY = this.scaleY;
+    const shearX = this.shearX;
+    const shearY = this.shearY;
+    if (!this.bone.parent) {
+      const { scaleX: sx, scaleY: sy } = skeleton;
+      const rx = (rotation + shearX) * MathUtils2.degRad;
+      const ry = (rotation + 90 + shearY) * MathUtils2.degRad;
+      this.a = Math.cos(rx) * scaleX * sx;
+      this.b = Math.cos(ry) * scaleY * sx;
+      this.c = Math.sin(rx) * scaleX * sy;
+      this.d = Math.sin(ry) * scaleY * sy;
+      this.worldX = this.x * sx + skeleton.x;
+      this.worldY = this.y * sy + skeleton.y;
+      return;
+    }
+    const parent = this.bone.parent.appliedPose;
+    let { a: pa, b: pb, c: pc, d: pd } = parent;
+    this.worldX = pa * this.x + pb * this.y + parent.worldX;
+    this.worldY = pc * this.x + pd * this.y + parent.worldY;
+    switch (this.inherit) {
+      case Inherit.Normal: {
+        const rx = (rotation + shearX) * MathUtils2.degRad;
+        const ry = (rotation + 90 + shearY) * MathUtils2.degRad;
+        const la = Math.cos(rx) * scaleX;
+        const lb = Math.cos(ry) * scaleY;
+        const lc = Math.sin(rx) * scaleX;
+        const ld = Math.sin(ry) * scaleY;
+        this.a = pa * la + pb * lc;
+        this.b = pa * lb + pb * ld;
+        this.c = pc * la + pd * lc;
+        this.d = pc * lb + pd * ld;
+        return;
+      }
+      case Inherit.OnlyTranslation: {
+        const { scaleX: sx, scaleY: sy } = skeleton;
+        const rx = (rotation + shearX) * MathUtils2.degRad;
+        const ry = (rotation + 90 + shearY) * MathUtils2.degRad;
+        this.a = Math.cos(rx) * scaleX * sx;
+        this.b = Math.cos(ry) * scaleY * sx;
+        this.c = Math.sin(rx) * scaleX * sy;
+        this.d = Math.sin(ry) * scaleY * sy;
+        break;
+      }
+      case Inherit.NoRotationOrReflection: {
+        const { scaleX: sx, scaleY: sy } = skeleton, sxi = 1 / sx, syi = 1 / sy;
+        pa *= sxi;
+        pc *= syi;
+        let s = pa * pa + pc * pc;
+        let r = 0;
+        if (s > MathUtils2.epsilon2) {
+          s = Math.abs(pa * pd * syi - pb * sxi * pc) / s;
+          pb = pc * s;
+          pd = pa * s;
+          r = rotation - MathUtils2.atan2Deg(pc, pa);
+        } else {
+          pa = 0;
+          pc = 0;
+          r = rotation - 90 + MathUtils2.atan2Deg(pd, pb);
+        }
+        const rx = (r + shearX) * MathUtils2.degRad;
+        const ry = (r + shearY + 90) * MathUtils2.degRad;
+        const la = Math.cos(rx) * scaleX;
+        const lb = Math.cos(ry) * scaleY;
+        const lc = Math.sin(rx) * scaleX;
+        const ld = Math.sin(ry) * scaleY;
+        this.a = (pa * la - pb * lc) * sx;
+        this.b = (pa * lb - pb * ld) * sx;
+        this.c = (pc * la + pd * lc) * sy;
+        this.d = (pc * lb + pd * ld) * sy;
+        break;
+      }
+      case Inherit.NoScale:
+      case Inherit.NoScaleOrReflection: {
+        const { scaleX: sx, scaleY: sy } = skeleton, sxi = 1 / sx, syi = 1 / sy;
+        const r = rotation * MathUtils2.degRad, cos = Math.cos(r), sin = Math.sin(r);
+        let za = (pa * cos + pb * sin) * sxi;
+        let zc = (pc * cos + pd * sin) * syi;
+        const s = 1 / Math.sqrt(za * za + zc * zc);
+        za *= s;
+        zc *= s;
+        let zb = -zc, zd = za;
+        if (this.inherit === Inherit.NoScale && pa * pd - pb * pc < 0 !== (sx < 0 !== sy < 0)) {
+          zb = -zb;
+          zd = -zd;
+        }
+        const rx = shearX * MathUtils2.degRad;
+        const ry = (90 + shearY) * MathUtils2.degRad;
+        const la = Math.cos(rx) * scaleX;
+        const lb = Math.cos(ry) * scaleY;
+        const lc = Math.sin(rx) * scaleX;
+        const ld = Math.sin(ry) * scaleY;
+        this.a = (za * la + zb * lc) * sx;
+        this.b = (za * lb + zb * ld) * sx;
+        this.c = (zc * la + zd * lc) * sy;
+        this.d = (zc * lb + zd * ld) * sy;
+        break;
+      }
+    }
+  }
+  updateLocalTransform(skeleton) {
+    this.local = 0;
+    this.world = skeleton._update;
+    const { scaleX: sx, scaleY: sy } = skeleton;
+    if (!this.bone.parent) {
+      const sxi = 1 / sx, syi = 1 / sy;
+      this.x = (this.worldX - skeleton.x) * sxi;
+      this.y = (this.worldY - skeleton.y) * syi;
+      this.set5(this.a * sxi, this.b * sxi, this.c * syi, this.d * syi, 0);
+      return;
+    }
+    const parent = this.bone.parent.appliedPose;
+    let { a: pa, b: pb, c: pc, d: pd } = parent;
+    const pad = pa * pd - pb * pc, pid = 1 / (pa * pd - pb * pc);
+    const ia = pd * pid, ib = pb * pid, ic = pc * pid, id = pa * pid;
+    const dx = this.worldX - parent.worldX, dy = this.worldY - parent.worldY;
+    this.x = dx * ia - dy * ib;
+    this.y = dy * id - dx * ic;
+    switch (this.inherit) {
+      case Inherit.Normal:
+        this.set5(ia * this.a - ib * this.c, ia * this.b - ib * this.d, id * this.c - ic * this.a, id * this.d - ic * this.b, 0);
+        break;
+      case Inherit.OnlyTranslation: {
+        const sxi = 1 / sx, syi = 1 / sy;
+        this.set5(this.a * sxi, this.b * sxi, this.c * syi, this.d * syi, 0);
+        break;
+      }
+      case Inherit.NoRotationOrReflection: {
+        const sxi = 1 / sx, syi = 1 / sy;
+        pa *= sxi;
+        pc *= syi;
+        const wa = this.a * sxi, wb = this.b * sxi, wc = this.c * syi, wd = this.d * syi;
+        const s = 1 / (pa * pa + pc * pc), det = 1 / Math.abs(pad * sxi * syi);
+        this.set5((pa * wa + pc * wc) * s, (pa * wb + pc * wd) * s, (pa * wc - pc * wa) * det, (pa * wd - pc * wb) * det, MathUtils2.atan2Deg(pc, pa));
+        break;
+      }
+      case Inherit.NoScale:
+      case Inherit.NoScaleOrReflection: {
+        const sxi = 1 / sx, syi = 1 / sy;
+        const wa = this.a * sxi, wb = this.b * sxi, wc = this.c * syi, wd = this.d * syi;
+        let tx = pd * this.a - pb * this.c, ty = pa * this.c - pc * this.a;
+        if (pad < 0) {
+          tx = -tx;
+          ty = -ty;
+        }
+        let r = MathUtils2.atan2Deg(ty, tx);
+        this.rotation = r;
+        r *= MathUtils2.degRad;
+        const cos = Math.cos(r), sin = Math.sin(r);
+        let za = (pa * cos + pb * sin) * sxi;
+        let zc = (pc * cos + pd * sin) * syi;
+        const s = 1 / Math.sqrt(za * za + zc * zc);
+        za *= s;
+        zc *= s;
+        const si = this.inherit === Inherit.NoScale && pad < 0 !== (sx < 0 !== sy < 0) ? -1 : 1;
+        this.set4(za * wa + zc * wc, za * wb + zc * wd, (za * wc - zc * wa) * si, (za * wd - zc * wb) * si);
+      }
+    }
+  }
+  set4(ra, rb, rc, rd) {
+    const x = ra * ra + rc * rc, y = rb * rb + rd * rd;
+    if (x > MathUtils2.epsilon2) {
+      this.shearX = MathUtils2.atan2Deg(rc, ra);
+      this.scaleX = Math.sqrt(x);
+    } else {
+      this.shearX = 0;
+      this.scaleX = 0;
+    }
+    this.scaleY = Math.sqrt(y);
+    if (y > MathUtils2.epsilon2) {
+      this.shearY = MathUtils2.atan2Deg(rd, rb);
+      if (ra * rd - rb * rc < 0) {
+        this.scaleY = -this.scaleY;
+        this.shearY += 90;
+      } else
+        this.shearY -= 90;
+      if (this.shearY > 180)
+        this.shearY -= 360;
+      else if (this.shearY <= -180)
+        this.shearY += 360;
+    } else
+      this.shearY = 0;
+  }
+  set5(ra, rb, rc, rd, ro) {
+    this.shearX = 0;
+    const x = ra * ra + rc * rc, y = rb * rb + rd * rd;
+    if (x > MathUtils2.epsilon2) {
+      const r = MathUtils2.atan2Deg(rc, ra);
+      this.rotation = r + ro;
+      this.scaleX = Math.sqrt(x);
+      this.scaleY = Math.sqrt(y);
+      if (y > MathUtils2.epsilon2) {
+        this.shearY = MathUtils2.atan2Deg(rd, rb);
+        if (ra * rd - rb * rc < 0) {
+          this.scaleY = -this.scaleY;
+          this.shearY += 90 - r;
+        } else
+          this.shearY -= 90 + r;
+        if (this.shearY > 180)
+          this.shearY -= 360;
+        else if (this.shearY <= -180)
+          this.shearY += 360;
+      } else
+        this.shearY = 0;
+    } else {
+      this.scaleX = 0;
+      this.scaleY = Math.sqrt(y);
+      this.shearY = 0;
+      this.rotation = y > MathUtils2.epsilon2 ? MathUtils2.atan2Deg(rd, rb) - 90 + ro : ro;
+    }
+  }
+  validateLocalTransform(skeleton) {
+    if (this.local === skeleton._update)
+      this.updateLocalTransform(skeleton);
+  }
+  modifyLocal(skeleton) {
+    if (this.local === skeleton._update)
+      this.updateLocalTransform(skeleton);
+    this.world = 0;
+    this.resetWorld(skeleton, skeleton._update);
+  }
+  modifyWorld(skeleton) {
+    const update = skeleton._update;
+    this.local = update;
+    this.world = update;
+    this.resetWorld(skeleton, update);
+  }
+  resetWorld(skeleton, update) {
+    const children = this.bone.children;
+    for (let i = 0, n = children.length;i < n; i++) {
+      const child = children[i].appliedPose;
+      if (child.world === update) {
+        if (child.local === update)
+          child.updateLocalTransform(skeleton);
+        child.world = 0;
+        child.resetWorld(skeleton, update);
+      }
+    }
+  }
+  getWorldRotationX() {
+    return MathUtils2.atan2Deg(this.c, this.a);
+  }
+  getWorldRotationY() {
+    return MathUtils2.atan2Deg(this.d, this.b);
+  }
+  getWorldScaleX() {
+    return Math.sqrt(this.a * this.a + this.c * this.c);
+  }
+  getWorldScaleY() {
+    return Math.sqrt(this.b * this.b + this.d * this.d);
+  }
+  worldToLocal(world) {
+    if (world == null)
+      throw new Error("world cannot be null.");
+    const det = this.a * this.d - this.b * this.c;
+    const x = world.x - this.worldX, y = world.y - this.worldY;
+    world.x = (x * this.d - y * this.b) / det;
+    world.y = (y * this.a - x * this.c) / det;
+    return world;
+  }
+  localToWorld(local) {
+    if (local == null)
+      throw new Error("local cannot be null.");
+    const { x, y } = local;
+    local.x = x * this.a + y * this.b + this.worldX;
+    local.y = x * this.c + y * this.d + this.worldY;
+    return local;
+  }
+  worldToParent(world) {
+    if (world == null)
+      throw new Error("world cannot be null.");
+    return this.bone.parent == null ? world : this.bone.parent.appliedPose.worldToLocal(world);
+  }
+  parentToWorld(world) {
+    if (world == null)
+      throw new Error("world cannot be null.");
+    return this.bone.parent == null ? world : this.bone.parent.appliedPose.localToWorld(world);
+  }
+  worldToLocalRotation(worldRotation) {
+    worldRotation *= MathUtils2.degRad;
+    const sin = Math.sin(worldRotation), cos = Math.cos(worldRotation);
+    return MathUtils2.atan2Deg(this.a * sin - this.c * cos, this.d * cos - this.b * sin) + this.rotation - this.shearX;
+  }
+  localToWorldRotation(localRotation) {
+    localRotation = (localRotation - this.rotation - this.shearX) * MathUtils2.degRad;
+    const sin = Math.sin(localRotation), cos = Math.cos(localRotation);
+    return MathUtils2.atan2Deg(cos * this.c + sin * this.d, cos * this.a + sin * this.b);
+  }
+  rotateWorld(degrees) {
+    degrees *= MathUtils2.degRad;
+    const sin = Math.sin(degrees), cos = Math.cos(degrees);
+    const ra = this.a, rb = this.b;
+    this.a = cos * ra - sin * this.c;
+    this.b = cos * rb - sin * this.d;
+    this.c = sin * ra + cos * this.c;
+    this.d = sin * rb + cos * this.d;
+  }
+}
+
+// node_modules/spine-webgl-4.3/node_modules/@esotericsoftware/spine-core/dist/Posed.js
+class Posed {
+  data;
+  pose;
+  constrainedPose;
+  appliedPose;
+  constructor(data, pose, constrainedPose) {
+    if (data == null)
+      throw new Error("data cannot be null.");
+    this.data = data;
+    this.pose = pose;
+    this.constrainedPose = constrainedPose;
+    this.appliedPose = pose;
+  }
+  setupPose() {
+    this.pose.set(this.data.setupPose);
+  }
+  getData() {
+    return this.data;
+  }
+  getPose() {
+    return this.pose;
+  }
+  getAppliedPose() {
+    return this.appliedPose;
+  }
+  unconstrained() {
+    this.appliedPose = this.pose;
+  }
+  constrained() {
+    this.appliedPose = this.constrainedPose;
+  }
+  resetConstrained() {
+    this.constrainedPose.set(this.pose);
+  }
+}
+
+// node_modules/spine-webgl-4.3/node_modules/@esotericsoftware/spine-core/dist/PosedActive.js
+class PosedActive extends Posed {
+  active = false;
+  constructor(data, pose, constrained) {
+    super(data, pose, constrained);
+    this.setupPose();
+  }
+  isActive() {
+    return this.active;
+  }
+}
+
+// node_modules/spine-webgl-4.3/node_modules/@esotericsoftware/spine-core/dist/Bone.js
+class Bone3 extends PosedActive {
+  parent = null;
+  children = [];
+  sorted = false;
+  constructor(data, parent) {
+    super(data, new BonePose, new BonePose);
+    this.parent = parent;
+    this.appliedPose.bone = this;
+    this.constrainedPose.bone = this;
+  }
+  copy(parent) {
+    const copy = new Bone3(this.data, parent);
+    copy.pose.set(this.pose);
+    return copy;
+  }
+}
+// node_modules/spine-webgl-4.3/node_modules/@esotericsoftware/spine-core/dist/Constraint.js
+class Constraint extends PosedActive {
+  constructor(data, pose, constrained) {
+    super(data, pose, constrained);
+  }
+  isSourceActive() {
+    return true;
+  }
+}
+// node_modules/spine-webgl-4.3/node_modules/@esotericsoftware/spine-core/dist/DrawOrder.js
+class DrawOrder {
+  _setupPose;
+  pose;
+  constrainedPose;
+  appliedPose;
+  constructor(setupPose) {
+    this._setupPose = setupPose;
+    this.pose = [...setupPose];
+    this.constrainedPose = [];
+    this.appliedPose = this.pose;
+  }
+  setupPose() {
+    this.pose.length = this._setupPose.length;
+    Utils3.arrayCopy(this._setupPose, 0, this.pose, 0, this._setupPose.length);
+  }
+  unconstrained() {
+    this.appliedPose = this.pose;
+  }
+  constrained() {
+    this.appliedPose = this.constrainedPose;
+  }
+  resetConstrained() {
+    this.constrainedPose.length = this.pose.length;
+    Utils3.arrayCopy(this.pose, 0, this.constrainedPose, 0, this.pose.length);
+  }
+}
+// node_modules/spine-webgl-4.3/node_modules/@esotericsoftware/spine-core/dist/ConstraintData.js
+class ConstraintData3 extends PosedData {
+  constructor(name, setup) {
+    super(name, setup);
+  }
+}
+var ScaleYMode;
+(function(ScaleYMode) {
+  ScaleYMode[ScaleYMode["None"] = 0] = "None";
+  ScaleYMode[ScaleYMode["Uniform"] = 1] = "Uniform";
+  ScaleYMode[ScaleYMode["Volume"] = 2] = "Volume";
+})(ScaleYMode || (ScaleYMode = {}));
+// node_modules/spine-webgl-4.3/node_modules/@esotericsoftware/spine-core/dist/Event.js
+class Event3 {
+  time = 0;
+  data;
+  intValue = 0;
+  floatValue = 0;
+  stringValue = null;
+  volume = 0;
+  balance = 0;
+  constructor(time, data) {
+    if (!data)
+      throw new Error("data cannot be null.");
+    this.time = time;
+    this.data = data;
+  }
+}
+// node_modules/spine-webgl-4.3/node_modules/@esotericsoftware/spine-core/dist/EventData.js
+class EventData3 {
+  name;
+  _audioPath = null;
+  get audioPath() {
+    return this._audioPath;
+  }
+  set audioPath(audioPath) {
+    if (audioPath == null)
+      throw new Error("audioPath cannot be null.");
+    this._audioPath = audioPath;
+  }
+  setupPose = new Event3(-1, this);
+  constructor(name) {
+    this.name = name;
+  }
+}
+// node_modules/spine-webgl-4.3/node_modules/@esotericsoftware/spine-core/dist/IkConstraintPose.js
+class IkConstraintPose {
+  bendDirection = 0;
+  compress = false;
+  stretch = false;
+  mix = 0;
+  softness = 0;
+  set(pose) {
+    this.mix = pose.mix;
+    this.softness = pose.softness;
+    this.bendDirection = pose.bendDirection;
+    this.compress = pose.compress;
+    this.stretch = pose.stretch;
+  }
+}
+
+// node_modules/spine-webgl-4.3/node_modules/@esotericsoftware/spine-core/dist/IkConstraint.js
+class IkConstraint3 extends Constraint {
+  bones;
+  target;
+  constructor(data, skeleton) {
+    super(data, new IkConstraintPose, new IkConstraintPose);
+    if (!skeleton)
+      throw new Error("skeleton cannot be null.");
+    this.bones = [];
+    for (const boneData of data.bones)
+      this.bones.push(skeleton.bones[boneData.index].constrainedPose);
+    this.target = skeleton.bones[data.target.index];
+  }
+  copy(skeleton) {
+    var copy = new IkConstraint3(this.data, skeleton);
+    copy.pose.set(this.pose);
+    return copy;
+  }
+  update(skeleton, physics) {
+    const p = this.appliedPose;
+    if (p.mix === 0)
+      return;
+    const target = this.target.appliedPose;
+    const bones = this.bones;
+    switch (bones.length) {
+      case 1:
+        IkConstraint3.apply(skeleton, bones[0], target.worldX, target.worldY, p.compress, p.stretch, this.data.scaleYMode, p.mix);
+        break;
+      case 2:
+        IkConstraint3.apply(skeleton, bones[0], bones[1], target.worldX, target.worldY, p.bendDirection, p.stretch, this.data.scaleYMode, p.softness, p.mix);
+        break;
+    }
+  }
+  sort(skeleton) {
+    skeleton.sortBone(this.target);
+    const parent = this.bones[0].bone;
+    skeleton.sortBone(parent);
+    skeleton._updateCache.push(this);
+    parent.sorted = false;
+    skeleton.sortReset(parent.children);
+    skeleton.constrained(parent);
+    if (this.bones.length > 1)
+      skeleton.constrained(this.bones[1].bone);
+  }
+  isSourceActive() {
+    return this.target.active;
+  }
+  static apply(skeleton, boneOrParent, targetXorChild, targetYOrTargetX, compressOrTargetY, stretchOrBendDir, scaleYModeOrStretch, mixOrScaleYMode, softness, mix) {
+    if (typeof targetXorChild === "number")
+      IkConstraint3.apply1(skeleton, boneOrParent, targetXorChild, targetYOrTargetX, compressOrTargetY, stretchOrBendDir, scaleYModeOrStretch, mixOrScaleYMode);
+    else
+      IkConstraint3.apply2(skeleton, boneOrParent, targetXorChild, targetYOrTargetX, compressOrTargetY, stretchOrBendDir, scaleYModeOrStretch, mixOrScaleYMode, softness, mix);
+  }
+  static apply1(skeleton, bone, targetX, targetY, compress, stretch, scaleYMode, mix) {
+    bone.modifyLocal(skeleton);
+    const p = bone.bone.parent.appliedPose;
+    let { a: pa, b: pb, c: pc, d: pd } = p;
+    let rotationIK = -bone.shearX - bone.rotation, tx = 0, ty = 0;
+    switch (bone.inherit) {
+      case Inherit.OnlyTranslation:
+        tx = (targetX - bone.worldX) * MathUtils2.signum(skeleton.scaleX);
+        ty = (targetY - bone.worldY) * MathUtils2.signum(skeleton.scaleY);
+        break;
+      case Inherit.NoRotationOrReflection: {
+        const s = Math.abs(pa * pd - pb * pc) / Math.max(MathUtils2.epsilon, pa * pa + pc * pc);
+        const sa = pa / skeleton.scaleX;
+        const sc = pc / skeleton.scaleY;
+        pb = -sc * s * skeleton.scaleX;
+        pd = sa * s * skeleton.scaleY;
+        rotationIK += MathUtils2.atan2Deg(sc, sa);
+      }
+      default: {
+        const x = targetX - p.worldX, y = targetY - p.worldY;
+        const d = pa * pd - pb * pc;
+        if (Math.abs(d) <= MathUtils2.epsilon) {
+          tx = 0;
+          ty = 0;
+        } else {
+          tx = (x * pd - y * pb) / d - bone.x;
+          ty = (y * pa - x * pc) / d - bone.y;
+        }
+      }
+    }
+    rotationIK += MathUtils2.atan2Deg(ty, tx);
+    if (bone.scaleX < 0)
+      rotationIK += 180;
+    if (rotationIK > 180)
+      rotationIK -= 360;
+    else if (rotationIK <= -180)
+      rotationIK += 360;
+    bone.rotation += rotationIK * mix;
+    if (compress || stretch) {
+      switch (bone.inherit) {
+        case Inherit.NoScale:
+        case Inherit.NoScaleOrReflection:
+          tx = targetX - bone.worldX;
+          ty = targetY - bone.worldY;
+      }
+      const b = bone.bone.data.length * bone.scaleX;
+      if (b > MathUtils2.epsilon) {
+        const dd = tx * tx + ty * ty;
+        if (compress && dd < b * b || stretch && dd > b * b) {
+          const s = (Math.sqrt(dd) / b - 1) * mix + 1;
+          bone.scaleX *= s;
+          switch (scaleYMode) {
+            case ScaleYMode.Uniform:
+              bone.scaleY *= s;
+              break;
+            case ScaleYMode.Volume:
+              bone.scaleY /= s < 0.7 ? 0.25 + 0.642857 * s : s;
+          }
+        }
+      }
+    }
+  }
+  static apply2(skeleton, parent, child, targetX, targetY, bendDir, stretch, scaleYMode, softness, mix) {
+    if (parent.inherit !== Inherit.Normal || child.inherit !== Inherit.Normal)
+      return;
+    parent.modifyLocal(skeleton);
+    child.modifyLocal(skeleton);
+    let { x: px, y: py, scaleX: psx, scaleY: psy } = parent, csx = child.scaleX;
+    let os1 = 0, os2 = 0, s2 = 0;
+    if (psx < 0) {
+      psx = -psx;
+      os1 = 180;
+      s2 = -1;
+    } else {
+      os1 = 0;
+      s2 = 1;
+    }
+    if (psy < 0) {
+      psy = -psy;
+      s2 = -s2;
+    }
+    if (csx < 0) {
+      csx = -csx;
+      os2 = 180;
+    } else
+      os2 = 0;
+    let cwx = 0, cwy = 0, { a, b, c, d } = parent;
+    const u = Math.abs(psx - psy) <= MathUtils2.epsilon;
+    if (!u || stretch) {
+      child.y = 0;
+      cwx = a * child.x + parent.worldX;
+      cwy = c * child.x + parent.worldY;
+    } else {
+      cwx = a * child.x + b * child.y + parent.worldX;
+      cwy = c * child.x + d * child.y + parent.worldY;
+    }
+    const pp = parent.bone.parent.appliedPose;
+    a = pp.a;
+    b = pp.b;
+    c = pp.c;
+    d = pp.d;
+    let id = a * d - b * c, x = cwx - pp.worldX, y = cwy - pp.worldY;
+    id = Math.abs(id) <= MathUtils2.epsilon ? 0 : 1 / id;
+    const dx = (x * d - y * b) * id - px, dy = (y * a - x * c) * id - py;
+    let l1 = Math.sqrt(dx * dx + dy * dy), l2 = child.bone.data.length * csx, a1, a2;
+    if (l1 < MathUtils2.epsilon) {
+      IkConstraint3.apply(skeleton, parent, targetX, targetY, false, stretch, ScaleYMode.None, mix);
+      child.rotation = 0;
+      return;
+    }
+    x = targetX - pp.worldX;
+    y = targetY - pp.worldY;
+    let tx = (x * d - y * b) * id - px, ty = (y * a - x * c) * id - py;
+    let dd = tx * tx + ty * ty;
+    if (softness !== 0) {
+      softness *= psx * (csx + 1) * 0.5;
+      const td = Math.sqrt(dd), sd = td - l1 - l2 * psx + softness;
+      if (sd > 0) {
+        let p = Math.min(1, sd / (softness * 2)) - 1;
+        p = (sd - softness * (1 - p * p)) / td;
+        tx -= p * tx;
+        ty -= p * ty;
+        dd = tx * tx + ty * ty;
+      }
+    }
+    outer:
+      if (u) {
+        l2 *= psx;
+        let cos = (dd - l1 * l1 - l2 * l2) / (2 * l1 * l2);
+        if (cos < -1) {
+          cos = -1;
+          a2 = Math.PI * bendDir;
+        } else if (cos > 1) {
+          cos = 1;
+          a2 = 0;
+          if (stretch) {
+            a = (Math.sqrt(dd) / (l1 + l2) - 1) * mix + 1;
+            parent.scaleX *= a;
+            switch (scaleYMode) {
+              case ScaleYMode.Uniform:
+                parent.scaleY *= a;
+                break;
+              case ScaleYMode.Volume:
+                parent.scaleY /= a < 0.7 ? 0.25 + 0.642857 * a : a;
+            }
+          }
+        } else
+          a2 = Math.acos(cos) * bendDir;
+        a = l1 + l2 * cos;
+        b = l2 * Math.sin(a2);
+        a1 = Math.atan2(ty * a - tx * b, tx * a + ty * b);
+      } else {
+        a = psx * l2;
+        b = psy * l2;
+        const aa = a * a, bb = b * b, ta = Math.atan2(ty, tx);
+        c = bb * l1 * l1 + aa * dd - aa * bb;
+        const c1 = -2 * bb * l1, c2 = bb - aa;
+        d = c1 * c1 - 4 * c2 * c;
+        if (d >= 0) {
+          let q = Math.sqrt(d);
+          if (c1 < 0)
+            q = -q;
+          q = -(c1 + q) * 0.5;
+          let r0 = q / c2, r1 = c / q;
+          const r = Math.abs(r0) < Math.abs(r1) ? r0 : r1;
+          r0 = dd - r * r;
+          if (r0 >= 0) {
+            y = Math.sqrt(r0) * bendDir;
+            a1 = ta - Math.atan2(y, r);
+            a2 = Math.atan2(y / psy, (r - l1) / psx);
+            break outer;
+          }
+        }
+        let minAngle = MathUtils2.PI, minX = l1 - a, minDist = minX * minX, minY = 0;
+        let maxAngle = 0, maxX = l1 + a, maxDist = maxX * maxX, maxY = 0;
+        c = -a * l1 / (aa - bb);
+        if (c >= -1 && c <= 1) {
+          c = Math.acos(c);
+          x = a * Math.cos(c) + l1;
+          y = b * Math.sin(c);
+          d = x * x + y * y;
+          if (d < minDist) {
+            minAngle = c;
+            minDist = d;
+            minX = x;
+            minY = y;
+          }
+          if (d > maxDist) {
+            maxAngle = c;
+            maxDist = d;
+            maxX = x;
+            maxY = y;
+          }
+        }
+        if (dd <= (minDist + maxDist) * 0.5) {
+          a1 = ta - Math.atan2(minY * bendDir, minX);
+          a2 = minAngle * bendDir;
+        } else {
+          a1 = ta - Math.atan2(maxY * bendDir, maxX);
+          a2 = maxAngle * bendDir;
+        }
+      }
+    const os = Math.atan2(child.y, child.x) * s2;
+    a1 = (a1 - os) * MathUtils2.radDeg + os1 - parent.rotation;
+    if (a1 > 180)
+      a1 -= 360;
+    else if (a1 <= -180)
+      a1 += 360;
+    parent.rotation += a1 * mix;
+    a2 = ((a2 + os) * MathUtils2.radDeg - child.shearX) * s2 + os2 - child.rotation;
+    if (a2 > 180)
+      a2 -= 360;
+    else if (a2 <= -180)
+      a2 += 360;
+    child.rotation += a2 * mix;
+  }
+}
+// node_modules/spine-webgl-4.3/node_modules/@esotericsoftware/spine-core/dist/IkConstraintData.js
+class IkConstraintData3 extends ConstraintData3 {
+  bones = [];
+  _target = null;
+  set target(boneData) {
+    this._target = boneData;
+  }
+  get target() {
+    if (!this._target)
+      throw new Error("target cannot be null.");
+    return this._target;
+  }
+  _scaleYMode = ScaleYMode.None;
+  set scaleYMode(scaleYMode) {
+    this._scaleYMode = scaleYMode;
+  }
+  get scaleYMode() {
+    if (this._scaleYMode == null)
+      throw new Error("scaleYMode cannot be null.");
+    return this._scaleYMode;
+  }
+  constructor(name) {
+    super(name, new IkConstraintPose);
+  }
+  create(skeleton) {
+    return new IkConstraint3(this, skeleton);
+  }
+}
+// node_modules/spine-webgl-4.3/node_modules/@esotericsoftware/spine-core/dist/PathConstraintPose.js
+class PathConstraintPose {
+  position = 0;
+  spacing = 0;
+  mixRotate = 0;
+  mixX = 0;
+  mixY = 0;
+  set(pose) {
+    this.position = pose.position;
+    this.spacing = pose.spacing;
+    this.mixRotate = pose.mixRotate;
+    this.mixX = pose.mixX;
+    this.mixY = pose.mixY;
+  }
+}
+
+// node_modules/spine-webgl-4.3/node_modules/@esotericsoftware/spine-core/dist/PathConstraintData.js
+class PathConstraintData3 extends ConstraintData3 {
+  bones = [];
+  set slot(slotData) {
+    this._slot = slotData;
+  }
+  get slot() {
+    if (!this._slot)
+      throw new Error("SlotData not set.");
+    else
+      return this._slot;
+  }
+  _slot = null;
+  positionMode = PositionMode2.Fixed;
+  spacingMode = SpacingMode2.Fixed;
+  rotateMode = RotateMode2.Chain;
+  offsetRotation = 0;
+  constructor(name) {
+    super(name, new PathConstraintPose);
+  }
+  create(skeleton) {
+    return new PathConstraint3(this, skeleton);
+  }
+}
+var PositionMode2;
+(function(PositionMode) {
+  PositionMode[PositionMode["Fixed"] = 0] = "Fixed";
+  PositionMode[PositionMode["Percent"] = 1] = "Percent";
+})(PositionMode2 || (PositionMode2 = {}));
+var SpacingMode2;
+(function(SpacingMode) {
+  SpacingMode[SpacingMode["Length"] = 0] = "Length";
+  SpacingMode[SpacingMode["Fixed"] = 1] = "Fixed";
+  SpacingMode[SpacingMode["Percent"] = 2] = "Percent";
+  SpacingMode[SpacingMode["Proportional"] = 3] = "Proportional";
+})(SpacingMode2 || (SpacingMode2 = {}));
+var RotateMode2;
+(function(RotateMode) {
+  RotateMode[RotateMode["Tangent"] = 0] = "Tangent";
+  RotateMode[RotateMode["Chain"] = 1] = "Chain";
+  RotateMode[RotateMode["ChainScale"] = 2] = "ChainScale";
+})(RotateMode2 || (RotateMode2 = {}));
+
+// node_modules/spine-webgl-4.3/node_modules/@esotericsoftware/spine-core/dist/PathConstraint.js
+class PathConstraint3 extends Constraint {
+  static NONE = -1;
+  static BEFORE = -2;
+  static AFTER = -3;
+  data;
+  bones;
+  slot;
+  spaces = [];
+  positions = [];
+  world = [];
+  curves = [];
+  lengths = [];
+  segments = [];
+  constructor(data, skeleton) {
+    super(data, new PathConstraintPose, new PathConstraintPose);
+    if (!skeleton)
+      throw new Error("skeleton cannot be null.");
+    this.data = data;
+    this.bones = [];
+    for (const boneData of this.data.bones)
+      this.bones.push(skeleton.bones[boneData.index].constrainedPose);
+    this.slot = skeleton.slots[data.slot.index];
+  }
+  copy(skeleton) {
+    var copy = new PathConstraint3(this.data, skeleton);
+    copy.pose.set(this.pose);
+    return copy;
+  }
+  update(skeleton, physics) {
+    const attachment = this.slot.appliedPose.attachment;
+    if (!(attachment instanceof PathAttachment3))
+      return;
+    const p = this.appliedPose;
+    const { mixRotate, mixX, mixY } = p;
+    if (mixRotate === 0 && mixX === 0 && mixY === 0)
+      return;
+    const data = this.data;
+    const tangents = data.rotateMode === RotateMode2.Tangent, scale = data.rotateMode === RotateMode2.ChainScale;
+    const bones = this.bones;
+    const boneCount = bones.length, spacesCount = tangents ? boneCount : boneCount + 1;
+    const spaces = Utils3.setArraySize(this.spaces, spacesCount), lengths = scale ? this.lengths = Utils3.setArraySize(this.lengths, boneCount) : [];
+    const spacing = p.spacing;
+    switch (data.spacingMode) {
+      case SpacingMode2.Percent:
+        if (scale) {
+          for (let i = 0, n = spacesCount - 1;i < n; i++) {
+            const bone = bones[i];
+            const setupLength = bone.bone.data.length;
+            const x = setupLength * bone.a, y = setupLength * bone.c;
+            lengths[i] = Math.sqrt(x * x + y * y);
+          }
+        }
+        Utils3.arrayFill(spaces, 1, spacesCount, spacing);
+        break;
+      case SpacingMode2.Proportional: {
+        let sum = 0;
+        for (let i = 0, n = spacesCount - 1;i < n; ) {
+          const bone = bones[i];
+          const setupLength = bone.bone.data.length;
+          if (setupLength < MathUtils2.epsilon) {
+            if (scale)
+              lengths[i] = 0;
+            spaces[++i] = spacing;
+          } else {
+            const x = setupLength * bone.a, y = setupLength * bone.c;
+            const length = Math.sqrt(x * x + y * y);
+            if (scale)
+              lengths[i] = length;
+            spaces[++i] = length;
+            sum += length;
+          }
+        }
+        if (sum > 0) {
+          sum = spacesCount / sum * spacing;
+          for (let i = 1;i < spacesCount; i++)
+            spaces[i] *= sum;
+        }
+        break;
+      }
+      default: {
+        const lengthSpacing = data.spacingMode === SpacingMode2.Length;
+        for (let i = 0, n = spacesCount - 1;i < n; ) {
+          const bone = bones[i];
+          const setupLength = bone.bone.data.length;
+          if (setupLength < MathUtils2.epsilon) {
+            if (scale)
+              lengths[i] = 0;
+            spaces[++i] = spacing;
+          } else {
+            const x = setupLength * bone.a, y = setupLength * bone.c;
+            const length = Math.sqrt(x * x + y * y);
+            if (scale)
+              lengths[i] = length;
+            spaces[++i] = (lengthSpacing ? Math.max(0, setupLength + spacing) : spacing) * length / setupLength;
+          }
+        }
+      }
+    }
+    const positions = this.computeWorldPositions(skeleton, attachment, spacesCount, tangents);
+    let boneX = positions[0], boneY = positions[1], offsetRotation = data.offsetRotation;
+    let tip = false;
+    if (offsetRotation === 0)
+      tip = data.rotateMode === RotateMode2.Chain;
+    else {
+      tip = false;
+      const bone = this.slot.bone.appliedPose;
+      offsetRotation *= bone.a * bone.d - bone.b * bone.c > 0 ? MathUtils2.degRad : -MathUtils2.degRad;
+    }
+    for (let i = 0, ip = 3;i < boneCount; i++, ip += 3) {
+      const bone = bones[i];
+      bone.modifyWorld(skeleton);
+      bone.worldX += (boneX - bone.worldX) * mixX;
+      bone.worldY += (boneY - bone.worldY) * mixY;
+      const x = positions[ip], y = positions[ip + 1], dx = x - boneX, dy = y - boneY;
+      if (scale) {
+        const length = lengths[i];
+        if (length !== 0) {
+          const s = (Math.sqrt(dx * dx + dy * dy) / length - 1) * mixRotate + 1;
+          bone.a *= s;
+          bone.c *= s;
+        }
+      }
+      boneX = x;
+      boneY = y;
+      if (mixRotate > 0) {
+        let { a, b, c, d } = bone, r = 0, cos = 0, sin = 0;
+        if (tangents)
+          r = positions[ip - 1];
+        else if (spaces[i + 1] === 0)
+          r = positions[ip + 2];
+        else
+          r = Math.atan2(dy, dx);
+        r -= Math.atan2(c, a);
+        if (tip) {
+          cos = Math.cos(r);
+          sin = Math.sin(r);
+          const length = bone.bone.data.length;
+          boneX += (length * (cos * a - sin * c) - dx) * mixRotate;
+          boneY += (length * (sin * a + cos * c) - dy) * mixRotate;
+        } else {
+          r += offsetRotation;
+        }
+        if (r > MathUtils2.PI)
+          r -= MathUtils2.PI2;
+        else if (r < -MathUtils2.PI)
+          r += MathUtils2.PI2;
+        r *= mixRotate;
+        cos = Math.cos(r);
+        sin = Math.sin(r);
+        bone.a = cos * a - sin * c;
+        bone.b = cos * b - sin * d;
+        bone.c = sin * a + cos * c;
+        bone.d = sin * b + cos * d;
+      }
+    }
+  }
+  computeWorldPositions(skeleton, path, spacesCount, tangents) {
+    const slot = this.slot;
+    let position = this.appliedPose.position;
+    let spaces = this.spaces, out = Utils3.setArraySize(this.positions, spacesCount * 3 + 2), world = this.world;
+    const closed2 = path.closed;
+    let verticesLength = path.worldVerticesLength, curveCount = verticesLength / 6, prevCurve = PathConstraint3.NONE;
+    if (!path.constantSpeed) {
+      const lengths = path.lengths;
+      curveCount -= closed2 ? 1 : 2;
+      const pathLength = lengths[curveCount];
+      if (this.data.positionMode === PositionMode2.Percent)
+        position *= pathLength;
+      let multiplier;
+      switch (this.data.spacingMode) {
+        case SpacingMode2.Percent:
+          multiplier = pathLength;
+          break;
+        case SpacingMode2.Proportional:
+          multiplier = pathLength / spacesCount;
+          break;
+        default:
+          multiplier = 1;
+      }
+      world = Utils3.setArraySize(this.world, 8);
+      for (let i = 0, o = 0, curve = 0;i < spacesCount; i++, o += 3) {
+        const space = spaces[i] * multiplier;
+        position += space;
+        let p = position;
+        if (closed2) {
+          p %= pathLength;
+          if (p < 0)
+            p += pathLength;
+          curve = 0;
+        } else if (p < 0) {
+          if (prevCurve !== PathConstraint3.BEFORE) {
+            prevCurve = PathConstraint3.BEFORE;
+            path.computeWorldVertices(skeleton, slot, 2, 4, world, 0, 2);
+          }
+          this.addBeforePosition(p, world, 0, out, o);
+          continue;
+        } else if (p > pathLength) {
+          if (prevCurve !== PathConstraint3.AFTER) {
+            prevCurve = PathConstraint3.AFTER;
+            path.computeWorldVertices(skeleton, slot, verticesLength - 6, 4, world, 0, 2);
+          }
+          this.addAfterPosition(p - pathLength, world, 0, out, o);
+          continue;
+        }
+        for (;; curve++) {
+          const length = lengths[curve];
+          if (p > length)
+            continue;
+          if (curve === 0)
+            p /= length;
+          else {
+            const prev = lengths[curve - 1];
+            p = (p - prev) / (length - prev);
+          }
+          break;
+        }
+        if (curve !== prevCurve) {
+          prevCurve = curve;
+          if (closed2 && curve === curveCount) {
+            path.computeWorldVertices(skeleton, slot, verticesLength - 4, 4, world, 0, 2);
+            path.computeWorldVertices(skeleton, slot, 0, 4, world, 4, 2);
+          } else
+            path.computeWorldVertices(skeleton, slot, curve * 6 + 2, 8, world, 0, 2);
+        }
+        this.addCurvePosition(p, world[0], world[1], world[2], world[3], world[4], world[5], world[6], world[7], out, o, tangents || i > 0 && space === 0);
+      }
+      return out;
+    }
+    if (closed2) {
+      verticesLength += 2;
+      world = Utils3.setArraySize(this.world, verticesLength);
+      path.computeWorldVertices(skeleton, slot, 2, verticesLength - 4, world, 0, 2);
+      path.computeWorldVertices(skeleton, slot, 0, 2, world, verticesLength - 4, 2);
+      world[verticesLength - 2] = world[0];
+      world[verticesLength - 1] = world[1];
+    } else {
+      curveCount--;
+      verticesLength -= 4;
+      world = Utils3.setArraySize(this.world, verticesLength);
+      path.computeWorldVertices(skeleton, slot, 2, verticesLength, world, 0, 2);
+    }
+    const curves = Utils3.setArraySize(this.curves, curveCount);
+    let pathLength = 0;
+    let x1 = world[0], y1 = world[1], cx1 = 0, cy1 = 0, cx2 = 0, cy2 = 0, x2 = 0, y2 = 0;
+    let tmpx = 0, tmpy = 0, dddfx = 0, dddfy = 0, ddfx = 0, ddfy = 0, dfx = 0, dfy = 0;
+    for (let i = 0, w = 2;i < curveCount; i++, w += 6) {
+      cx1 = world[w];
+      cy1 = world[w + 1];
+      cx2 = world[w + 2];
+      cy2 = world[w + 3];
+      x2 = world[w + 4];
+      y2 = world[w + 5];
+      tmpx = (x1 - cx1 * 2 + cx2) * 0.1875;
+      tmpy = (y1 - cy1 * 2 + cy2) * 0.1875;
+      dddfx = ((cx1 - cx2) * 3 - x1 + x2) * 0.09375;
+      dddfy = ((cy1 - cy2) * 3 - y1 + y2) * 0.09375;
+      ddfx = tmpx * 2 + dddfx;
+      ddfy = tmpy * 2 + dddfy;
+      dfx = (cx1 - x1) * 0.75 + tmpx + dddfx * 0.16666667;
+      dfy = (cy1 - y1) * 0.75 + tmpy + dddfy * 0.16666667;
+      pathLength += Math.sqrt(dfx * dfx + dfy * dfy);
+      dfx += ddfx;
+      dfy += ddfy;
+      ddfx += dddfx;
+      ddfy += dddfy;
+      pathLength += Math.sqrt(dfx * dfx + dfy * dfy);
+      dfx += ddfx;
+      dfy += ddfy;
+      pathLength += Math.sqrt(dfx * dfx + dfy * dfy);
+      dfx += ddfx + dddfx;
+      dfy += ddfy + dddfy;
+      pathLength += Math.sqrt(dfx * dfx + dfy * dfy);
+      curves[i] = pathLength;
+      x1 = x2;
+      y1 = y2;
+    }
+    if (this.data.positionMode === PositionMode2.Percent)
+      position *= pathLength;
+    let multiplier;
+    switch (this.data.spacingMode) {
+      case SpacingMode2.Percent:
+        multiplier = pathLength;
+        break;
+      case SpacingMode2.Proportional:
+        multiplier = pathLength / spacesCount;
+        break;
+      default:
+        multiplier = 1;
+    }
+    const segments = this.segments;
+    let curveLength = 0;
+    for (let i = 0, o = 0, curve = 0, segment = 0;i < spacesCount; i++, o += 3) {
+      const space = spaces[i] * multiplier;
+      position += space;
+      let p = position;
+      if (closed2) {
+        p %= pathLength;
+        if (p < 0)
+          p += pathLength;
+        curve = 0;
+        segment = 0;
+      } else if (p < 0) {
+        this.addBeforePosition(p, world, 0, out, o);
+        continue;
+      } else if (p > pathLength) {
+        this.addAfterPosition(p - pathLength, world, verticesLength - 4, out, o);
+        continue;
+      }
+      for (;; curve++) {
+        const length = curves[curve];
+        if (p > length)
+          continue;
+        if (curve === 0)
+          p /= length;
+        else {
+          const prev = curves[curve - 1];
+          p = (p - prev) / (length - prev);
+        }
+        break;
+      }
+      if (curve !== prevCurve) {
+        prevCurve = curve;
+        let ii = curve * 6;
+        x1 = world[ii];
+        y1 = world[ii + 1];
+        cx1 = world[ii + 2];
+        cy1 = world[ii + 3];
+        cx2 = world[ii + 4];
+        cy2 = world[ii + 5];
+        x2 = world[ii + 6];
+        y2 = world[ii + 7];
+        tmpx = (x1 - cx1 * 2 + cx2) * 0.03;
+        tmpy = (y1 - cy1 * 2 + cy2) * 0.03;
+        dddfx = ((cx1 - cx2) * 3 - x1 + x2) * 0.006;
+        dddfy = ((cy1 - cy2) * 3 - y1 + y2) * 0.006;
+        ddfx = tmpx * 2 + dddfx;
+        ddfy = tmpy * 2 + dddfy;
+        dfx = (cx1 - x1) * 0.3 + tmpx + dddfx * 0.16666667;
+        dfy = (cy1 - y1) * 0.3 + tmpy + dddfy * 0.16666667;
+        curveLength = Math.sqrt(dfx * dfx + dfy * dfy);
+        segments[0] = curveLength;
+        for (ii = 1;ii < 8; ii++) {
+          dfx += ddfx;
+          dfy += ddfy;
+          ddfx += dddfx;
+          ddfy += dddfy;
+          curveLength += Math.sqrt(dfx * dfx + dfy * dfy);
+          segments[ii] = curveLength;
+        }
+        dfx += ddfx;
+        dfy += ddfy;
+        curveLength += Math.sqrt(dfx * dfx + dfy * dfy);
+        segments[8] = curveLength;
+        dfx += ddfx + dddfx;
+        dfy += ddfy + dddfy;
+        curveLength += Math.sqrt(dfx * dfx + dfy * dfy);
+        segments[9] = curveLength;
+        segment = 0;
+      }
+      p *= curveLength;
+      for (;; segment++) {
+        const length = segments[segment];
+        if (p > length)
+          continue;
+        if (segment === 0)
+          p /= length;
+        else {
+          const prev = segments[segment - 1];
+          p = segment + (p - prev) / (length - prev);
+        }
+        break;
+      }
+      this.addCurvePosition(p * 0.1, x1, y1, cx1, cy1, cx2, cy2, x2, y2, out, o, tangents || i > 0 && space === 0);
+    }
+    return out;
+  }
+  addBeforePosition(p, temp, i, out, o) {
+    const x1 = temp[i], y1 = temp[i + 1], dx = temp[i + 2] - x1, dy = temp[i + 3] - y1, r = Math.atan2(dy, dx);
+    out[o] = x1 + p * Math.cos(r);
+    out[o + 1] = y1 + p * Math.sin(r);
+    out[o + 2] = r;
+  }
+  addAfterPosition(p, temp, i, out, o) {
+    const x1 = temp[i + 2], y1 = temp[i + 3], dx = x1 - temp[i], dy = y1 - temp[i + 1], r = Math.atan2(dy, dx);
+    out[o] = x1 + p * Math.cos(r);
+    out[o + 1] = y1 + p * Math.sin(r);
+    out[o + 2] = r;
+  }
+  addCurvePosition(p, x1, y1, cx1, cy1, cx2, cy2, x2, y2, out, o, tangents) {
+    if (p === 0 || Number.isNaN(p)) {
+      out[o] = x1;
+      out[o + 1] = y1;
+      out[o + 2] = Math.atan2(cy1 - y1, cx1 - x1);
+      return;
+    }
+    const tt = p * p, ttt = tt * p, u = 1 - p, uu = u * u, uuu = uu * u;
+    const ut = u * p, ut3 = ut * 3, uut3 = u * ut3, utt3 = ut3 * p;
+    const x = x1 * uuu + cx1 * uut3 + cx2 * utt3 + x2 * ttt, y = y1 * uuu + cy1 * uut3 + cy2 * utt3 + y2 * ttt;
+    out[o] = x;
+    out[o + 1] = y;
+    if (tangents) {
+      if (p < 0.001)
+        out[o + 2] = Math.atan2(cy1 - y1, cx1 - x1);
+      else
+        out[o + 2] = Math.atan2(y - (y1 * uu + cy1 * ut * 2 + cy2 * tt), x - (x1 * uu + cx1 * ut * 2 + cx2 * tt));
+    }
+  }
+  sort(skeleton) {
+    const slotIndex = this.slot.data.index;
+    const slotBone = this.slot.bone;
+    if (skeleton.skin != null)
+      this.sortPathSlot(skeleton, skeleton.skin, slotIndex, slotBone);
+    if (skeleton.data.defaultSkin != null && skeleton.data.defaultSkin !== skeleton.skin)
+      this.sortPathSlot(skeleton, skeleton.data.defaultSkin, slotIndex, slotBone);
+    this.sortPath(skeleton, this.slot.pose.attachment, slotBone);
+    const bones = this.bones;
+    const boneCount = this.bones.length;
+    for (let i = 0;i < boneCount; i++) {
+      const bone = bones[i].bone;
+      skeleton.sortBone(bone);
+      skeleton.constrained(bone);
+    }
+    skeleton._updateCache.push(this);
+    for (let i = 0;i < boneCount; i++)
+      skeleton.sortReset(bones[i].bone.children);
+    for (let i = 0;i < boneCount; i++)
+      bones[i].bone.sorted = true;
+  }
+  sortPathSlot(skeleton, skin, slotIndex, slotBone) {
+    const entries = skin.getAttachments();
+    for (let i = 0, n = entries.length;i < n; i++) {
+      const entry = entries[i];
+      if (entry.slotIndex === slotIndex)
+        this.sortPath(skeleton, entry.attachment, slotBone);
+    }
+  }
+  sortPath(skeleton, attachment, slotBone) {
+    if (!(attachment instanceof PathAttachment3))
+      return;
+    const pathBones = attachment.bones;
+    if (pathBones == null)
+      skeleton.sortBone(slotBone);
+    else {
+      const bones = skeleton.bones;
+      for (let i = 0, n = pathBones.length;i < n; ) {
+        let nn = pathBones[i++];
+        nn += i;
+        while (i < nn)
+          skeleton.sortBone(bones[pathBones[i++]]);
+      }
+    }
+  }
+  isSourceActive() {
+    return this.slot.bone.active;
+  }
+}
+// node_modules/spine-webgl-4.3/node_modules/@esotericsoftware/spine-core/dist/Physics.js
+var Physics;
+(function(Physics) {
+  Physics[Physics["none"] = 0] = "none";
+  Physics[Physics["reset"] = 1] = "reset";
+  Physics[Physics["update"] = 2] = "update";
+  Physics[Physics["pose"] = 3] = "pose";
+})(Physics || (Physics = {}));
+// node_modules/spine-webgl-4.3/node_modules/@esotericsoftware/spine-core/dist/PhysicsConstraintPose.js
+class PhysicsConstraintPose {
+  inertia = 0;
+  strength = 0;
+  damping = 0;
+  massInverse = 0;
+  wind = 0;
+  gravity = 0;
+  mix = 0;
+  set(pose) {
+    this.inertia = pose.inertia;
+    this.strength = pose.strength;
+    this.damping = pose.damping;
+    this.massInverse = pose.massInverse;
+    this.wind = pose.wind;
+    this.gravity = pose.gravity;
+    this.mix = pose.mix;
+  }
+}
+
+// node_modules/spine-webgl-4.3/node_modules/@esotericsoftware/spine-core/dist/SlotPose.js
+class SlotPose {
+  color = new Color2(1, 1, 1, 1);
+  darkColor = null;
+  attachment = null;
+  sequenceIndex = 0;
+  deform = [];
+  SlotPose() {}
+  set(pose) {
+    if (pose == null)
+      throw new Error("pose cannot be null.");
+    this.color.setFromColor(pose.color);
+    if (this.darkColor != null && pose.darkColor != null)
+      this.darkColor.setFromColor(pose.darkColor);
+    this.attachment = pose.attachment;
+    this.sequenceIndex = pose.sequenceIndex;
+    this.deform.length = 0;
+    this.deform.push(...pose.deform);
+  }
+  getAttachment() {
+    return this.attachment;
+  }
+  setAttachment(attachment) {
+    if (this.attachment === attachment)
+      return;
+    if (!(attachment instanceof VertexAttachment2) || !(this.attachment instanceof VertexAttachment2) || attachment.timelineAttachment !== this.attachment.timelineAttachment) {
+      this.deform.length = 0;
+    }
+    this.attachment = attachment;
+    this.sequenceIndex = -1;
+  }
+}
+
+// node_modules/spine-webgl-4.3/node_modules/@esotericsoftware/spine-core/dist/Slot.js
+class Slot3 extends Posed {
+  skeleton;
+  bone;
+  attachmentState = 0;
+  constructor(data, skeleton) {
+    super(data, new SlotPose, new SlotPose);
+    if (!skeleton)
+      throw new Error("skeleton cannot be null.");
+    this.skeleton = skeleton;
+    this.bone = skeleton.bones[data.boneData.index];
+    if (data.setupPose.darkColor != null) {
+      this.pose.darkColor = new Color2;
+      this.constrainedPose.darkColor = new Color2;
+    }
+    this.setupPose();
+  }
+  copy(slot, bone, skeleton) {
+    const copy = new Slot3(slot.data, this.skeleton);
+    if (this.data.setupPose.darkColor != null) {
+      copy.pose.darkColor = new Color2;
+      copy.constrainedPose.darkColor = new Color2;
+    }
+    copy.pose.set(slot.pose);
+    return copy;
+  }
+  setupPose() {
+    this.pose.color.setFromColor(this.data.setupPose.color);
+    if (this.pose.darkColor)
+      this.pose.darkColor.setFromColor(this.data.setupPose.darkColor);
+    this.pose.sequenceIndex = this.data.setupPose.sequenceIndex;
+    if (!this.data.attachmentName)
+      this.pose.setAttachment(null);
+    else {
+      this.pose.attachment = null;
+      this.pose.setAttachment(this.skeleton.getAttachment(this.data.index, this.data.attachmentName));
+    }
+  }
+}
+
+// node_modules/spine-webgl-4.3/node_modules/@esotericsoftware/spine-core/dist/Skeleton.js
+class Skeleton3 {
+  static quadTriangles = [0, 1, 2, 2, 3, 0];
+  static yDown = false;
+  static get yDir() {
+    return Skeleton3.yDown ? -1 : 1;
+  }
+  data;
+  bones;
+  slots;
+  drawOrder;
+  constraints;
+  physics;
+  _updateCache = [];
+  resetCache = [];
+  skin = null;
+  color;
+  scaleX = 1;
+  _scaleY = 1;
+  get scaleY() {
+    return this._scaleY * Skeleton3.yDir;
+  }
+  set scaleY(scaleY) {
+    this._scaleY = scaleY;
+  }
+  x = 0;
+  y = 0;
+  time = 0;
+  windX = 1;
+  windY = 0;
+  gravityX = 0;
+  gravityY = 1;
+  _update = 0;
+  constructor(data) {
+    if (!data)
+      throw new Error("data cannot be null.");
+    this.data = data;
+    this.bones = [];
+    for (let i = 0;i < data.bones.length; i++) {
+      const boneData = data.bones[i];
+      let bone;
+      if (!boneData.parent)
+        bone = new Bone3(boneData, null);
+      else {
+        const parent = this.bones[boneData.parent.index];
+        bone = new Bone3(boneData, parent);
+        parent.children.push(bone);
+      }
+      this.bones.push(bone);
+    }
+    this.slots = [];
+    for (const slotData of this.data.slots)
+      this.slots.push(new Slot3(slotData, this));
+    this.drawOrder = new DrawOrder(this.slots);
+    this.physics = [];
+    this.constraints = [];
+    for (const constraintData of this.data.constraints) {
+      const constraint = constraintData.create(this);
+      if (constraint instanceof PhysicsConstraint)
+        this.physics.push(constraint);
+      this.constraints.push(constraint);
+    }
+    this.color = new Color2(1, 1, 1, 1);
+    this.updateCache();
+  }
+  updateCache() {
+    this._updateCache.length = 0;
+    this.resetCache.length = 0;
+    this.drawOrder.unconstrained();
+    const slots = this.slots;
+    for (let i = 0, n = slots.length;i < n; i++)
+      slots[i].unconstrained();
+    const bones = this.bones;
+    const boneCount = bones.length;
+    for (let i = 0, n = boneCount;i < n; i++) {
+      const bone = bones[i];
+      bone.sorted = bone.data.skinRequired;
+      bone.active = !bone.sorted;
+      bone.unconstrained();
+    }
+    if (this.skin) {
+      const skinBones = this.skin.bones;
+      for (let i = 0, n = this.skin.bones.length;i < n; i++) {
+        let bone = this.bones[skinBones[i].index];
+        do {
+          bone.sorted = false;
+          bone.active = true;
+          bone = bone.parent;
+        } while (bone);
+      }
+    }
+    const constraints = this.constraints;
+    let n = this.constraints.length;
+    for (let i = 0;i < n; i++)
+      constraints[i].unconstrained();
+    for (let i = 0;i < n; i++) {
+      const constraint = constraints[i];
+      constraint.active = constraint.isSourceActive() && (!constraint.data.skinRequired || this.skin != null && this.skin.constraints.includes(constraint.data));
+      if (constraint.active)
+        constraint.sort(this);
+    }
+    for (let i = 0;i < boneCount; i++)
+      this.sortBone(bones[i]);
+    n = this._updateCache.length;
+    for (let i = 0;i < n; i++) {
+      const updateable = this._updateCache[i];
+      if (updateable instanceof Bone3)
+        this._updateCache[i] = updateable.appliedPose;
+    }
+  }
+  constrained(object) {
+    if (object.pose === object.appliedPose) {
+      object.constrained();
+      this.resetCache.push(object);
+    }
+  }
+  sortBone(bone) {
+    if (bone.sorted || !bone.active)
+      return;
+    const parent = bone.parent;
+    if (parent)
+      this.sortBone(parent);
+    bone.sorted = true;
+    this._updateCache.push(bone);
+  }
+  sortReset(bones) {
+    for (let i = 0, n = bones.length;i < n; i++) {
+      const bone = bones[i];
+      if (bone.active) {
+        if (bone.sorted)
+          this.sortReset(bone.children);
+        bone.sorted = false;
+      }
+    }
+  }
+  updateWorldTransform(physics) {
+    this._update++;
+    if (this.drawOrder.appliedPose === this.drawOrder.constrainedPose)
+      this.drawOrder.resetConstrained();
+    const resetCache = this.resetCache;
+    for (let i = 0, n = this.resetCache.length;i < n; i++)
+      resetCache[i].resetConstrained();
+    const updateCache = this._updateCache;
+    for (let i = 0, n = this._updateCache.length;i < n; i++)
+      updateCache[i].update(this, physics);
+  }
+  setupPose() {
+    this.setupPoseBones();
+    this.setupPoseSlots();
+  }
+  setupPoseBones() {
+    const bones = this.bones;
+    for (let i = 0, n = bones.length;i < n; i++)
+      bones[i].setupPose();
+    const constraints = this.constraints;
+    for (let i = 0, n = constraints.length;i < n; i++)
+      constraints[i].setupPose();
+  }
+  setupPoseSlots() {
+    this.drawOrder.setupPose();
+    const slots = this.slots;
+    for (let i = 0, n = slots.length;i < n; i++)
+      slots[i].setupPose();
+  }
+  getRootBone() {
+    if (this.bones.length === 0)
+      return null;
+    return this.bones[0];
+  }
+  findBone(boneName) {
+    if (!boneName)
+      throw new Error("boneName cannot be null.");
+    const bones = this.bones;
+    for (let i = 0, n = bones.length;i < n; i++)
+      if (bones[i].data.name === boneName)
+        return bones[i];
+    return null;
+  }
+  findSlot(slotName) {
+    if (!slotName)
+      throw new Error("slotName cannot be null.");
+    const slots = this.slots;
+    for (let i = 0, n = slots.length;i < n; i++)
+      if (slots[i].data.name === slotName)
+        return slots[i];
+    return null;
+  }
+  setSkin(newSkin) {
+    if (typeof newSkin === "string")
+      this.setSkinByName(newSkin);
+    else
+      this.setSkinBySkin(newSkin);
+  }
+  setSkinByName(skinName) {
+    const skin = this.data.findSkin(skinName);
+    if (!skin)
+      throw new Error(`Skin not found: ${skinName}`);
+    this.setSkin(skin);
+  }
+  setSkinBySkin(newSkin) {
+    if (newSkin === this.skin)
+      return;
+    if (newSkin) {
+      if (this.skin)
+        newSkin.attachAll(this, this.skin);
+      else {
+        const slots = this.slots;
+        for (let i = 0, n = slots.length;i < n; i++) {
+          const slot = slots[i];
+          const name = slot.data.attachmentName;
+          if (name) {
+            const attachment = newSkin.getAttachment(i, name);
+            if (attachment)
+              slot.pose.setAttachment(attachment);
+          }
+        }
+      }
+    }
+    this.skin = newSkin;
+    this.updateCache();
+  }
+  getAttachment(slotNameOrIndex, placeholder) {
+    if (typeof slotNameOrIndex === "string")
+      return this.getAttachmentByName(slotNameOrIndex, placeholder);
+    return this.getAttachmentByIndex(slotNameOrIndex, placeholder);
+  }
+  getAttachmentByName(slotName, placeholder) {
+    const slot = this.data.findSlot(slotName);
+    if (!slot)
+      throw new Error(`Can't find slot with name ${slotName}`);
+    return this.getAttachment(slot.index, placeholder);
+  }
+  getAttachmentByIndex(slotIndex, placeholder) {
+    if (!placeholder)
+      throw new Error("placeholder cannot be null.");
+    if (this.skin) {
+      const attachment = this.skin.getAttachment(slotIndex, placeholder);
+      if (attachment)
+        return attachment;
+    }
+    if (this.data.defaultSkin)
+      return this.data.defaultSkin.getAttachment(slotIndex, placeholder);
+    return null;
+  }
+  setAttachment(slotName, placeholder) {
+    if (!slotName)
+      throw new Error("slotName cannot be null.");
+    const slot = this.findSlot(slotName);
+    if (!slot)
+      throw new Error(`Slot not found: ${slotName}`);
+    let attachment = null;
+    if (placeholder) {
+      attachment = this.getAttachment(slot.data.index, placeholder);
+      if (!attachment)
+        throw new Error(`Attachment not found: ${placeholder}, for slot: ${slotName}`);
+    }
+    slot.pose.setAttachment(attachment);
+  }
+  findConstraint(constraintName, type) {
+    if (constraintName == null)
+      throw new Error("constraintName cannot be null.");
+    if (type == null)
+      throw new Error("type cannot be null.");
+    const constraints = this.constraints;
+    for (let i = 0, n = constraints.length;i < n; i++) {
+      const constraint = constraints[i];
+      if (constraint instanceof type && constraint.data.name === constraintName)
+        return constraint;
+    }
+    return null;
+  }
+  getBoundsRect(clipper) {
+    const offset = new Vector22;
+    const size = new Vector22;
+    this.getBounds(offset, size, undefined, clipper);
+    return { x: offset.x, y: offset.y, width: size.x, height: size.y };
+  }
+  getBounds(offset, size, temp = new Array(2), clipper = null) {
+    if (!offset)
+      throw new Error("offset cannot be null.");
+    if (!size)
+      throw new Error("size cannot be null.");
+    const drawOrder = this.drawOrder.appliedPose;
+    const slots = drawOrder;
+    let { POSITIVE_INFINITY: minX, POSITIVE_INFINITY: minY, NEGATIVE_INFINITY: maxX, NEGATIVE_INFINITY: maxY } = Number;
+    for (let i = 0, n = drawOrder.length;i < n; i++) {
+      const slot = slots[i];
+      if (!slot.bone.active)
+        continue;
+      let verticesLength = 0;
+      let vertices = null;
+      let triangles = null;
+      const attachment = slot.appliedPose.attachment;
+      if (attachment) {
+        if (attachment instanceof RegionAttachment3) {
+          verticesLength = 8;
+          vertices = Utils3.setArraySize(temp, verticesLength, 0);
+          attachment.computeWorldVertices(slot, attachment.getOffsets(slot.appliedPose), vertices, 0, 2);
+          triangles = Skeleton3.quadTriangles;
+        } else if (attachment instanceof MeshAttachment3) {
+          verticesLength = attachment.worldVerticesLength;
+          vertices = Utils3.setArraySize(temp, verticesLength, 0);
+          attachment.computeWorldVertices(this, slot, 0, verticesLength, vertices, 0, 2);
+          triangles = attachment.triangles;
+        } else if (attachment instanceof ClippingAttachment3 && clipper) {
+          clipper.clipEnd(slot);
+          clipper.clipStart(this, slot, attachment);
+          continue;
+        }
+        if (vertices && triangles) {
+          if (clipper?.isClipping() && clipper.clipTriangles(vertices, triangles, triangles.length)) {
+            vertices = clipper.clippedVertices;
+            verticesLength = clipper.clippedVertices.length;
+          }
+          for (let ii = 0, nn = vertices.length;ii < nn; ii += 2) {
+            const x = vertices[ii], y = vertices[ii + 1];
+            minX = Math.min(minX, x);
+            minY = Math.min(minY, y);
+            maxX = Math.max(maxX, x);
+            maxY = Math.max(maxY, y);
+          }
+        }
+      }
+      if (clipper)
+        clipper.clipEnd(slot);
+    }
+    if (clipper)
+      clipper.clipEnd();
+    offset.set(minX, minY);
+    size.set(maxX - minX, maxY - minY);
+  }
+  setScale(scaleX, scaleY) {
+    this.scaleX = scaleX;
+    this.scaleY = scaleY;
+  }
+  setPosition(x, y) {
+    this.x = x;
+    this.y = y;
+  }
+  update(delta) {
+    this.time += delta;
+  }
+  physicsTranslate(x, y) {
+    const constraints = this.physics;
+    for (let i = 0, n = constraints.length;i < n; i++)
+      constraints[i].translate(x, y);
+  }
+  physicsRotate(x, y, degrees) {
+    const constraints = this.physics;
+    for (let i = 0, n = constraints.length;i < n; i++)
+      constraints[i].rotate(x, y, degrees);
+  }
+}
+
+// node_modules/spine-webgl-4.3/node_modules/@esotericsoftware/spine-core/dist/PhysicsConstraint.js
+class PhysicsConstraint extends Constraint {
+  bone;
+  _reset = true;
+  ux = 0;
+  uy = 0;
+  cx = 0;
+  cy = 0;
+  tx = 0;
+  ty = 0;
+  xOffset = 0;
+  xLag = 0;
+  xVelocity = 0;
+  yOffset = 0;
+  yLag = 0;
+  yVelocity = 0;
+  rotateOffset = 0;
+  rotateLag = 0;
+  rotateVelocity = 0;
+  scaleOffset = 0;
+  scaleLag = 0;
+  scaleVelocity = 0;
+  remaining = 0;
+  lastTime = 0;
+  constructor(data, skeleton) {
+    super(data, new PhysicsConstraintPose, new PhysicsConstraintPose);
+    if (skeleton == null)
+      throw new Error("skeleton cannot be null.");
+    this.bone = skeleton.bones[data.bone.index].constrainedPose;
+  }
+  copy(skeleton) {
+    var copy = new PhysicsConstraint(this.data, skeleton);
+    copy.pose.set(this.pose);
+    return copy;
+  }
+  reset(skeleton) {
+    this.remaining = 0;
+    this.lastTime = skeleton.time;
+    this._reset = true;
+    this.xOffset = 0;
+    this.xLag = 0;
+    this.xVelocity = 0;
+    this.yOffset = 0;
+    this.yLag = 0;
+    this.yVelocity = 0;
+    this.rotateOffset = 0;
+    this.rotateLag = 0;
+    this.rotateVelocity = 0;
+    this.scaleOffset = 0;
+    this.scaleLag = 0;
+    this.scaleVelocity = 0;
+  }
+  translate(x, y) {
+    this.ux -= x;
+    this.uy -= y;
+    this.cx -= x;
+    this.cy -= y;
+  }
+  rotate(x, y, degrees) {
+    const r = degrees * MathUtils2.degRad, cos = Math.cos(r), sin = Math.sin(r);
+    const dx = this.cx - x, dy = this.cy - y;
+    this.translate(dx * cos - dy * sin - dx, dx * sin + dy * cos - dy);
+  }
+  update(skeleton, physics) {
+    const p = this.appliedPose;
+    const mix = p.mix;
+    if (mix === 0)
+      return;
+    const x = this.data.x > 0, y = this.data.y > 0, rotateOrShearX = this.data.rotate > 0 || this.data.shearX > 0, scaleX = this.data.scaleX > 0;
+    const bone = this.bone;
+    let l = bone.bone.data.length, t = this.data.step, z = 0;
+    if (physics === Physics.none)
+      return;
+    bone.modifyWorld(skeleton);
+    switch (physics) {
+      case Physics.reset:
+        this.reset(skeleton);
+      case Physics.update: {
+        const delta = Math.max(skeleton.time - this.lastTime, 0), aa = this.remaining;
+        this.remaining += delta;
+        this.lastTime = skeleton.time;
+        const { worldX: bx, worldY: by } = bone;
+        if (this._reset) {
+          this._reset = false;
+          this.ux = bx;
+          this.uy = by;
+        } else {
+          let a = this.remaining, i = p.inertia, f = skeleton.data.referenceScale, d = -1, m = 0, e = 0, qx = this.data.limit * delta, qy = qx * Math.abs(skeleton.scaleY);
+          qx *= Math.abs(skeleton.scaleX);
+          if (x || y) {
+            if (x) {
+              const u = (this.ux - bx) * i;
+              this.xOffset += u > qx ? qx : u < -qx ? -qx : u;
+              this.ux = bx;
+            }
+            if (y) {
+              const u = (this.uy - by) * i;
+              this.yOffset += u > qy ? qy : u < -qy ? -qy : u;
+              this.uy = by;
+            }
+            if (a >= t) {
+              const xs = this.xOffset, ys = this.yOffset;
+              d = p.damping ** (60 * t);
+              m = t * p.massInverse;
+              e = p.strength;
+              const w = f * p.wind, g = f * p.gravity;
+              const ax = (w * skeleton.windX + g * skeleton.gravityX) * skeleton.scaleX;
+              const ay = (w * skeleton.windY + g * skeleton.gravityY) * skeleton.scaleY;
+              do {
+                if (x) {
+                  this.xVelocity += (ax - this.xOffset * e) * m;
+                  this.xOffset += this.xVelocity * t;
+                  this.xVelocity *= d;
+                }
+                if (y) {
+                  this.yVelocity -= (ay + this.yOffset * e) * m;
+                  this.yOffset += this.yVelocity * t;
+                  this.yVelocity *= d;
+                }
+                a -= t;
+              } while (a >= t);
+              this.xLag = this.xOffset - xs;
+              this.yLag = this.yOffset - ys;
+            }
+            z = Math.max(0, 1 - a / t);
+            if (x)
+              bone.worldX += (this.xOffset - this.xLag * z) * mix * this.data.x;
+            if (y)
+              bone.worldY += (this.yOffset - this.yLag * z) * mix * this.data.y;
+          }
+          if (rotateOrShearX || scaleX) {
+            let ca = Math.atan2(bone.c, bone.a), c = 0, s = 0, mr = 0, dx = this.cx - bone.worldX, dy = this.cy - bone.worldY;
+            if (dx > qx)
+              dx = qx;
+            else if (dx < -qx)
+              dx = -qx;
+            if (dy > qy)
+              dy = qy;
+            else if (dy < -qy)
+              dy = -qy;
+            a = this.remaining;
+            if (rotateOrShearX) {
+              mr = (this.data.rotate + this.data.shearX) * mix;
+              z = this.rotateLag * Math.max(0, 1 - aa / t);
+              let r = Math.atan2(dy + this.ty, dx + this.tx) - ca - (this.rotateOffset - z) * mr;
+              this.rotateOffset += (r - Math.ceil(r * MathUtils2.invPI2 - 0.5) * MathUtils2.PI2) * i;
+              r = (this.rotateOffset - z) * mr + ca;
+              c = Math.cos(r);
+              s = Math.sin(r);
+              if (scaleX) {
+                r = l * bone.getWorldScaleX();
+                if (r > 0)
+                  this.scaleOffset += (dx * c + dy * s) * i / r;
+              }
+            } else {
+              c = Math.cos(ca);
+              s = Math.sin(ca);
+              const r = l * bone.getWorldScaleX() - this.scaleLag * Math.max(0, 1 - aa / t);
+              if (r > 0)
+                this.scaleOffset += (dx * c + dy * s) * i / r;
+            }
+            if (a >= t) {
+              if (d === -1) {
+                d = p.damping ** (60 * t);
+                m = t * p.massInverse;
+                e = p.strength;
+              }
+              const ax = p.wind * skeleton.windX + p.gravity * skeleton.gravityX;
+              const ay = (p.wind * skeleton.windY + p.gravity * skeleton.gravityY) * Skeleton3.yDir;
+              const rs = this.rotateOffset, ss = this.scaleOffset, h = l / f;
+              while (true) {
+                a -= t;
+                if (scaleX) {
+                  this.scaleVelocity += (ax * c - ay * s - this.scaleOffset * e) * m;
+                  this.scaleOffset += this.scaleVelocity * t;
+                  this.scaleVelocity *= d;
+                }
+                if (rotateOrShearX) {
+                  this.rotateVelocity -= ((ax * s + ay * c) * h + this.rotateOffset * e) * m;
+                  this.rotateOffset += this.rotateVelocity * t;
+                  this.rotateVelocity *= d;
+                  if (a < t)
+                    break;
+                  const r = this.rotateOffset * mr + ca;
+                  c = Math.cos(r);
+                  s = Math.sin(r);
+                } else if (a < t)
+                  break;
+              }
+              this.rotateLag = this.rotateOffset - rs;
+              this.scaleLag = this.scaleOffset - ss;
+            }
+            z = Math.max(0, 1 - a / t);
+          }
+          this.remaining = a;
+        }
+        this.cx = bone.worldX;
+        this.cy = bone.worldY;
+        break;
+      }
+      case Physics.pose:
+        z = Math.max(0, 1 - this.remaining / t);
+        if (x)
+          bone.worldX += (this.xOffset - this.xLag * z) * mix * this.data.x;
+        if (y)
+          bone.worldY += (this.yOffset - this.yLag * z) * mix * this.data.y;
+    }
+    if (rotateOrShearX) {
+      let o = (this.rotateOffset - this.rotateLag * z) * mix, s = 0, c = 0, a = 0;
+      if (this.data.shearX > 0) {
+        let r = 0;
+        if (this.data.rotate > 0) {
+          r = o * this.data.rotate;
+          s = Math.sin(r);
+          c = Math.cos(r);
+          a = bone.b;
+          bone.b = c * a - s * bone.d;
+          bone.d = s * a + c * bone.d;
+        }
+        r += o * this.data.shearX;
+        s = Math.sin(r);
+        c = Math.cos(r);
+        a = bone.a;
+        bone.a = c * a - s * bone.c;
+        bone.c = s * a + c * bone.c;
+      } else {
+        o *= this.data.rotate;
+        s = Math.sin(o);
+        c = Math.cos(o);
+        a = bone.a;
+        bone.a = c * a - s * bone.c;
+        bone.c = s * a + c * bone.c;
+        a = bone.b;
+        bone.b = c * a - s * bone.d;
+        bone.d = s * a + c * bone.d;
+      }
+    }
+    if (scaleX) {
+      let s = 1 + (this.scaleOffset - this.scaleLag * z) * mix * this.data.scaleX;
+      bone.a *= s;
+      bone.c *= s;
+      switch (this.data.scaleYMode) {
+        case ScaleYMode.Uniform:
+          bone.b *= s;
+          bone.d *= s;
+          break;
+        case ScaleYMode.Volume:
+          s = Math.abs(s);
+          s = s >= 0.7 ? 1 / s : 4 - 3.67347 * s;
+          bone.b *= s;
+          bone.d *= s;
+      }
+    }
+    if (physics !== Physics.pose) {
+      this.tx = l * bone.a;
+      this.ty = l * bone.c;
+    }
+  }
+  sort(skeleton) {
+    const bone = this.bone.bone;
+    skeleton.sortBone(bone);
+    skeleton._updateCache.push(this);
+    skeleton.sortReset(bone.children);
+    skeleton.constrained(bone);
+  }
+  isSourceActive() {
+    return this.bone.bone.active;
+  }
+}
+// node_modules/spine-webgl-4.3/node_modules/@esotericsoftware/spine-core/dist/PhysicsConstraintData.js
+class PhysicsConstraintData extends ConstraintData3 {
+  set bone(boneData) {
+    this._bone = boneData;
+  }
+  get bone() {
+    if (!this._bone)
+      throw new Error("BoneData not set.");
+    else
+      return this._bone;
+  }
+  _bone = null;
+  x = 0;
+  y = 0;
+  rotate = 0;
+  scaleX = 0;
+  shearX = 0;
+  limit = 0;
+  step = 0;
+  inertiaGlobal = false;
+  strengthGlobal = false;
+  dampingGlobal = false;
+  massGlobal = false;
+  windGlobal = false;
+  gravityGlobal = false;
+  mixGlobal = false;
+  _scaleYMode = ScaleYMode.None;
+  get scaleYMode() {
+    return this._scaleYMode;
+  }
+  set scaleYMode(scaleYMode) {
+    if (scaleYMode == null)
+      throw new Error("scaleYMode cannot be null.");
+    this._scaleYMode = scaleYMode;
+  }
+  constructor(name) {
+    super(name, new PhysicsConstraintPose);
+  }
+  create(skeleton) {
+    return new PhysicsConstraint(this, skeleton);
+  }
+}
+// node_modules/spine-webgl-4.3/node_modules/@esotericsoftware/spine-core/dist/polyfills.js
+(() => {
+  if (typeof Math.fround === "undefined") {
+    Math.fround = ((array) => (x) => {
+      array[0] = x;
+      return array[0];
+    })(new Float32Array(1));
+  }
+})();
+// node_modules/spine-webgl-4.3/node_modules/@esotericsoftware/spine-core/dist/SliderPose.js
+class SliderPose {
+  time = 0;
+  mix = 0;
+  set(pose) {
+    this.time = pose.time;
+    this.mix = pose.mix;
+  }
+}
+
+// node_modules/spine-webgl-4.3/node_modules/@esotericsoftware/spine-core/dist/Slider.js
+class Slider extends Constraint {
+  static offsets = [0, 0, 0, 0, 0, 0];
+  bone = null;
+  constructor(data, skeleton) {
+    super(data, new SliderPose, new SliderPose);
+    if (!skeleton)
+      throw new Error("skeleton cannot be null.");
+    if (data.bone != null)
+      this.bone = skeleton.bones[data.bone.index];
+  }
+  copy(skeleton) {
+    var copy = new Slider(this.data, skeleton);
+    copy.pose.set(this.pose);
+    return copy;
+  }
+  update(skeleton, physics) {
+    const p = this.appliedPose;
+    if (p.mix === 0)
+      return;
+    const data = this.data, animation = data.animation, bone = this.bone;
+    if (bone !== null) {
+      if (!bone.active)
+        return;
+      if (data.local)
+        bone.appliedPose.validateLocalTransform(skeleton);
+      p.time = data.offset + (data.property.value(skeleton, bone.appliedPose, data.local, Slider.offsets) - data.property.offset) * data.scale;
+      if (data.loop && animation.duration !== 0)
+        p.time = animation.duration + p.time % animation.duration;
+      else
+        p.time = Math.max(0, p.time);
+    }
+    const bones = skeleton.bones;
+    const indices = animation.bones;
+    for (let i = 0, n = animation.bones.length;i < n; i++)
+      bones[indices[i]].appliedPose.modifyLocal(skeleton);
+    animation.apply(skeleton, p.time, p.time, data.loop, null, p.mix, MixFrom.current, data.additive, false, true);
+  }
+  sort(skeleton) {
+    const bone = this.bone;
+    const data = this.data;
+    if (bone && !data.local)
+      skeleton.sortBone(bone);
+    skeleton._updateCache.push(this);
+    const bones = skeleton.bones;
+    const indices = data.animation.bones;
+    for (let i = 0, n = data.animation.bones.length;i < n; i++) {
+      const bone = bones[indices[i]];
+      bone.sorted = false;
+      skeleton.sortReset(bone.children);
+      skeleton.constrained(bone);
+    }
+    const timelines = data.animation.timelines;
+    const slots = skeleton.slots;
+    const constraints = skeleton.constraints;
+    const physics = skeleton.physics;
+    const physicsCount = skeleton.physics.length;
+    for (let i = 0, n = data.animation.timelines.length;i < n; i++) {
+      const t = timelines[i];
+      if (isSlotTimeline(t)) {
+        skeleton.constrained(slots[t.slotIndex]);
+        let timelineSlots;
+        if (t instanceof DeformTimeline2)
+          timelineSlots = t.attachment.timelineSlots;
+        else if (t instanceof SequenceTimeline2)
+          timelineSlots = t.attachment.timelineSlots;
+        else
+          continue;
+        for (const slotIndex of timelineSlots)
+          skeleton.constrained(slots[slotIndex]);
+      } else if (t instanceof DrawOrderTimeline2 || t instanceof DrawOrderFolderTimeline)
+        skeleton.drawOrder.constrained();
+      else if (t instanceof PhysicsConstraintTimeline) {
+        if (t.constraintIndex === -1) {
+          for (let ii = 0;ii < physicsCount; ii++)
+            skeleton.constrained(physics[ii]);
+        } else
+          skeleton.constrained(constraints[t.constraintIndex]);
+      } else if (isConstraintTimeline(t)) {
+        const constraintIndex = t.constraintIndex;
+        if (constraintIndex !== -1)
+          skeleton.constrained(constraints[constraintIndex]);
+      }
+    }
+  }
+}
+
+// node_modules/spine-webgl-4.3/node_modules/@esotericsoftware/spine-core/dist/SliderData.js
+class SliderData extends ConstraintData3 {
+  animation;
+  additive = false;
+  loop = false;
+  bone = null;
+  property;
+  scale = 0;
+  offset = 0;
+  local = false;
+  max = 0;
+  constructor(name) {
+    super(name, new SliderPose);
+  }
+  create(skeleton) {
+    return new Slider(this, skeleton);
+  }
+}
+
+// node_modules/spine-webgl-4.3/node_modules/@esotericsoftware/spine-core/dist/SkeletonData.js
+class SkeletonData3 {
+  name = null;
+  bones = [];
+  slots = [];
+  skins = [];
+  defaultSkin = null;
+  events = [];
+  animations = [];
+  constraints = [];
+  x = 0;
+  y = 0;
+  width = 0;
+  height = 0;
+  referenceScale = 100;
+  version = null;
+  hash = null;
+  fps = 30;
+  imagesPath = null;
+  audioPath = null;
+  findBone(boneName) {
+    if (!boneName)
+      throw new Error("boneName cannot be null.");
+    const bones = this.bones;
+    for (let i = 0, n = bones.length;i < n; i++)
+      if (bones[i].name === boneName)
+        return bones[i];
+    return null;
+  }
+  findSlot(slotName) {
+    if (!slotName)
+      throw new Error("slotName cannot be null.");
+    const slots = this.slots;
+    for (let i = 0, n = slots.length;i < n; i++)
+      if (slots[i].name === slotName)
+        return slots[i];
+    return null;
+  }
+  findSkin(skinName) {
+    if (!skinName)
+      throw new Error("skinName cannot be null.");
+    const skins = this.skins;
+    for (let i = 0, n = skins.length;i < n; i++)
+      if (skins[i].name === skinName)
+        return skins[i];
+    return null;
+  }
+  findEvent(eventDataName) {
+    if (!eventDataName)
+      throw new Error("eventDataName cannot be null.");
+    const events = this.events;
+    for (let i = 0, n = events.length;i < n; i++)
+      if (events[i].name === eventDataName)
+        return events[i];
+    return null;
+  }
+  findSliderAnimations(animations) {
+    const constraints = this.constraints;
+    for (let i = 0, n = this.constraints.length;i < n; i++) {
+      const data = constraints[i];
+      if (data instanceof SliderData && data.animation != null)
+        animations.push(data.animation);
+    }
+    return animations;
+  }
+  findAnimation(animationName) {
+    if (!animationName)
+      throw new Error("animationName cannot be null.");
+    const animations = this.animations;
+    for (let i = 0, n = animations.length;i < n; i++)
+      if (animations[i].name === animationName)
+        return animations[i];
+    return null;
+  }
+  findConstraint(constraintName, type) {
+    if (!constraintName)
+      throw new Error("constraintName cannot be null.");
+    if (type == null)
+      throw new Error("type cannot be null.");
+    const constraints = this.constraints;
+    for (let i = 0, n = this.constraints.length;i < n; i++) {
+      const constraint = constraints[i];
+      if (constraint instanceof type && constraint.name === constraintName)
+        return constraint;
+    }
+    return null;
+  }
+}
+
+// node_modules/spine-webgl-4.3/node_modules/@esotericsoftware/spine-core/dist/Skin.js
+class SkinEntry2 {
+  slotIndex = 0;
+  placeholder;
+  attachment;
+  constructor(slotIndex = 0, placeholder, attachment) {
+    this.slotIndex = slotIndex;
+    this.placeholder = placeholder;
+    this.attachment = attachment;
+  }
+}
+
+class Skin3 {
+  name;
+  attachments = [];
+  bones = [];
+  constraints = [];
+  color = new Color2(0.99607843, 0.61960787, 0.30980393, 1);
+  constructor(name) {
+    if (!name)
+      throw new Error("name cannot be null.");
+    this.name = name;
+  }
+  setAttachment(slotIndex, placeholder, attachment) {
+    if (!attachment)
+      throw new Error("attachment cannot be null.");
+    const attachments = this.attachments;
+    if (slotIndex >= attachments.length)
+      attachments.length = slotIndex + 1;
+    if (!attachments[slotIndex])
+      attachments[slotIndex] = {};
+    attachments[slotIndex][placeholder] = attachment;
+  }
+  addSkin(skin) {
+    for (let i = 0;i < skin.bones.length; i++) {
+      const bone = skin.bones[i];
+      let contained = false;
+      for (let ii = 0;ii < this.bones.length; ii++) {
+        if (this.bones[ii] === bone) {
+          contained = true;
+          break;
+        }
+      }
+      if (!contained)
+        this.bones.push(bone);
+    }
+    for (let i = 0;i < skin.constraints.length; i++) {
+      const constraint = skin.constraints[i];
+      let contained = false;
+      for (let ii = 0;ii < this.constraints.length; ii++) {
+        if (this.constraints[ii] === constraint) {
+          contained = true;
+          break;
+        }
+      }
+      if (!contained)
+        this.constraints.push(constraint);
+    }
+    const attachments = skin.getAttachments();
+    for (let i = 0;i < attachments.length; i++) {
+      const attachment = attachments[i];
+      this.setAttachment(attachment.slotIndex, attachment.placeholder, attachment.attachment);
+    }
+  }
+  copySkin(skin) {
+    for (let i = 0;i < skin.bones.length; i++) {
+      const bone = skin.bones[i];
+      let contained = false;
+      for (let ii = 0;ii < this.bones.length; ii++) {
+        if (this.bones[ii] === bone) {
+          contained = true;
+          break;
+        }
+      }
+      if (!contained)
+        this.bones.push(bone);
+    }
+    for (let i = 0;i < skin.constraints.length; i++) {
+      const constraint = skin.constraints[i];
+      let contained = false;
+      for (let ii = 0;ii < this.constraints.length; ii++) {
+        if (this.constraints[ii] === constraint) {
+          contained = true;
+          break;
+        }
+      }
+      if (!contained)
+        this.constraints.push(constraint);
+    }
+    const attachments = skin.getAttachments();
+    for (let i = 0;i < attachments.length; i++) {
+      const attachment = attachments[i];
+      if (!attachment.attachment)
+        continue;
+      if (attachment.attachment instanceof MeshAttachment3) {
+        attachment.attachment = attachment.attachment.newLinkedMesh();
+        this.setAttachment(attachment.slotIndex, attachment.placeholder, attachment.attachment);
+      } else {
+        attachment.attachment = attachment.attachment.copy();
+        this.setAttachment(attachment.slotIndex, attachment.placeholder, attachment.attachment);
+      }
+    }
+  }
+  getAttachment(slotIndex, placeholder) {
+    const dictionary = this.attachments[slotIndex];
+    return dictionary ? dictionary[placeholder] : null;
+  }
+  removeAttachment(slotIndex, placeholder) {
+    const dictionary = this.attachments[slotIndex];
+    if (dictionary)
+      delete dictionary[placeholder];
+  }
+  getAttachments() {
+    const entries = [];
+    for (let i = 0;i < this.attachments.length; i++) {
+      const slotAttachments = this.attachments[i];
+      if (slotAttachments) {
+        for (const name in slotAttachments) {
+          const attachment = slotAttachments[name];
+          if (attachment)
+            entries.push(new SkinEntry2(i, name, attachment));
+        }
+      }
+    }
+    return entries;
+  }
+  getAttachmentsForSlot(slotIndex, attachments) {
+    const slotAttachments = this.attachments[slotIndex];
+    if (slotAttachments) {
+      for (const name in slotAttachments) {
+        const attachment = slotAttachments[name];
+        if (attachment)
+          attachments.push(new SkinEntry2(slotIndex, name, attachment));
+      }
+    }
+  }
+  clear() {
+    this.attachments.length = 0;
+    this.bones.length = 0;
+    this.constraints.length = 0;
+  }
+  attachAll(skeleton, oldSkin) {
+    let slotIndex = 0;
+    for (let i = 0;i < skeleton.slots.length; i++) {
+      const slot = skeleton.slots[i];
+      const slotAttachment = slot.pose.getAttachment();
+      if (slotAttachment && slotIndex < oldSkin.attachments.length) {
+        const dictionary = oldSkin.attachments[slotIndex];
+        for (const placeholder in dictionary) {
+          const skinAttachment = dictionary[placeholder];
+          if (slotAttachment === skinAttachment) {
+            const attachment = this.getAttachment(slotIndex, placeholder);
+            if (attachment)
+              slot.pose.setAttachment(attachment);
+            break;
+          }
+        }
+      }
+      slotIndex++;
+    }
+  }
+}
+
+// node_modules/spine-webgl-4.3/node_modules/@esotericsoftware/spine-core/dist/SlotData.js
+class SlotData3 extends PosedData {
+  index = 0;
+  boneData;
+  attachmentName = null;
+  blendMode = BlendMode2.Normal;
+  visible = true;
+  constructor(index, name, boneData) {
+    super(name, new SlotPose);
+    if (index < 0)
+      throw new Error("index must be >= 0.");
+    if (!boneData)
+      throw new Error("boneData cannot be null.");
+    this.index = index;
+    this.boneData = boneData;
+  }
+}
+var BlendMode2;
+(function(BlendMode) {
+  BlendMode[BlendMode["Normal"] = 0] = "Normal";
+  BlendMode[BlendMode["Additive"] = 1] = "Additive";
+  BlendMode[BlendMode["Multiply"] = 2] = "Multiply";
+  BlendMode[BlendMode["Screen"] = 3] = "Screen";
+})(BlendMode2 || (BlendMode2 = {}));
+
+// node_modules/spine-webgl-4.3/node_modules/@esotericsoftware/spine-core/dist/TransformConstraintPose.js
+class TransformConstraintPose {
+  mixRotate = 0;
+  mixX = 0;
+  mixY = 0;
+  mixScaleX = 0;
+  mixScaleY = 0;
+  mixShearY = 0;
+  set(pose) {
+    this.mixRotate = pose.mixRotate;
+    this.mixX = pose.mixX;
+    this.mixY = pose.mixY;
+    this.mixScaleX = pose.mixScaleX;
+    this.mixScaleY = pose.mixScaleY;
+    this.mixShearY = pose.mixShearY;
+  }
+}
+
+// node_modules/spine-webgl-4.3/node_modules/@esotericsoftware/spine-core/dist/TransformConstraint.js
+class TransformConstraint3 extends Constraint {
+  bones;
+  source;
+  constructor(data, skeleton) {
+    super(data, new TransformConstraintPose, new TransformConstraintPose);
+    if (!skeleton)
+      throw new Error("skeleton cannot be null.");
+    this.bones = [];
+    for (const boneData of data.bones)
+      this.bones.push(skeleton.bones[boneData.index].constrainedPose);
+    const source = skeleton.bones[data.source.index];
+    if (source == null)
+      throw new Error("source cannot be null.");
+    this.source = source;
+  }
+  copy(skeleton) {
+    var copy = new TransformConstraint3(this.data, skeleton);
+    copy.pose.set(this.pose);
+    return copy;
+  }
+  update(skeleton, physics) {
+    const p = this.appliedPose;
+    if (p.mixRotate === 0 && p.mixX === 0 && p.mixY === 0 && p.mixScaleX === 0 && p.mixScaleY === 0 && p.mixShearY === 0)
+      return;
+    const data = this.data;
+    const { localSource, localTarget, additive, clamp } = data;
+    const offsets = data.offsets;
+    const source = this.source.appliedPose;
+    if (localSource)
+      source.validateLocalTransform(skeleton);
+    const fromItems = data.properties;
+    const fn = data.properties.length;
+    const bones = this.bones;
+    for (let i = 0, n = this.bones.length;i < n; i++) {
+      const bone = bones[i];
+      if (localTarget)
+        bone.modifyLocal(skeleton);
+      else
+        bone.modifyWorld(skeleton);
+      for (let f = 0;f < fn; f++) {
+        const from = fromItems[f];
+        const value = from.value(skeleton, source, localSource, offsets) - from.offset;
+        const toItems = from.to;
+        for (let t = 0, tn = from.to.length;t < tn; t++) {
+          const to = toItems[t];
+          if (to.mix(p) !== 0) {
+            let clamped = to.offset + value * to.scale;
+            if (clamp) {
+              if (to.offset < to.max)
+                clamped = MathUtils2.clamp(clamped, to.offset, to.max);
+              else
+                clamped = MathUtils2.clamp(clamped, to.max, to.offset);
+            }
+            to.apply(skeleton, p, bone, clamped, localTarget, additive);
+          }
+        }
+      }
+    }
+  }
+  sort(skeleton) {
+    if (!this.data.localSource)
+      skeleton.sortBone(this.source);
+    const bones = this.bones;
+    const boneCount = this.bones.length;
+    const worldTarget = !this.data.localTarget;
+    if (worldTarget) {
+      for (let i = 0;i < boneCount; i++)
+        skeleton.sortBone(bones[i].bone);
+    }
+    skeleton._updateCache.push(this);
+    for (let i = 0;i < boneCount; i++) {
+      const bone = bones[i].bone;
+      skeleton.sortReset(bone.children);
+      skeleton.constrained(bone);
+    }
+    for (let i = 0;i < boneCount; i++)
+      bones[i].bone.sorted = worldTarget;
+  }
+  isSourceActive() {
+    return this.source.active;
+  }
+}
+
+// node_modules/spine-webgl-4.3/node_modules/@esotericsoftware/spine-core/dist/TransformConstraintData.js
+class TransformConstraintData3 extends ConstraintData3 {
+  static ROTATION = 0;
+  static X = 1;
+  static Y = 2;
+  static SCALEX = 3;
+  static SCALEY = 4;
+  static SHEARY = 5;
+  bones = [];
+  set source(source) {
+    this._source = source;
+  }
+  get source() {
+    if (!this._source)
+      throw new Error("BoneData not set.");
+    else
+      return this._source;
+  }
+  _source = null;
+  offsets = [0, 0, 0, 0, 0, 0];
+  offsetX = 0;
+  offsetY = 0;
+  localSource = false;
+  localTarget = false;
+  additive = false;
+  clamp = false;
+  properties = [];
+  constructor(name) {
+    super(name, new TransformConstraintPose);
+  }
+  create(skeleton) {
+    return new TransformConstraint3(this, skeleton);
+  }
+  getOffsetRotation() {
+    return this.offsets[TransformConstraintData3.ROTATION];
+  }
+  setOffsetRotation(offsetRotation) {
+    this.offsets[TransformConstraintData3.ROTATION] = offsetRotation;
+  }
+  getOffsetX() {
+    return this.offsets[TransformConstraintData3.X];
+  }
+  setOffsetX(offsetX) {
+    this.offsets[TransformConstraintData3.X] = offsetX;
+  }
+  getOffsetY() {
+    return this.offsets[TransformConstraintData3.Y];
+  }
+  setOffsetY(offsetY) {
+    this.offsets[TransformConstraintData3.Y] = offsetY;
+  }
+  getOffsetScaleX() {
+    return this.offsets[TransformConstraintData3.SCALEX];
+  }
+  setOffsetScaleX(offsetScaleX) {
+    this.offsets[TransformConstraintData3.SCALEX] = offsetScaleX;
+  }
+  getOffsetScaleY() {
+    return this.offsets[TransformConstraintData3.SCALEY];
+  }
+  setOffsetScaleY(offsetScaleY) {
+    this.offsets[TransformConstraintData3.SCALEY] = offsetScaleY;
+  }
+  getOffsetShearY() {
+    return this.offsets[TransformConstraintData3.SHEARY];
+  }
+  setOffsetShearY(offsetShearY) {
+    this.offsets[TransformConstraintData3.SHEARY] = offsetShearY;
+  }
+}
+
+class FromProperty {
+  offset = 0;
+  to = [];
+}
+
+class ToProperty {
+  offset = 0;
+  max = 0;
+  scale = 0;
+}
+
+class FromRotate extends FromProperty {
+  value(skeleton, source, local, offsets) {
+    if (local)
+      return source.rotation + offsets[TransformConstraintData3.ROTATION];
+    const { scaleX: sx, scaleY: sy } = skeleton;
+    let value = Math.atan2(source.c / sy, source.a / sx) * MathUtils2.radDeg + ((source.a * source.d - source.b * source.c) * sx * sy > 0 ? offsets[TransformConstraintData3.ROTATION] : -offsets[TransformConstraintData3.ROTATION]);
+    if (value < 0)
+      value += 360;
+    return value;
+  }
+}
+
+class ToRotate extends ToProperty {
+  mix(pose) {
+    return pose.mixRotate;
+  }
+  apply(skeleton, pose, bone, value, local, additive) {
+    if (local)
+      bone.rotation += (additive ? value : value - bone.rotation) * pose.mixRotate;
+    else {
+      const { scaleX: sx, scaleY: sy } = skeleton, ix = 1 / sx, iy = 1 / sy;
+      const a = bone.a * ix, b = bone.b * ix, c = bone.c * iy, d = bone.d * iy;
+      value *= MathUtils2.degRad;
+      if (!additive)
+        value -= Math.atan2(c, a);
+      if (value > MathUtils2.PI)
+        value -= MathUtils2.PI2;
+      else if (value < -MathUtils2.PI)
+        value += MathUtils2.PI2;
+      value *= pose.mixRotate;
+      const cos = Math.cos(value), sin = Math.sin(value);
+      bone.a = (cos * a - sin * c) * sx;
+      bone.b = (cos * b - sin * d) * sx;
+      bone.c = (sin * a + cos * c) * sy;
+      bone.d = (sin * b + cos * d) * sy;
+    }
+  }
+}
+
+class FromX extends FromProperty {
+  value(skeleton, source, local, offsets) {
+    return local ? source.x + offsets[TransformConstraintData3.X] : (offsets[TransformConstraintData3.X] * source.a + offsets[TransformConstraintData3.Y] * source.b + source.worldX) / skeleton.scaleX;
+  }
+}
+
+class ToX extends ToProperty {
+  mix(pose) {
+    return pose.mixX;
+  }
+  apply(skeleton, pose, bone, value, local, additive) {
+    if (local)
+      bone.x += (additive ? value : value - bone.x) * pose.mixX;
+    else {
+      if (!additive)
+        value -= bone.worldX / skeleton.scaleX;
+      bone.worldX += value * pose.mixX * skeleton.scaleX;
+    }
+  }
+}
+
+class FromY extends FromProperty {
+  value(skeleton, source, local, offsets) {
+    return local ? source.y + offsets[TransformConstraintData3.Y] : (offsets[TransformConstraintData3.X] * source.c + offsets[TransformConstraintData3.Y] * source.d + source.worldY) / skeleton.scaleY;
+  }
+}
+
+class ToY extends ToProperty {
+  mix(pose) {
+    return pose.mixY;
+  }
+  apply(skeleton, pose, bone, value, local, additive) {
+    if (local)
+      bone.y += (additive ? value : value - bone.y) * pose.mixY;
+    else {
+      if (!additive)
+        value -= bone.worldY / skeleton.scaleY;
+      bone.worldY += value * pose.mixY * skeleton.scaleY;
+    }
+  }
+}
+
+class FromScaleX extends FromProperty {
+  value(skeleton, source, local, offsets) {
+    if (local)
+      return source.scaleX + offsets[TransformConstraintData3.SCALEX];
+    const a = source.a / skeleton.scaleX, c = source.c / skeleton.scaleY;
+    return Math.sqrt(a * a + c * c) + offsets[TransformConstraintData3.SCALEX];
+  }
+}
+
+class ToScaleX extends ToProperty {
+  mix(pose) {
+    return pose.mixScaleX;
+  }
+  apply(skeleton, pose, bone, value, local, additive) {
+    if (local) {
+      if (additive)
+        bone.scaleX *= 1 + (value - 1) * pose.mixScaleX;
+      else if (bone.scaleX !== 0)
+        bone.scaleX += (value - bone.scaleX) * pose.mixScaleX;
+    } else if (additive) {
+      const s = 1 + (value - 1) * pose.mixScaleX;
+      bone.a *= s;
+      bone.c *= s;
+    } else {
+      let a = bone.a / skeleton.scaleX, c = bone.c / skeleton.scaleY, s = Math.sqrt(a * a + c * c);
+      if (s !== 0) {
+        s = 1 + (value - s) * pose.mixScaleX / s;
+        bone.a *= s;
+        bone.c *= s;
+      }
+    }
+  }
+}
+
+class FromScaleY extends FromProperty {
+  value(skeleton, source, local, offsets) {
+    if (local)
+      return source.scaleY + offsets[TransformConstraintData3.SCALEY];
+    const b = source.b / skeleton.scaleX, d = source.d / skeleton.scaleY;
+    return Math.sqrt(b * b + d * d) + offsets[TransformConstraintData3.SCALEY];
+  }
+}
+
+class ToScaleY extends ToProperty {
+  mix(pose) {
+    return pose.mixScaleY;
+  }
+  apply(skeleton, pose, bone, value, local, additive) {
+    if (local) {
+      if (additive)
+        bone.scaleY *= 1 + (value - 1) * pose.mixScaleY;
+      else if (bone.scaleY !== 0)
+        bone.scaleY += (value - bone.scaleY) * pose.mixScaleY;
+    } else if (additive) {
+      const s = 1 + (value - 1) * pose.mixScaleY;
+      bone.b *= s;
+      bone.d *= s;
+    } else {
+      let b = bone.b / skeleton.scaleX, d = bone.d / skeleton.scaleY, s = Math.sqrt(b * b + d * d);
+      if (s !== 0) {
+        s = 1 + (value - s) * pose.mixScaleY / s;
+        bone.b *= s;
+        bone.d *= s;
+      }
+    }
+  }
+}
+
+class FromShearY extends FromProperty {
+  value(skeleton, source, local, offsets) {
+    if (local)
+      return source.shearY + offsets[TransformConstraintData3.SHEARY];
+    const ix = 1 / skeleton.scaleX, iy = 1 / skeleton.scaleY;
+    return (Math.atan2(source.d * iy, source.b * ix) - Math.atan2(source.c * iy, source.a * ix)) * MathUtils2.radDeg - 90 + offsets[TransformConstraintData3.SHEARY];
+  }
+}
+
+class ToShearY extends ToProperty {
+  mix(pose) {
+    return pose.mixShearY;
+  }
+  apply(skeleton, pose, bone, value, local, additive) {
+    if (local) {
+      if (!additive)
+        value -= bone.shearY;
+      bone.shearY += value * pose.mixShearY;
+    } else {
+      const { scaleX: sx, scaleY: sy } = skeleton, b = bone.b / sx, d = bone.d / sy, by = Math.atan2(d, b);
+      value = (value + 90) * MathUtils2.degRad;
+      if (additive)
+        value -= MathUtils2.PI / 2;
+      else {
+        value -= by - Math.atan2(bone.c / sy, bone.a / sx);
+        if (value > MathUtils2.PI)
+          value -= MathUtils2.PI2;
+        else if (value < -MathUtils2.PI)
+          value += MathUtils2.PI2;
+      }
+      value = by + value * pose.mixShearY;
+      const s = Math.sqrt(b * b + d * d);
+      bone.b = Math.cos(value) * s * sx;
+      bone.d = Math.sin(value) * s * sy;
+    }
+  }
+}
+
+// node_modules/spine-webgl-4.3/node_modules/@esotericsoftware/spine-core/dist/SkeletonBinary.js
+class SkeletonBinary3 {
+  scale = 1;
+  attachmentLoader;
+  linkedMeshes = [];
+  constructor(attachmentLoader) {
+    this.attachmentLoader = attachmentLoader;
+  }
+  readSkeletonData(binary) {
+    const scale = this.scale;
+    const skeletonData = new SkeletonData3;
+    skeletonData.name = "";
+    const input = new BinaryInput2(binary);
+    const lowHash = input.readInt32();
+    const highHash = input.readInt32();
+    skeletonData.hash = highHash === 0 && lowHash === 0 ? null : highHash.toString(16) + lowHash.toString(16);
+    skeletonData.version = input.readString();
+    skeletonData.x = input.readFloat();
+    skeletonData.y = input.readFloat();
+    skeletonData.width = input.readFloat();
+    skeletonData.height = input.readFloat();
+    skeletonData.referenceScale = input.readFloat() * scale;
+    const nonessential = input.readBoolean();
+    if (nonessential) {
+      skeletonData.fps = input.readFloat();
+      skeletonData.imagesPath = input.readString();
+      skeletonData.audioPath = input.readString();
+    }
+    let n = 0;
+    n = input.readInt(true);
+    for (let i = 0;i < n; i++) {
+      const str = input.readString();
+      if (!str)
+        throw new Error("String in string table must not be null.");
+      input.strings.push(str);
+    }
+    const bones = skeletonData.bones;
+    n = input.readInt(true);
+    for (let i = 0;i < n; i++) {
+      const name = input.readString();
+      if (!name)
+        throw new Error("Bone name must not be null.");
+      const parent = i === 0 ? null : bones[input.readInt(true)];
+      const data = new BoneData3(i, name, parent);
+      const setup = data.setupPose;
+      setup.rotation = input.readFloat();
+      setup.x = input.readFloat() * scale;
+      setup.y = input.readFloat() * scale;
+      setup.scaleX = input.readFloat();
+      setup.scaleY = input.readFloat();
+      setup.shearX = input.readFloat();
+      setup.shearY = input.readFloat();
+      setup.inherit = input.readByte();
+      data.length = input.readFloat() * scale;
+      data.skinRequired = input.readBoolean();
+      if (nonessential) {
+        Color2.rgba8888ToColor(data.color, input.readInt32());
+        data.icon = input.readString() ?? undefined;
+        data.iconSize = input.readFloat();
+        data.iconRotation = input.readFloat();
+        data.visible = input.readBoolean();
+      }
+      bones.push(data);
+    }
+    n = input.readInt(true);
+    for (let i = 0;i < n; i++) {
+      const slotName = input.readString();
+      if (!slotName)
+        throw new Error("Slot name must not be null.");
+      const boneData = bones[input.readInt(true)];
+      const data = new SlotData3(i, slotName, boneData);
+      Color2.rgba8888ToColor(data.setupPose.color, input.readInt32());
+      const darkColor = input.readInt32();
+      if (darkColor !== -1)
+        Color2.rgb888ToColor(data.setupPose.darkColor = new Color2, darkColor);
+      data.attachmentName = input.readStringRef();
+      data.blendMode = input.readInt(true);
+      if (nonessential)
+        data.visible = input.readBoolean();
+      skeletonData.slots.push(data);
+    }
+    const constraints = skeletonData.constraints;
+    const constraintCount = input.readInt(true);
+    for (let i = 0;i < constraintCount; i++) {
+      const name = input.readString();
+      if (!name)
+        throw new Error("Constraint data name must not be null.");
+      let nn;
+      switch (input.readByte()) {
+        case CONSTRAINT_IK: {
+          const data = new IkConstraintData3(name);
+          nn = input.readInt(true);
+          for (let ii = 0;ii < nn; ii++)
+            data.bones.push(bones[input.readInt(true)]);
+          data.target = bones[input.readInt(true)];
+          const flags = input.readByte();
+          data.skinRequired = (flags & 1) !== 0;
+          if ((flags & 2) !== 0)
+            data.scaleYMode = input.readUnsignedByte();
+          const setup = data.setupPose;
+          setup.bendDirection = (flags & 4) !== 0 ? -1 : 1;
+          setup.compress = (flags & 8) !== 0;
+          setup.stretch = (flags & 16) !== 0;
+          if ((flags & 32) !== 0)
+            setup.mix = (flags & 64) !== 0 ? input.readFloat() : 1;
+          if ((flags & 128) !== 0)
+            setup.softness = input.readFloat() * scale;
+          constraints.push(data);
+          break;
+        }
+        case CONSTRAINT_TRANSFORM: {
+          const data = new TransformConstraintData3(name);
+          nn = input.readInt(true);
+          for (let ii = 0;ii < nn; ii++)
+            data.bones.push(bones[input.readInt(true)]);
+          data.source = bones[input.readInt(true)];
+          let flags = input.readUnsignedByte();
+          data.skinRequired = (flags & 1) !== 0;
+          data.localSource = (flags & 2) !== 0;
+          data.localTarget = (flags & 4) !== 0;
+          data.additive = (flags & 8) !== 0;
+          data.clamp = (flags & 16) !== 0;
+          nn = flags >> 5;
+          for (let ii = 0, tn;ii < nn; ii++) {
+            let fromScale = 1;
+            let from;
+            switch (input.readByte()) {
+              case 0:
+                from = new FromRotate;
+                break;
+              case 1: {
+                fromScale = scale;
+                from = new FromX;
+                break;
+              }
+              case 2: {
+                fromScale = scale;
+                from = new FromY;
+                break;
+              }
+              case 3:
+                from = new FromScaleX;
+                break;
+              case 4:
+                from = new FromScaleY;
+                break;
+              case 5:
+                from = new FromShearY;
+                break;
+              default:
+                from = null;
+            }
+            if (!from)
+              continue;
+            from.offset = input.readFloat() * fromScale;
+            tn = input.readByte();
+            for (let t = 0;t < tn; t++) {
+              let toScale = 1;
+              let to;
+              switch (input.readByte()) {
+                case 0:
+                  to = new ToRotate;
+                  break;
+                case 1: {
+                  toScale = scale;
+                  to = new ToX;
+                  break;
+                }
+                case 2: {
+                  toScale = scale;
+                  to = new ToY;
+                  break;
+                }
+                case 3:
+                  to = new ToScaleX;
+                  break;
+                case 4:
+                  to = new ToScaleY;
+                  break;
+                case 5:
+                  to = new ToShearY;
+                  break;
+                default:
+                  to = null;
+              }
+              if (!to)
+                continue;
+              to.offset = input.readFloat() * toScale;
+              to.max = input.readFloat() * toScale;
+              to.scale = input.readFloat() * toScale / fromScale;
+              from.to[t] = to;
+            }
+            data.properties[ii] = from;
+          }
+          flags = input.readByte();
+          if ((flags & 1) !== 0)
+            data.offsets[TransformConstraintData3.ROTATION] = input.readFloat();
+          if ((flags & 2) !== 0)
+            data.offsets[TransformConstraintData3.X] = input.readFloat() * scale;
+          if ((flags & 4) !== 0)
+            data.offsets[TransformConstraintData3.Y] = input.readFloat() * scale;
+          if ((flags & 8) !== 0)
+            data.offsets[TransformConstraintData3.SCALEX] = input.readFloat();
+          if ((flags & 16) !== 0)
+            data.offsets[TransformConstraintData3.SCALEY] = input.readFloat();
+          if ((flags & 32) !== 0)
+            data.offsets[TransformConstraintData3.SHEARY] = input.readFloat();
+          flags = input.readByte();
+          const setup = data.setupPose;
+          if ((flags & 1) !== 0)
+            setup.mixRotate = input.readFloat();
+          if ((flags & 2) !== 0)
+            setup.mixX = input.readFloat();
+          if ((flags & 4) !== 0)
+            setup.mixY = input.readFloat();
+          if ((flags & 8) !== 0)
+            setup.mixScaleX = input.readFloat();
+          if ((flags & 16) !== 0)
+            setup.mixScaleY = input.readFloat();
+          if ((flags & 32) !== 0)
+            setup.mixShearY = input.readFloat();
+          constraints.push(data);
+          break;
+        }
+        case CONSTRAINT_PATH: {
+          const data = new PathConstraintData3(name);
+          nn = input.readInt(true);
+          for (let ii = 0;ii < nn; ii++)
+            data.bones.push(bones[input.readInt(true)]);
+          data.slot = skeletonData.slots[input.readInt(true)];
+          const flags = input.readByte();
+          data.skinRequired = (flags & 1) !== 0;
+          data.positionMode = flags >> 1 & 1;
+          data.spacingMode = flags >> 2 & 3;
+          data.rotateMode = flags >> 4 & 3;
+          if ((flags & 128) !== 0)
+            data.offsetRotation = input.readFloat();
+          const setup = data.setupPose;
+          setup.position = input.readFloat();
+          if (data.positionMode === PositionMode2.Fixed)
+            setup.position *= scale;
+          setup.spacing = input.readFloat();
+          if (data.spacingMode === SpacingMode2.Length || data.spacingMode === SpacingMode2.Fixed)
+            setup.spacing *= scale;
+          setup.mixRotate = input.readFloat();
+          setup.mixX = input.readFloat();
+          setup.mixY = input.readFloat();
+          constraints.push(data);
+          break;
+        }
+        case CONSTRAINT_PHYSICS: {
+          const data = new PhysicsConstraintData(name);
+          data.bone = bones[input.readInt(true)];
+          let flags = input.readByte();
+          data.skinRequired = (flags & 1) !== 0;
+          if ((flags & 2) !== 0)
+            data.x = input.readFloat();
+          if ((flags & 4) !== 0)
+            data.y = input.readFloat();
+          if ((flags & 8) !== 0)
+            data.rotate = input.readFloat();
+          if ((flags & 16) !== 0) {
+            let scaleX = input.readFloat();
+            if (scaleX < -2) {
+              data.scaleYMode = ScaleYMode.Volume;
+              scaleX = -2 - scaleX;
+            } else if (scaleX < 0) {
+              data.scaleYMode = ScaleYMode.Uniform;
+              scaleX = -1 - scaleX;
+            }
+            data.scaleX = scaleX;
+          }
+          if ((flags & 32) !== 0)
+            data.shearX = input.readFloat();
+          data.limit = ((flags & 64) !== 0 ? input.readFloat() : 5000) * scale;
+          data.step = 1 / input.readUnsignedByte();
+          const setup = data.setupPose;
+          setup.inertia = input.readFloat();
+          setup.strength = input.readFloat();
+          setup.damping = input.readFloat();
+          setup.massInverse = (flags & 128) !== 0 ? input.readFloat() : 1;
+          setup.wind = input.readFloat();
+          setup.gravity = input.readFloat();
+          flags = input.readByte();
+          if ((flags & 1) !== 0)
+            data.inertiaGlobal = true;
+          if ((flags & 2) !== 0)
+            data.strengthGlobal = true;
+          if ((flags & 4) !== 0)
+            data.dampingGlobal = true;
+          if ((flags & 8) !== 0)
+            data.massGlobal = true;
+          if ((flags & 16) !== 0)
+            data.windGlobal = true;
+          if ((flags & 32) !== 0)
+            data.gravityGlobal = true;
+          if ((flags & 64) !== 0)
+            data.mixGlobal = true;
+          setup.mix = (flags & 128) !== 0 ? input.readFloat() : 1;
+          constraints.push(data);
+          break;
+        }
+        case CONSTRAINT_SLIDER: {
+          const data = new SliderData(name);
+          const flags = input.readByte();
+          data.skinRequired = (flags & 1) !== 0;
+          data.loop = (flags & 2) !== 0;
+          data.additive = (flags & 4) !== 0;
+          if ((flags & 8) !== 0) {
+            const value = input.readFloat();
+            if (nonessential && (flags & 64) !== 0)
+              data.max = value;
+            else
+              data.setupPose.time = value;
+          }
+          if ((flags & 16) !== 0)
+            data.setupPose.mix = (flags & 32) !== 0 ? input.readFloat() : 1;
+          if ((flags & 64) !== 0) {
+            data.local = (flags & 128) !== 0;
+            data.bone = bones[input.readInt(true)];
+            const offset = input.readFloat();
+            let propertyScale = 1;
+            switch (input.readByte()) {
+              case 0:
+                data.property = new FromRotate;
+                break;
+              case 1: {
+                propertyScale = scale;
+                data.property = new FromX;
+                break;
+              }
+              case 2: {
+                propertyScale = scale;
+                data.property = new FromY;
+                break;
+              }
+              case 3:
+                data.property = new FromScaleX;
+                break;
+              case 4:
+                data.property = new FromScaleY;
+                break;
+              case 5:
+                data.property = new FromShearY;
+                break;
+              default:
+                continue;
+            }
+            data.property.offset = offset * propertyScale;
+            data.offset = input.readFloat();
+            data.scale = input.readFloat() / propertyScale;
+          }
+          constraints.push(data);
+          break;
+        }
+      }
+    }
+    const defaultSkin = this.readSkin(input, skeletonData, true, nonessential);
+    if (defaultSkin) {
+      skeletonData.defaultSkin = defaultSkin;
+      skeletonData.skins.push(defaultSkin);
+    }
+    {
+      let i = skeletonData.skins.length;
+      Utils3.setArraySize(skeletonData.skins, n = i + input.readInt(true));
+      for (;i < n; i++) {
+        const skin = this.readSkin(input, skeletonData, false, nonessential);
+        if (!skin)
+          throw new Error("readSkin() should not have returned null.");
+        skeletonData.skins[i] = skin;
+      }
+    }
+    n = this.linkedMeshes.length;
+    for (let i = 0;i < n; i++) {
+      const linkedMesh = this.linkedMeshes[i];
+      const skin = skeletonData.skins[linkedMesh.skinIndex];
+      if (!linkedMesh.source)
+        throw new Error("Linked mesh parent must not be null");
+      const source = skin.getAttachment(linkedMesh.sourceIndex, linkedMesh.source);
+      if (!source)
+        throw new Error(`Source mesh not found: ${linkedMesh.source}`);
+      linkedMesh.mesh.timelineAttachment = linkedMesh.inheritTimelines ? source : linkedMesh.mesh;
+      linkedMesh.mesh.setSourceMesh(source);
+      linkedMesh.mesh.updateSequence();
+    }
+    this.linkedMeshes.length = 0;
+    n = input.readInt(true);
+    for (let i = 0;i < n; i++) {
+      const eventName = input.readString();
+      if (!eventName)
+        throw new Error("Event data name must not be null");
+      const data = new EventData3(eventName);
+      const setup = data.setupPose;
+      setup.intValue = input.readInt(false);
+      setup.floatValue = input.readFloat();
+      setup.stringValue = input.readString();
+      data._audioPath = input.readString();
+      if (data.audioPath) {
+        setup.volume = input.readFloat();
+        setup.balance = input.readFloat();
+      }
+      skeletonData.events.push(data);
+    }
+    const animations = skeletonData.animations;
+    n = input.readInt(true);
+    for (let i = 0;i < n; i++) {
+      const animationName = input.readString();
+      if (!animationName)
+        throw new Error("Animation name must not be null.");
+      animations.push(this.readAnimation(input, animationName, skeletonData, nonessential));
+    }
+    for (let i = 0;i < constraintCount; i++) {
+      const constraint = constraints[i];
+      if (constraint instanceof SliderData)
+        constraint.animation = animations[input.readInt(true)];
+    }
+    return skeletonData;
+  }
+  readSkin(input, skeletonData, defaultSkin, nonessential) {
+    let skin = null;
+    let slotCount = 0;
+    if (defaultSkin) {
+      slotCount = input.readInt(true);
+      if (slotCount === 0)
+        return null;
+      skin = new Skin3("default");
+    } else {
+      const skinName = input.readString();
+      if (!skinName)
+        throw new Error("Skin name must not be null.");
+      skin = new Skin3(skinName);
+      if (nonessential)
+        Color2.rgba8888ToColor(skin.color, input.readInt32());
+      let n = input.readInt(true);
+      let from = skeletonData.bones, to = skin.bones;
+      for (let i = 0;i < n; i++)
+        to[i] = from[input.readInt(true)];
+      n = input.readInt(true);
+      from = skeletonData.constraints;
+      to = skin.constraints;
+      for (let i = 0;i < n; i++)
+        to[i] = from[input.readInt(true)];
+      slotCount = input.readInt(true);
+    }
+    for (let i = 0;i < slotCount; i++) {
+      const slotIndex = input.readInt(true);
+      for (let ii = 0, nn = input.readInt(true);ii < nn; ii++) {
+        const placeholder = input.readStringRef();
+        if (!placeholder)
+          throw new Error("Attachment name must not be null");
+        const attachment = this.readAttachment(input, skeletonData, skin, slotIndex, placeholder, nonessential);
+        if (attachment)
+          skin.setAttachment(slotIndex, placeholder, attachment);
+      }
+    }
+    return skin;
+  }
+  readAttachment(input, skeletonData, skin, slotIndex, placeholder, nonessential) {
+    const scale = this.scale;
+    const flags = input.readByte();
+    const name = (flags & 8) !== 0 ? input.readStringRef() : placeholder;
+    if (!name)
+      throw new Error("Attachment name must not be null");
+    switch (flags & 7) {
+      case AttachmentType2.Region: {
+        let path = (flags & 16) !== 0 ? input.readStringRef() : null;
+        const color = (flags & 32) !== 0 ? input.readInt32() : 4294967295;
+        const sequence = this.readSequence(input, (flags & 64) !== 0);
+        const rotation = (flags & 128) !== 0 ? input.readFloat() : 0;
+        const x = input.readFloat();
+        const y = input.readFloat();
+        const scaleX = input.readFloat();
+        const scaleY = input.readFloat();
+        const width = input.readFloat();
+        const height = input.readFloat();
+        if (!path)
+          path = name;
+        const region = this.attachmentLoader.newRegionAttachment(skin, placeholder, name, path, sequence);
+        if (!region)
+          return null;
+        region.path = path;
+        region.x = x * scale;
+        region.y = y * scale;
+        region.scaleX = scaleX;
+        region.scaleY = scaleY;
+        region.rotation = rotation;
+        region.width = width * scale;
+        region.height = height * scale;
+        Color2.rgba8888ToColor(region.color, color);
+        region.updateSequence();
+        return region;
+      }
+      case AttachmentType2.BoundingBox: {
+        const vertices = this.readVertices(input, (flags & 16) !== 0);
+        const color = nonessential ? input.readInt32() : 0;
+        const box = this.attachmentLoader.newBoundingBoxAttachment(skin, placeholder, name);
+        if (!box)
+          return null;
+        box.worldVerticesLength = vertices.length;
+        box.vertices = vertices.vertices;
+        box.bones = vertices.bones;
+        if (nonessential)
+          Color2.rgba8888ToColor(box.color, color);
+        return box;
+      }
+      case AttachmentType2.Mesh: {
+        let path = (flags & 16) !== 0 ? input.readStringRef() : name;
+        const color = (flags & 32) !== 0 ? input.readInt32() : 4294967295;
+        const sequence = this.readSequence(input, (flags & 64) !== 0);
+        const hullLength = input.readInt(true);
+        const vertices = this.readVertices(input, (flags & 128) !== 0);
+        const uvs = this.readFloatArray(input, vertices.length, 1);
+        const triangles = this.readShortArray(input, (vertices.length - hullLength - 2) * 3);
+        const slotCount = input.readInt(true);
+        let timelineSlots = null;
+        if (slotCount > 0) {
+          timelineSlots = [];
+          for (let i = 0;i < slotCount; i++)
+            timelineSlots[i] = input.readInt(true);
+        }
+        let edges = [];
+        let width = 0, height = 0;
+        if (nonessential) {
+          edges = this.readShortArray(input, input.readInt(true));
+          width = input.readFloat();
+          height = input.readFloat();
+        }
+        if (!path)
+          path = name;
+        const mesh = this.attachmentLoader.newMeshAttachment(skin, placeholder, name, path, sequence);
+        if (!mesh)
+          return null;
+        mesh.path = path;
+        Color2.rgba8888ToColor(mesh.color, color);
+        mesh.hullLength = hullLength << 1;
+        mesh.bones = vertices.bones;
+        mesh.vertices = vertices.vertices;
+        mesh.worldVerticesLength = vertices.length;
+        mesh.regionUVs = uvs;
+        mesh.triangles = triangles;
+        if (timelineSlots)
+          mesh.timelineSlots = timelineSlots;
+        if (nonessential) {
+          mesh.edges = edges;
+          mesh.width = width * scale;
+          mesh.height = height * scale;
+        }
+        mesh.updateSequence();
+        return mesh;
+      }
+      case AttachmentType2.LinkedMesh: {
+        const path = (flags & 16) !== 0 ? input.readStringRef() : name;
+        if (path == null)
+          throw new Error("Path of linked mesh must not be null");
+        const color = (flags & 32) !== 0 ? input.readInt32() : 4294967295;
+        const sequence = this.readSequence(input, (flags & 64) !== 0);
+        const inheritTimelines = (flags & 128) !== 0;
+        const sourceIndex = input.readInt(true);
+        const skinIndex = input.readInt(true);
+        const source = input.readStringRef();
+        let width = 0, height = 0;
+        if (nonessential) {
+          width = input.readFloat();
+          height = input.readFloat();
+        }
+        const mesh = this.attachmentLoader.newMeshAttachment(skin, placeholder, name, path, sequence);
+        if (!mesh)
+          return null;
+        mesh.path = path;
+        Color2.rgba8888ToColor(mesh.color, color);
+        if (nonessential) {
+          mesh.width = width * scale;
+          mesh.height = height * scale;
+        }
+        this.linkedMeshes.push(new LinkedMesh3(mesh, skinIndex, slotIndex, sourceIndex, source, inheritTimelines));
+        return mesh;
+      }
+      case AttachmentType2.Path: {
+        const closed2 = (flags & 16) !== 0;
+        const constantSpeed = (flags & 32) !== 0;
+        const vertices = this.readVertices(input, (flags & 64) !== 0);
+        const lengths = this.readFloatArray(input, vertices.length / 6, scale);
+        const color = nonessential ? input.readInt32() : 0;
+        const path = this.attachmentLoader.newPathAttachment(skin, placeholder, name);
+        if (!path)
+          return null;
+        path.closed = closed2;
+        path.constantSpeed = constantSpeed;
+        path.worldVerticesLength = vertices.length;
+        path.vertices = vertices.vertices;
+        path.bones = vertices.bones;
+        path.lengths = lengths;
+        if (nonessential)
+          Color2.rgba8888ToColor(path.color, color);
+        return path;
+      }
+      case AttachmentType2.Point: {
+        const rotation = input.readFloat();
+        const x = input.readFloat();
+        const y = input.readFloat();
+        const color = nonessential ? input.readInt32() : 0;
+        const point = this.attachmentLoader.newPointAttachment(skin, placeholder, name);
+        if (!point)
+          return null;
+        point.x = x * scale;
+        point.y = y * scale;
+        point.rotation = rotation;
+        if (nonessential)
+          Color2.rgba8888ToColor(point.color, color);
+        return point;
+      }
+      case AttachmentType2.Clipping: {
+        const endSlotIndex = input.readInt(true);
+        const vertices = this.readVertices(input, (flags & 16) !== 0);
+        const color = nonessential ? input.readInt32() : 0;
+        const clip = this.attachmentLoader.newClippingAttachment(skin, placeholder, name);
+        if (!clip)
+          return null;
+        clip.endSlot = skeletonData.slots[endSlotIndex];
+        clip.convex = (flags & 32) !== 0;
+        clip.inverse = (flags & 64) !== 0;
+        clip.worldVerticesLength = vertices.length;
+        clip.vertices = vertices.vertices;
+        clip.bones = vertices.bones;
+        if (nonessential)
+          Color2.rgba8888ToColor(clip.color, color);
+        return clip;
+      }
+    }
+  }
+  readSequence(input, hasPathSuffix) {
+    if (!hasPathSuffix)
+      return new Sequence2(1, false);
+    const sequence = new Sequence2(input.readInt(true), true);
+    sequence.start = input.readInt(true);
+    sequence.digits = input.readInt(true);
+    sequence.setupIndex = input.readInt(true);
+    return sequence;
+  }
+  readVertices(input, weighted) {
+    const scale = this.scale;
+    const vertexCount = input.readInt(true);
+    const length = vertexCount << 1;
+    if (!weighted)
+      return new Vertices2(null, this.readFloatArray(input, length, scale), length);
+    const n = input.readInt(true);
+    const bones = [];
+    const weights = [];
+    for (let b = 0, w = 0;b < n; ) {
+      const boneCount = input.readInt(true);
+      bones[b++] = boneCount;
+      for (let ii = 0;ii < boneCount; ii++, w += 3) {
+        bones[b++] = input.readInt(true);
+        weights[w] = input.readFloat() * scale;
+        weights[w + 1] = input.readFloat() * scale;
+        weights[w + 2] = input.readFloat();
+      }
+    }
+    return new Vertices2(bones, Utils3.toFloatArray(weights), length);
+  }
+  readFloatArray(input, n, scale) {
+    const array = [];
+    if (scale === 1) {
+      for (let i = 0;i < n; i++)
+        array[i] = input.readFloat();
+    } else {
+      for (let i = 0;i < n; i++)
+        array[i] = input.readFloat() * scale;
+    }
+    return array;
+  }
+  readShortArray(input, n) {
+    const array = [];
+    for (let i = 0;i < n; i++)
+      array[i] = input.readInt(true);
+    return array;
+  }
+  readAnimation(input, name, skeletonData, nonessential) {
+    input.readInt(true);
+    const timelines = [];
+    const scale = this.scale;
+    for (let i = 0, n = input.readInt(true);i < n; i++) {
+      const slotIndex = input.readInt(true);
+      for (let ii = 0, nn = input.readInt(true);ii < nn; ii++) {
+        const timelineType = input.readByte();
+        const frameCount = input.readInt(true);
+        const frameLast = frameCount - 1;
+        switch (timelineType) {
+          case SLOT_ATTACHMENT2: {
+            const timeline = new AttachmentTimeline2(frameCount, slotIndex);
+            for (let frame = 0;frame < frameCount; frame++)
+              timeline.setFrame(frame, input.readFloat(), input.readStringRef());
+            timelines.push(timeline);
+            break;
+          }
+          case SLOT_RGBA3: {
+            const bezierCount = input.readInt(true);
+            const timeline = new RGBATimeline2(frameCount, bezierCount, slotIndex);
+            let time = input.readFloat();
+            let r = input.readUnsignedByte() / 255;
+            let g = input.readUnsignedByte() / 255;
+            let b = input.readUnsignedByte() / 255;
+            let a = input.readUnsignedByte() / 255;
+            for (let frame = 0, bezier = 0;; frame++) {
+              timeline.setFrame(frame, time, r, g, b, a);
+              if (frame === frameLast)
+                break;
+              const time2 = input.readFloat();
+              const r2 = input.readUnsignedByte() / 255;
+              const g2 = input.readUnsignedByte() / 255;
+              const b2 = input.readUnsignedByte() / 255;
+              const a2 = input.readUnsignedByte() / 255;
+              switch (input.readByte()) {
+                case CURVE_STEPPED2:
+                  timeline.setStepped(frame);
+                  break;
+                case CURVE_BEZIER2:
+                  setBezier2(input, timeline, bezier++, frame, 0, time, time2, r, r2, 1);
+                  setBezier2(input, timeline, bezier++, frame, 1, time, time2, g, g2, 1);
+                  setBezier2(input, timeline, bezier++, frame, 2, time, time2, b, b2, 1);
+                  setBezier2(input, timeline, bezier++, frame, 3, time, time2, a, a2, 1);
+              }
+              time = time2;
+              r = r2;
+              g = g2;
+              b = b2;
+              a = a2;
+            }
+            timelines.push(timeline);
+            break;
+          }
+          case SLOT_RGB3: {
+            const bezierCount = input.readInt(true);
+            const timeline = new RGBTimeline2(frameCount, bezierCount, slotIndex);
+            let time = input.readFloat();
+            let r = input.readUnsignedByte() / 255;
+            let g = input.readUnsignedByte() / 255;
+            let b = input.readUnsignedByte() / 255;
+            for (let frame = 0, bezier = 0;; frame++) {
+              timeline.setFrame(frame, time, r, g, b);
+              if (frame === frameLast)
+                break;
+              const time2 = input.readFloat();
+              const r2 = input.readUnsignedByte() / 255;
+              const g2 = input.readUnsignedByte() / 255;
+              const b2 = input.readUnsignedByte() / 255;
+              switch (input.readByte()) {
+                case CURVE_STEPPED2:
+                  timeline.setStepped(frame);
+                  break;
+                case CURVE_BEZIER2:
+                  setBezier2(input, timeline, bezier++, frame, 0, time, time2, r, r2, 1);
+                  setBezier2(input, timeline, bezier++, frame, 1, time, time2, g, g2, 1);
+                  setBezier2(input, timeline, bezier++, frame, 2, time, time2, b, b2, 1);
+              }
+              time = time2;
+              r = r2;
+              g = g2;
+              b = b2;
+            }
+            timelines.push(timeline);
+            break;
+          }
+          case SLOT_RGBA22: {
+            const bezierCount = input.readInt(true);
+            const timeline = new RGBA2Timeline2(frameCount, bezierCount, slotIndex);
+            let time = input.readFloat();
+            let r = input.readUnsignedByte() / 255;
+            let g = input.readUnsignedByte() / 255;
+            let b = input.readUnsignedByte() / 255;
+            let a = input.readUnsignedByte() / 255;
+            let r2 = input.readUnsignedByte() / 255;
+            let g2 = input.readUnsignedByte() / 255;
+            let b2 = input.readUnsignedByte() / 255;
+            for (let frame = 0, bezier = 0;; frame++) {
+              timeline.setFrame(frame, time, r, g, b, a, r2, g2, b2);
+              if (frame === frameLast)
+                break;
+              const time2 = input.readFloat();
+              const nr = input.readUnsignedByte() / 255;
+              const ng = input.readUnsignedByte() / 255;
+              const nb = input.readUnsignedByte() / 255;
+              const na = input.readUnsignedByte() / 255;
+              const nr2 = input.readUnsignedByte() / 255;
+              const ng2 = input.readUnsignedByte() / 255;
+              const nb2 = input.readUnsignedByte() / 255;
+              switch (input.readByte()) {
+                case CURVE_STEPPED2:
+                  timeline.setStepped(frame);
+                  break;
+                case CURVE_BEZIER2:
+                  setBezier2(input, timeline, bezier++, frame, 0, time, time2, r, nr, 1);
+                  setBezier2(input, timeline, bezier++, frame, 1, time, time2, g, ng, 1);
+                  setBezier2(input, timeline, bezier++, frame, 2, time, time2, b, nb, 1);
+                  setBezier2(input, timeline, bezier++, frame, 3, time, time2, a, na, 1);
+                  setBezier2(input, timeline, bezier++, frame, 4, time, time2, r2, nr2, 1);
+                  setBezier2(input, timeline, bezier++, frame, 5, time, time2, g2, ng2, 1);
+                  setBezier2(input, timeline, bezier++, frame, 6, time, time2, b2, nb2, 1);
+              }
+              time = time2;
+              r = nr;
+              g = ng;
+              b = nb;
+              a = na;
+              r2 = nr2;
+              g2 = ng2;
+              b2 = nb2;
+            }
+            timelines.push(timeline);
+            break;
+          }
+          case SLOT_RGB22: {
+            const bezierCount = input.readInt(true);
+            const timeline = new RGB2Timeline2(frameCount, bezierCount, slotIndex);
+            let time = input.readFloat();
+            let r = input.readUnsignedByte() / 255;
+            let g = input.readUnsignedByte() / 255;
+            let b = input.readUnsignedByte() / 255;
+            let r2 = input.readUnsignedByte() / 255;
+            let g2 = input.readUnsignedByte() / 255;
+            let b2 = input.readUnsignedByte() / 255;
+            for (let frame = 0, bezier = 0;; frame++) {
+              timeline.setFrame(frame, time, r, g, b, r2, g2, b2);
+              if (frame === frameLast)
+                break;
+              const time2 = input.readFloat();
+              const nr = input.readUnsignedByte() / 255;
+              const ng = input.readUnsignedByte() / 255;
+              const nb = input.readUnsignedByte() / 255;
+              const nr2 = input.readUnsignedByte() / 255;
+              const ng2 = input.readUnsignedByte() / 255;
+              const nb2 = input.readUnsignedByte() / 255;
+              switch (input.readByte()) {
+                case CURVE_STEPPED2:
+                  timeline.setStepped(frame);
+                  break;
+                case CURVE_BEZIER2:
+                  setBezier2(input, timeline, bezier++, frame, 0, time, time2, r, nr, 1);
+                  setBezier2(input, timeline, bezier++, frame, 1, time, time2, g, ng, 1);
+                  setBezier2(input, timeline, bezier++, frame, 2, time, time2, b, nb, 1);
+                  setBezier2(input, timeline, bezier++, frame, 3, time, time2, r2, nr2, 1);
+                  setBezier2(input, timeline, bezier++, frame, 4, time, time2, g2, ng2, 1);
+                  setBezier2(input, timeline, bezier++, frame, 5, time, time2, b2, nb2, 1);
+              }
+              time = time2;
+              r = nr;
+              g = ng;
+              b = nb;
+              r2 = nr2;
+              g2 = ng2;
+              b2 = nb2;
+            }
+            timelines.push(timeline);
+            break;
+          }
+          case SLOT_ALPHA2: {
+            const timeline = new AlphaTimeline2(frameCount, input.readInt(true), slotIndex);
+            let time = input.readFloat(), a = input.readUnsignedByte() / 255;
+            for (let frame = 0, bezier = 0;; frame++) {
+              timeline.setFrame(frame, time, a);
+              if (frame === frameLast)
+                break;
+              const time2 = input.readFloat();
+              const a2 = input.readUnsignedByte() / 255;
+              switch (input.readByte()) {
+                case CURVE_STEPPED2:
+                  timeline.setStepped(frame);
+                  break;
+                case CURVE_BEZIER2:
+                  setBezier2(input, timeline, bezier++, frame, 0, time, time2, a, a2, 1);
+              }
+              time = time2;
+              a = a2;
+            }
+            timelines.push(timeline);
+          }
+        }
+      }
+    }
+    for (let i = 0, n = input.readInt(true);i < n; i++) {
+      const boneIndex = input.readInt(true);
+      for (let ii = 0, nn = input.readInt(true);ii < nn; ii++) {
+        const type = input.readByte(), frameCount = input.readInt(true);
+        if (type === BONE_INHERIT) {
+          const timeline = new InheritTimeline(frameCount, boneIndex);
+          for (let frame = 0;frame < frameCount; frame++) {
+            timeline.setFrame(frame, input.readFloat(), input.readByte());
+          }
+          timelines.push(timeline);
+          continue;
+        }
+        const bezierCount = input.readInt(true);
+        switch (type) {
+          case BONE_ROTATE2:
+            readTimeline(input, timelines, new RotateTimeline2(frameCount, bezierCount, boneIndex), 1);
+            break;
+          case BONE_TRANSLATE2:
+            readTimeline(input, timelines, new TranslateTimeline2(frameCount, bezierCount, boneIndex), scale);
+            break;
+          case BONE_TRANSLATEX2:
+            readTimeline(input, timelines, new TranslateXTimeline2(frameCount, bezierCount, boneIndex), scale);
+            break;
+          case BONE_TRANSLATEY2:
+            readTimeline(input, timelines, new TranslateYTimeline2(frameCount, bezierCount, boneIndex), scale);
+            break;
+          case BONE_SCALE2:
+            readTimeline(input, timelines, new ScaleTimeline2(frameCount, bezierCount, boneIndex), 1);
+            break;
+          case BONE_SCALEX2:
+            readTimeline(input, timelines, new ScaleXTimeline2(frameCount, bezierCount, boneIndex), 1);
+            break;
+          case BONE_SCALEY2:
+            readTimeline(input, timelines, new ScaleYTimeline2(frameCount, bezierCount, boneIndex), 1);
+            break;
+          case BONE_SHEAR2:
+            readTimeline(input, timelines, new ShearTimeline2(frameCount, bezierCount, boneIndex), 1);
+            break;
+          case BONE_SHEARX2:
+            readTimeline(input, timelines, new ShearXTimeline2(frameCount, bezierCount, boneIndex), 1);
+            break;
+          case BONE_SHEARY2:
+            readTimeline(input, timelines, new ShearYTimeline2(frameCount, bezierCount, boneIndex), 1);
+            break;
+        }
+      }
+    }
+    for (let i = 0, n = input.readInt(true);i < n; i++) {
+      const index = input.readInt(true), frameCount = input.readInt(true), frameLast = frameCount - 1;
+      const timeline = new IkConstraintTimeline2(frameCount, input.readInt(true), index);
+      let flags = input.readByte();
+      let time = input.readFloat(), mix = (flags & 1) !== 0 ? (flags & 2) !== 0 ? input.readFloat() : 1 : 0;
+      let softness = (flags & 4) !== 0 ? input.readFloat() * scale : 0;
+      for (let frame = 0, bezier = 0;; frame++) {
+        timeline.setFrame(frame, time, mix, softness, (flags & 8) !== 0 ? 1 : -1, (flags & 16) !== 0, (flags & 32) !== 0);
+        if (frame === frameLast)
+          break;
+        flags = input.readByte();
+        const time2 = input.readFloat(), mix2 = (flags & 1) !== 0 ? (flags & 2) !== 0 ? input.readFloat() : 1 : 0;
+        const softness2 = (flags & 4) !== 0 ? input.readFloat() * scale : 0;
+        if ((flags & 64) !== 0) {
+          timeline.setStepped(frame);
+        } else if ((flags & 128) !== 0) {
+          setBezier2(input, timeline, bezier++, frame, 0, time, time2, mix, mix2, 1);
+          setBezier2(input, timeline, bezier++, frame, 1, time, time2, softness, softness2, scale);
+        }
+        time = time2;
+        mix = mix2;
+        softness = softness2;
+      }
+      timelines.push(timeline);
+    }
+    for (let i = 0, n = input.readInt(true);i < n; i++) {
+      const index = input.readInt(true), frameCount = input.readInt(true), frameLast = frameCount - 1;
+      const timeline = new TransformConstraintTimeline2(frameCount, input.readInt(true), index);
+      let time = input.readFloat(), mixRotate = input.readFloat(), mixX = input.readFloat(), mixY = input.readFloat(), mixScaleX = input.readFloat(), mixScaleY = input.readFloat(), mixShearY = input.readFloat();
+      for (let frame = 0, bezier = 0;; frame++) {
+        timeline.setFrame(frame, time, mixRotate, mixX, mixY, mixScaleX, mixScaleY, mixShearY);
+        if (frame === frameLast)
+          break;
+        const time2 = input.readFloat(), mixRotate2 = input.readFloat(), mixX2 = input.readFloat(), mixY2 = input.readFloat(), mixScaleX2 = input.readFloat(), mixScaleY2 = input.readFloat(), mixShearY2 = input.readFloat();
+        switch (input.readByte()) {
+          case CURVE_STEPPED2:
+            timeline.setStepped(frame);
+            break;
+          case CURVE_BEZIER2:
+            setBezier2(input, timeline, bezier++, frame, 0, time, time2, mixRotate, mixRotate2, 1);
+            setBezier2(input, timeline, bezier++, frame, 1, time, time2, mixX, mixX2, 1);
+            setBezier2(input, timeline, bezier++, frame, 2, time, time2, mixY, mixY2, 1);
+            setBezier2(input, timeline, bezier++, frame, 3, time, time2, mixScaleX, mixScaleX2, 1);
+            setBezier2(input, timeline, bezier++, frame, 4, time, time2, mixScaleY, mixScaleY2, 1);
+            setBezier2(input, timeline, bezier++, frame, 5, time, time2, mixShearY, mixShearY2, 1);
+        }
+        time = time2;
+        mixRotate = mixRotate2;
+        mixX = mixX2;
+        mixY = mixY2;
+        mixScaleX = mixScaleX2;
+        mixScaleY = mixScaleY2;
+        mixShearY = mixShearY2;
+      }
+      timelines.push(timeline);
+    }
+    for (let i = 0, n = input.readInt(true);i < n; i++) {
+      const index = input.readInt(true);
+      const data = skeletonData.constraints[index];
+      for (let ii = 0, nn = input.readInt(true);ii < nn; ii++) {
+        const type = input.readByte(), frameCount = input.readInt(true), bezierCount = input.readInt(true);
+        switch (type) {
+          case PATH_POSITION2:
+            readTimeline(input, timelines, new PathConstraintPositionTimeline2(frameCount, bezierCount, index), data.positionMode === PositionMode2.Fixed ? scale : 1);
+            break;
+          case PATH_SPACING2:
+            readTimeline(input, timelines, new PathConstraintSpacingTimeline2(frameCount, bezierCount, index), data.spacingMode === SpacingMode2.Length || data.spacingMode === SpacingMode2.Fixed ? scale : 1);
+            break;
+          case PATH_MIX2: {
+            const timeline = new PathConstraintMixTimeline2(frameCount, bezierCount, index);
+            let time = input.readFloat(), mixRotate = input.readFloat(), mixX = input.readFloat(), mixY = input.readFloat();
+            for (let frame = 0, bezier = 0, frameLast = timeline.getFrameCount() - 1;; frame++) {
+              timeline.setFrame(frame, time, mixRotate, mixX, mixY);
+              if (frame === frameLast)
+                break;
+              const time2 = input.readFloat(), mixRotate2 = input.readFloat(), mixX2 = input.readFloat(), mixY2 = input.readFloat();
+              switch (input.readByte()) {
+                case CURVE_STEPPED2:
+                  timeline.setStepped(frame);
+                  break;
+                case CURVE_BEZIER2:
+                  setBezier2(input, timeline, bezier++, frame, 0, time, time2, mixRotate, mixRotate2, 1);
+                  setBezier2(input, timeline, bezier++, frame, 1, time, time2, mixX, mixX2, 1);
+                  setBezier2(input, timeline, bezier++, frame, 2, time, time2, mixY, mixY2, 1);
+              }
+              time = time2;
+              mixRotate = mixRotate2;
+              mixX = mixX2;
+              mixY = mixY2;
+            }
+            timelines.push(timeline);
+          }
+        }
+      }
+    }
+    for (let i = 0, n = input.readInt(true);i < n; i++) {
+      const index = input.readInt(true) - 1;
+      for (let ii = 0, nn = input.readInt(true);ii < nn; ii++) {
+        const type = input.readByte(), frameCount = input.readInt(true);
+        if (type === PHYSICS_RESET) {
+          const timeline = new PhysicsConstraintResetTimeline(frameCount, index);
+          for (let frame = 0;frame < frameCount; frame++)
+            timeline.setFrame(frame, input.readFloat());
+          timelines.push(timeline);
+          continue;
+        }
+        const bezierCount = input.readInt(true);
+        switch (type) {
+          case PHYSICS_INERTIA:
+            readTimeline(input, timelines, new PhysicsConstraintInertiaTimeline(frameCount, bezierCount, index), 1);
+            break;
+          case PHYSICS_STRENGTH:
+            readTimeline(input, timelines, new PhysicsConstraintStrengthTimeline(frameCount, bezierCount, index), 1);
+            break;
+          case PHYSICS_DAMPING:
+            readTimeline(input, timelines, new PhysicsConstraintDampingTimeline(frameCount, bezierCount, index), 1);
+            break;
+          case PHYSICS_MASS:
+            readTimeline(input, timelines, new PhysicsConstraintMassTimeline(frameCount, bezierCount, index), 1);
+            break;
+          case PHYSICS_WIND:
+            readTimeline(input, timelines, new PhysicsConstraintWindTimeline(frameCount, bezierCount, index), 1);
+            break;
+          case PHYSICS_GRAVITY:
+            readTimeline(input, timelines, new PhysicsConstraintGravityTimeline(frameCount, bezierCount, index), 1);
+            break;
+          case PHYSICS_MIX:
+            readTimeline(input, timelines, new PhysicsConstraintMixTimeline(frameCount, bezierCount, index), 1);
+            break;
+          default:
+            throw new Error("Unknown physics timeline type.");
+        }
+      }
+    }
+    for (let i = 0, n = input.readInt(true);i < n; i++) {
+      const index = input.readInt(true);
+      for (let ii = 0, nn = input.readInt(true);ii < nn; ii++) {
+        const type = input.readByte(), frameCount = input.readInt(true), bezierCount = input.readInt(true);
+        switch (type) {
+          case SLIDER_TIME:
+            readTimeline(input, timelines, new SliderTimeline(frameCount, bezierCount, index), 1);
+            break;
+          case SLIDER_MIX:
+            readTimeline(input, timelines, new SliderMixTimeline(frameCount, bezierCount, index), 1);
+            break;
+          default:
+            throw new Error(`Uknown slider type: ${type}`);
+        }
+      }
+    }
+    for (let i = 0, n = input.readInt(true);i < n; i++) {
+      const skin = skeletonData.skins[input.readInt(true)];
+      for (let ii = 0, nn = input.readInt(true);ii < nn; ii++) {
+        const slotIndex = input.readInt(true);
+        for (let iii = 0, nnn = input.readInt(true);iii < nnn; iii++) {
+          const attachmentName = input.readStringRef();
+          if (!attachmentName)
+            throw new Error("attachmentName must not be null.");
+          const attachment = skin.getAttachment(slotIndex, attachmentName);
+          const timelineType = input.readByte();
+          const frameCount = input.readInt(true);
+          const frameLast = frameCount - 1;
+          switch (timelineType) {
+            case ATTACHMENT_DEFORM2: {
+              const vertexAttachment = attachment;
+              const weighted = vertexAttachment.bones;
+              const vertices = vertexAttachment.vertices;
+              const deformLength = weighted ? vertices.length / 3 * 2 : vertices.length;
+              const bezierCount = input.readInt(true);
+              const timeline = new DeformTimeline2(frameCount, bezierCount, slotIndex, vertexAttachment);
+              let time = input.readFloat();
+              for (let frame = 0, bezier = 0;; frame++) {
+                let deform;
+                let end = input.readInt(true);
+                if (end === 0)
+                  deform = weighted ? Utils3.newFloatArray(deformLength) : vertices;
+                else {
+                  deform = Utils3.newFloatArray(deformLength);
+                  const start = input.readInt(true);
+                  end += start;
+                  if (scale === 1) {
+                    for (let v = start;v < end; v++)
+                      deform[v] = input.readFloat();
+                  } else {
+                    for (let v = start;v < end; v++)
+                      deform[v] = input.readFloat() * scale;
+                  }
+                  if (!weighted) {
+                    for (let v = 0, vn = deform.length;v < vn; v++)
+                      deform[v] += vertices[v];
+                  }
+                }
+                timeline.setFrame(frame, time, deform);
+                if (frame === frameLast)
+                  break;
+                const time2 = input.readFloat();
+                switch (input.readByte()) {
+                  case CURVE_STEPPED2:
+                    timeline.setStepped(frame);
+                    break;
+                  case CURVE_BEZIER2:
+                    setBezier2(input, timeline, bezier++, frame, 0, time, time2, 0, 1, 1);
+                }
+                time = time2;
+              }
+              timelines.push(timeline);
+              break;
+            }
+            case ATTACHMENT_SEQUENCE2: {
+              const timeline = new SequenceTimeline2(frameCount, slotIndex, attachment);
+              for (let frame = 0;frame < frameCount; frame++) {
+                const time = input.readFloat();
+                const modeAndIndex = input.readInt32();
+                timeline.setFrame(frame, time, SequenceModeValues2[modeAndIndex & 15], modeAndIndex >> 4, input.readFloat());
+              }
+              timelines.push(timeline);
+              break;
+            }
+          }
+        }
+      }
+    }
+    const slotCount = skeletonData.slots.length;
+    const drawOrderCount = input.readInt(true);
+    if (drawOrderCount > 0) {
+      const timeline = new DrawOrderTimeline2(drawOrderCount);
+      for (let i = 0;i < drawOrderCount; i++)
+        timeline.setFrame(i, input.readFloat(), readDrawOrder(input, slotCount));
+      timelines.push(timeline);
+    }
+    const folderCount = input.readInt(true);
+    for (let i = 0;i < folderCount; i++) {
+      const folderSlotCount = input.readInt(true);
+      const folderSlots = new Array(folderSlotCount);
+      for (let ii = 0;ii < folderSlotCount; ii++)
+        folderSlots[ii] = input.readInt(true);
+      const keyCount = input.readInt(true);
+      const timeline = new DrawOrderFolderTimeline(keyCount, folderSlots, slotCount);
+      for (let ii = 0;ii < keyCount; ii++)
+        timeline.setFrame(ii, input.readFloat(), readDrawOrder(input, folderSlotCount));
+      timelines.push(timeline);
+    }
+    const eventCount = input.readInt(true);
+    if (eventCount > 0) {
+      const timeline = new EventTimeline2(eventCount);
+      for (let i = 0;i < eventCount; i++) {
+        const time = input.readFloat();
+        const eventData = skeletonData.events[input.readInt(true)];
+        const event = new Event3(time, eventData);
+        event.intValue = input.readInt(false);
+        event.floatValue = input.readFloat();
+        event.stringValue = input.readString();
+        if (event.stringValue == null)
+          event.stringValue = eventData.setupPose.stringValue;
+        if (event.data.audioPath) {
+          event.volume = input.readFloat();
+          event.balance = input.readFloat();
+        }
+        timeline.setFrame(i, event);
+      }
+      timelines.push(timeline);
+    }
+    let duration = 0;
+    for (let i = 0, n = timelines.length;i < n; i++)
+      duration = Math.max(duration, timelines[i].getDuration());
+    const animation = new Animation3(name, timelines, duration);
+    if (nonessential)
+      Color2.rgba8888ToColor(animation.color, input.readInt32());
+    return animation;
+  }
+}
+
+class BinaryInput2 {
+  strings;
+  index;
+  buffer;
+  constructor(data, strings = [], index = 0, buffer = new DataView(data instanceof ArrayBuffer ? data : data.buffer)) {
+    this.strings = strings;
+    this.index = index;
+    this.buffer = buffer;
+  }
+  readByte() {
+    return this.buffer.getInt8(this.index++);
+  }
+  readUnsignedByte() {
+    return this.buffer.getUint8(this.index++);
+  }
+  readShort() {
+    const value = this.buffer.getInt16(this.index);
+    this.index += 2;
+    return value;
+  }
+  readInt32() {
+    const value = this.buffer.getInt32(this.index);
+    this.index += 4;
+    return value;
+  }
+  readInt(optimizePositive) {
+    let b = this.readByte();
+    let result = b & 127;
+    if ((b & 128) !== 0) {
+      b = this.readByte();
+      result |= (b & 127) << 7;
+      if ((b & 128) !== 0) {
+        b = this.readByte();
+        result |= (b & 127) << 14;
+        if ((b & 128) !== 0) {
+          b = this.readByte();
+          result |= (b & 127) << 21;
+          if ((b & 128) !== 0) {
+            b = this.readByte();
+            result |= (b & 127) << 28;
+          }
+        }
+      }
+    }
+    return optimizePositive ? result : result >>> 1 ^ -(result & 1);
+  }
+  readStringRef() {
+    const index = this.readInt(true);
+    return index === 0 ? null : this.strings[index - 1];
+  }
+  readString() {
+    let byteCount = this.readInt(true);
+    switch (byteCount) {
+      case 0:
+        return null;
+      case 1:
+        return "";
+    }
+    byteCount--;
+    let chars = "";
+    for (let i = 0;i < byteCount; ) {
+      const b = this.readUnsignedByte();
+      switch (b >> 4) {
+        case 12:
+        case 13:
+          chars += String.fromCharCode((b & 31) << 6 | this.readByte() & 63);
+          i += 2;
+          break;
+        case 14:
+          chars += String.fromCharCode((b & 15) << 12 | (this.readByte() & 63) << 6 | this.readByte() & 63);
+          i += 3;
+          break;
+        default:
+          chars += String.fromCharCode(b);
+          i++;
+      }
+    }
+    return chars;
+  }
+  readFloat() {
+    const value = this.buffer.getFloat32(this.index);
+    this.index += 4;
+    return value;
+  }
+  readBoolean() {
+    return this.readByte() !== 0;
+  }
+}
+
+class LinkedMesh3 {
+  source;
+  skinIndex;
+  slotIndex;
+  sourceIndex;
+  mesh;
+  inheritTimelines;
+  constructor(mesh, skinIndex, slotIndex, sourceIndex, source, inheritTimelines) {
+    this.mesh = mesh;
+    this.skinIndex = skinIndex;
+    this.slotIndex = slotIndex;
+    this.sourceIndex = sourceIndex;
+    this.source = source;
+    this.inheritTimelines = inheritTimelines;
+  }
+}
+
+class Vertices2 {
+  bones;
+  vertices;
+  length;
+  constructor(bones = null, vertices, length = 0) {
+    this.bones = bones;
+    this.vertices = vertices;
+    this.length = length;
+  }
+}
+var AttachmentType2;
+(function(AttachmentType) {
+  AttachmentType[AttachmentType["Region"] = 0] = "Region";
+  AttachmentType[AttachmentType["BoundingBox"] = 1] = "BoundingBox";
+  AttachmentType[AttachmentType["Mesh"] = 2] = "Mesh";
+  AttachmentType[AttachmentType["LinkedMesh"] = 3] = "LinkedMesh";
+  AttachmentType[AttachmentType["Path"] = 4] = "Path";
+  AttachmentType[AttachmentType["Point"] = 5] = "Point";
+  AttachmentType[AttachmentType["Clipping"] = 6] = "Clipping";
+})(AttachmentType2 || (AttachmentType2 = {}));
+function readTimeline(input, timelines, timeline, scale) {
+  if (timeline instanceof CurveTimeline12)
+    readTimeline13(input, timelines, timeline, scale);
+  else
+    readTimeline23(input, timelines, timeline, scale);
+}
+function readTimeline13(input, timelines, timeline, scale) {
+  let time = input.readFloat(), value = input.readFloat() * scale;
+  for (let frame = 0, bezier = 0, frameLast = timeline.getFrameCount() - 1;; frame++) {
+    timeline.setFrame(frame, time, value);
+    if (frame === frameLast)
+      break;
+    const time2 = input.readFloat(), value2 = input.readFloat() * scale;
+    switch (input.readByte()) {
+      case CURVE_STEPPED2:
+        timeline.setStepped(frame);
+        break;
+      case CURVE_BEZIER2:
+        setBezier2(input, timeline, bezier++, frame, 0, time, time2, value, value2, scale);
+    }
+    time = time2;
+    value = value2;
+  }
+  timelines.push(timeline);
+}
+function readTimeline23(input, timelines, timeline, scale) {
+  let time = input.readFloat(), value1 = input.readFloat() * scale, value2 = input.readFloat() * scale;
+  for (let frame = 0, bezier = 0, frameLast = timeline.getFrameCount() - 1;; frame++) {
+    timeline.setFrame(frame, time, value1, value2);
+    if (frame === frameLast)
+      break;
+    const time2 = input.readFloat(), nvalue1 = input.readFloat() * scale, nvalue2 = input.readFloat() * scale;
+    switch (input.readByte()) {
+      case CURVE_STEPPED2:
+        timeline.setStepped(frame);
+        break;
+      case CURVE_BEZIER2:
+        setBezier2(input, timeline, bezier++, frame, 0, time, time2, value1, nvalue1, scale);
+        setBezier2(input, timeline, bezier++, frame, 1, time, time2, value2, nvalue2, scale);
+    }
+    time = time2;
+    value1 = nvalue1;
+    value2 = nvalue2;
+  }
+  timelines.push(timeline);
+}
+function readDrawOrder(input, slotCount) {
+  const changeCount = input.readInt(true);
+  if (changeCount === 0)
+    return null;
+  const drawOrder = new Array(slotCount).fill(-1);
+  const unchanged = new Array(slotCount - changeCount);
+  let originalIndex = 0, unchangedIndex = 0;
+  for (let i = 0;i < changeCount; i++) {
+    const slotIndex = input.readInt(true);
+    while (originalIndex !== slotIndex)
+      unchanged[unchangedIndex++] = originalIndex++;
+    drawOrder[originalIndex + input.readInt(true)] = originalIndex++;
+  }
+  while (originalIndex < slotCount)
+    unchanged[unchangedIndex++] = originalIndex++;
+  for (let i = slotCount - 1;i >= 0; i--)
+    if (drawOrder[i] === -1)
+      drawOrder[i] = unchanged[--unchangedIndex];
+  return drawOrder;
+}
+function setBezier2(input, timeline, bezier, frame, value, time1, time2, value1, value2, scale) {
+  timeline.setBezier(bezier, frame, value, time1, value1, input.readFloat(), input.readFloat() * scale, input.readFloat(), input.readFloat() * scale, time2, value2);
+}
+var BONE_ROTATE2 = 0;
+var BONE_TRANSLATE2 = 1;
+var BONE_TRANSLATEX2 = 2;
+var BONE_TRANSLATEY2 = 3;
+var BONE_SCALE2 = 4;
+var BONE_SCALEX2 = 5;
+var BONE_SCALEY2 = 6;
+var BONE_SHEAR2 = 7;
+var BONE_SHEARX2 = 8;
+var BONE_SHEARY2 = 9;
+var BONE_INHERIT = 10;
+var SLOT_ATTACHMENT2 = 0;
+var SLOT_RGBA3 = 1;
+var SLOT_RGB3 = 2;
+var SLOT_RGBA22 = 3;
+var SLOT_RGB22 = 4;
+var SLOT_ALPHA2 = 5;
+var CONSTRAINT_IK = 0;
+var CONSTRAINT_PATH = 1;
+var CONSTRAINT_TRANSFORM = 2;
+var CONSTRAINT_PHYSICS = 3;
+var CONSTRAINT_SLIDER = 4;
+var ATTACHMENT_DEFORM2 = 0;
+var ATTACHMENT_SEQUENCE2 = 1;
+var PATH_POSITION2 = 0;
+var PATH_SPACING2 = 1;
+var PATH_MIX2 = 2;
+var PHYSICS_INERTIA = 0;
+var PHYSICS_STRENGTH = 1;
+var PHYSICS_DAMPING = 2;
+var PHYSICS_MASS = 4;
+var PHYSICS_WIND = 5;
+var PHYSICS_GRAVITY = 6;
+var PHYSICS_MIX = 7;
+var PHYSICS_RESET = 8;
+var SLIDER_TIME = 0;
+var SLIDER_MIX = 1;
+var CURVE_STEPPED2 = 1;
+var CURVE_BEZIER2 = 2;
+// node_modules/spine-webgl-4.3/node_modules/@esotericsoftware/spine-core/dist/SkeletonBounds.js
+class SkeletonBounds3 {
+  minX = 0;
+  minY = 0;
+  maxX = 0;
+  maxY = 0;
+  boundingBoxes = [];
+  polygons = [];
+  polygonPool = new Pool2(() => {
+    return Utils3.newFloatArray(16);
+  });
+  update(skeleton, updateAabb) {
+    if (!skeleton)
+      throw new Error("skeleton cannot be null.");
+    const boundingBoxes = this.boundingBoxes;
+    const polygons = this.polygons;
+    const polygonPool = this.polygonPool;
+    const slots = skeleton.slots;
+    const slotCount = slots.length;
+    boundingBoxes.length = 0;
+    polygonPool.freeAll(polygons);
+    polygons.length = 0;
+    for (let i = 0;i < slotCount; i++) {
+      const slot = slots[i];
+      if (!slot.bone.active)
+        continue;
+      const attachment = slot.appliedPose.attachment;
+      if (attachment instanceof BoundingBoxAttachment3) {
+        boundingBoxes.push(attachment);
+        let polygon = polygonPool.obtain();
+        if (polygon.length !== attachment.worldVerticesLength) {
+          polygon = Utils3.newFloatArray(attachment.worldVerticesLength);
+        }
+        polygons.push(polygon);
+        attachment.computeWorldVertices(skeleton, slot, 0, attachment.worldVerticesLength, polygon, 0, 2);
+      }
+    }
+    if (updateAabb) {
+      this.aabbCompute();
+    } else {
+      this.minX = Number.POSITIVE_INFINITY;
+      this.minY = Number.POSITIVE_INFINITY;
+      this.maxX = Number.NEGATIVE_INFINITY;
+      this.maxY = Number.NEGATIVE_INFINITY;
+    }
+  }
+  aabbCompute() {
+    let { POSITIVE_INFINITY: minX, POSITIVE_INFINITY: minY, NEGATIVE_INFINITY: maxX, NEGATIVE_INFINITY: maxY } = Number;
+    const polygons = this.polygons;
+    for (let i = 0, n = polygons.length;i < n; i++) {
+      const polygon = polygons[i];
+      const vertices = polygon;
+      for (let ii = 0, nn = polygon.length;ii < nn; ii += 2) {
+        const x = vertices[ii];
+        const y = vertices[ii + 1];
+        minX = Math.min(minX, x);
+        minY = Math.min(minY, y);
+        maxX = Math.max(maxX, x);
+        maxY = Math.max(maxY, y);
+      }
+    }
+    this.minX = minX;
+    this.minY = minY;
+    this.maxX = maxX;
+    this.maxY = maxY;
+  }
+  aabbContainsPoint(x, y) {
+    return x >= this.minX && x <= this.maxX && y >= this.minY && y <= this.maxY;
+  }
+  aabbIntersectsSegment(x1, y1, x2, y2) {
+    const minX = this.minX;
+    const minY = this.minY;
+    const maxX = this.maxX;
+    const maxY = this.maxY;
+    if (x1 <= minX && x2 <= minX || y1 <= minY && y2 <= minY || x1 >= maxX && x2 >= maxX || y1 >= maxY && y2 >= maxY)
+      return false;
+    const m = (y2 - y1) / (x2 - x1);
+    let y = m * (minX - x1) + y1;
+    if (y > minY && y < maxY)
+      return true;
+    y = m * (maxX - x1) + y1;
+    if (y > minY && y < maxY)
+      return true;
+    let x = (minY - y1) / m + x1;
+    if (x > minX && x < maxX)
+      return true;
+    x = (maxY - y1) / m + x1;
+    if (x > minX && x < maxX)
+      return true;
+    return false;
+  }
+  aabbIntersectsSkeleton(bounds) {
+    return this.minX < bounds.maxX && this.maxX > bounds.minX && this.minY < bounds.maxY && this.maxY > bounds.minY;
+  }
+  containsPoint(x, y) {
+    const polygons = this.polygons;
+    for (let i = 0, n = polygons.length;i < n; i++)
+      if (this.containsPointPolygon(polygons[i], x, y))
+        return this.boundingBoxes[i];
+    return null;
+  }
+  containsPointPolygon(polygon, x, y) {
+    const vertices = polygon;
+    const nn = polygon.length;
+    let prevIndex = nn - 2;
+    let inside = false;
+    for (let ii = 0;ii < nn; ii += 2) {
+      const vertexY = vertices[ii + 1];
+      const prevY = vertices[prevIndex + 1];
+      if (vertexY < y && prevY >= y || prevY < y && vertexY >= y) {
+        const vertexX = vertices[ii];
+        if (vertexX + (y - vertexY) / (prevY - vertexY) * (vertices[prevIndex] - vertexX) < x)
+          inside = !inside;
+      }
+      prevIndex = ii;
+    }
+    return inside;
+  }
+  intersectsSegment(x1, y1, x2, y2) {
+    const polygons = this.polygons;
+    for (let i = 0, n = polygons.length;i < n; i++)
+      if (this.intersectsSegmentPolygon(polygons[i], x1, y1, x2, y2))
+        return this.boundingBoxes[i];
+    return null;
+  }
+  intersectsSegmentPolygon(polygon, x1, y1, x2, y2) {
+    const vertices = polygon;
+    const nn = polygon.length;
+    const width12 = x1 - x2, height12 = y1 - y2;
+    const det1 = x1 * y2 - y1 * x2;
+    let x3 = vertices[nn - 2], y3 = vertices[nn - 1];
+    for (let ii = 0;ii < nn; ii += 2) {
+      const x4 = vertices[ii], y4 = vertices[ii + 1];
+      const det2 = x3 * y4 - y3 * x4;
+      const width34 = x3 - x4, height34 = y3 - y4;
+      const det3 = width12 * height34 - height12 * width34;
+      const x = (det1 * width34 - width12 * det2) / det3;
+      if ((x >= x3 && x <= x4 || x >= x4 && x <= x3) && (x >= x1 && x <= x2 || x >= x2 && x <= x1)) {
+        const y = (det1 * height34 - height12 * det2) / det3;
+        if ((y >= y3 && y <= y4 || y >= y4 && y <= y3) && (y >= y1 && y <= y2 || y >= y2 && y <= y1))
+          return true;
+      }
+      x3 = x4;
+      y3 = y4;
+    }
+    return false;
+  }
+  getPolygon(boundingBox) {
+    if (!boundingBox)
+      throw new Error("boundingBox cannot be null.");
+    const index = this.boundingBoxes.indexOf(boundingBox);
+    return index === -1 ? null : this.polygons[index];
+  }
+  getWidth() {
+    return this.maxX - this.minX;
+  }
+  getHeight() {
+    return this.maxY - this.minY;
+  }
+}
+// node_modules/spine-webgl-4.3/node_modules/@esotericsoftware/spine-core/dist/Triangulator.js
+class Triangulator3 {
+  convexPolygons = [];
+  convexPolygonsIndices = [];
+  indicesArray = [];
+  isConcaveArray = [];
+  triangles = [];
+  polygonPool = new Pool2(() => {
+    return [];
+  });
+  polygonIndicesPool = new Pool2(() => {
+    return [];
+  });
+  triangulate(verticesArray) {
+    const vertices = verticesArray;
+    let vertexCount = verticesArray.length >> 1;
+    const indices = this.indicesArray;
+    indices.length = 0;
+    for (let i = 0;i < vertexCount; i++)
+      indices[i] = i;
+    const isConcave = this.isConcaveArray;
+    isConcave.length = 0;
+    for (let i = 0;i < vertexCount; i++)
+      isConcave[i] = Triangulator3.isConcave(i, vertexCount, vertices, indices);
+    const triangles = this.triangles;
+    triangles.length = 0;
+    while (vertexCount > 3) {
+      let previous = vertexCount - 1, i = 0, next = 1;
+      while (true) {
+        outer:
+          if (!isConcave[i]) {
+            const p1 = indices[previous] << 1, p2 = indices[i] << 1, p3 = indices[next] << 1;
+            const p1x = vertices[p1], p1y = vertices[p1 + 1];
+            const p2x = vertices[p2], p2y = vertices[p2 + 1];
+            const p3x = vertices[p3], p3y = vertices[p3 + 1];
+            for (let ii = next + 1 < vertexCount ? next + 1 : 0;ii !== previous; ) {
+              if (isConcave[ii]) {
+                const v = indices[ii] << 1;
+                const vx = vertices[v], vy = vertices[v + 1];
+                if (Triangulator3.positiveArea(p3x, p3y, p1x, p1y, vx, vy) && Triangulator3.positiveArea(p1x, p1y, p2x, p2y, vx, vy) && Triangulator3.positiveArea(p2x, p2y, p3x, p3y, vx, vy))
+                  break outer;
+              }
+              if (++ii === vertexCount)
+                ii = 0;
+            }
+            break;
+          }
+        if (next === 0) {
+          do {
+            if (!isConcave[i])
+              break;
+            i--;
+          } while (i > 0);
+          previous = i > 0 ? i - 1 : vertexCount - 1;
+          next = i + 1 < vertexCount ? i + 1 : 0;
+          break;
+        }
+        previous = i;
+        i = next;
+        if (++next === vertexCount)
+          next = 0;
+      }
+      triangles.push(indices[previous], indices[i], indices[next]);
+      indices.splice(i, 1);
+      isConcave.splice(i, 1);
+      vertexCount--;
+      const previousIndex = i > 0 ? i - 1 : vertexCount - 1;
+      const nextIndex = i < vertexCount ? i : 0;
+      isConcave[previousIndex] = Triangulator3.isConcave(previousIndex, vertexCount, vertices, indices);
+      isConcave[nextIndex] = Triangulator3.isConcave(nextIndex, vertexCount, vertices, indices);
+    }
+    if (vertexCount === 3)
+      triangles.push(indices[2], indices[0], indices[1]);
+    return triangles;
+  }
+  decompose(verticesArray, triangles) {
+    const vertices = verticesArray;
+    const convexPolygons = this.convexPolygons;
+    this.polygonPool.freeAll(convexPolygons);
+    convexPolygons.length = 0;
+    const convexPolygonsIndices = this.convexPolygonsIndices;
+    this.polygonIndicesPool.freeAll(convexPolygonsIndices);
+    convexPolygonsIndices.length = 0;
+    let polygonIndices = this.polygonIndicesPool.obtain();
+    polygonIndices.length = 0;
+    let polygon = this.polygonPool.obtain();
+    polygon.length = 0;
+    let fanBaseIndex = -1, lastWinding = 0;
+    for (let i = 0, n = triangles.length;i < n; i += 3) {
+      const t1 = triangles[i] << 1, t2 = triangles[i + 1] << 1, t3 = triangles[i + 2] << 1;
+      const x1 = vertices[t1], y1 = vertices[t1 + 1];
+      const x2 = vertices[t2], y2 = vertices[t2 + 1];
+      const x3 = vertices[t3], y3 = vertices[t3 + 1];
+      if (fanBaseIndex === t1) {
+        const o = polygon.length - 4;
+        if (Triangulator3.winding(polygon[o], polygon[o + 1], polygon[o + 2], polygon[o + 3], x3, y3) === lastWinding && Triangulator3.winding(x3, y3, polygon[0], polygon[1], polygon[2], polygon[3]) === lastWinding) {
+          polygon.push(x3, y3);
+          polygonIndices.push(t3);
+          continue;
+        }
+      }
+      if (polygon.length > 0) {
+        convexPolygons.push(polygon);
+        convexPolygonsIndices.push(polygonIndices);
+        polygon = this.polygonPool.obtain();
+        polygonIndices = this.polygonIndicesPool.obtain();
+      }
+      polygon.length = 0;
+      polygon.push(x1, y1, x2, y2);
+      polygon.push(x3, y3);
+      polygonIndices.length = 0;
+      polygonIndices.push(t1, t2, t3);
+      lastWinding = Triangulator3.winding(x1, y1, x2, y2, x3, y3);
+      fanBaseIndex = t1;
+    }
+    if (polygon.length > 0) {
+      convexPolygons.push(polygon);
+      convexPolygonsIndices.push(polygonIndices);
+    }
+    for (let i = 0, n = convexPolygons.length;i < n; i++) {
+      polygonIndices = convexPolygonsIndices[i];
+      if (polygonIndices.length === 0)
+        continue;
+      const firstIndex = polygonIndices[0];
+      let lastIndex = polygonIndices[polygonIndices.length - 1];
+      polygon = convexPolygons[i];
+      const o = polygon.length - 4;
+      let prevPrevX = polygon[o], prevPrevY = polygon[o + 1];
+      let prevX = polygon[o + 2], prevY = polygon[o + 3];
+      const firstX = polygon[0], firstY = polygon[1];
+      const secondX = polygon[2], secondY = polygon[3];
+      const winding = Triangulator3.winding(prevPrevX, prevPrevY, prevX, prevY, firstX, firstY);
+      for (let ii = 0;ii < n; ii++) {
+        if (ii === i)
+          continue;
+        const otherIndices = convexPolygonsIndices[ii];
+        if (otherIndices.length !== 3)
+          continue;
+        const otherFirstIndex = otherIndices[0];
+        const otherSecondIndex = otherIndices[1];
+        const otherLastIndex = otherIndices[2];
+        const otherPoly = convexPolygons[ii];
+        const x3 = otherPoly[otherPoly.length - 2], y3 = otherPoly[otherPoly.length - 1];
+        if (otherFirstIndex !== firstIndex || otherSecondIndex !== lastIndex)
+          continue;
+        if (Triangulator3.winding(prevPrevX, prevPrevY, prevX, prevY, x3, y3) === winding && Triangulator3.winding(x3, y3, firstX, firstY, secondX, secondY) === winding) {
+          otherPoly.length = 0;
+          otherIndices.length = 0;
+          polygon.push(x3, y3);
+          polygonIndices.push(otherLastIndex);
+          lastIndex = otherLastIndex;
+          prevPrevX = prevX;
+          prevPrevY = prevY;
+          prevX = x3;
+          prevY = y3;
+          ii = -1;
+        }
+      }
+    }
+    for (let i = convexPolygons.length - 1;i >= 0; i--) {
+      polygon = convexPolygons[i];
+      if (polygon.length === 0) {
+        convexPolygons.splice(i, 1);
+        this.polygonPool.free(polygon);
+        polygonIndices = convexPolygonsIndices[i];
+        convexPolygonsIndices.splice(i, 1);
+        this.polygonIndicesPool.free(polygonIndices);
+      } else
+        polygon.push(polygon[0], polygon[1]);
+    }
+    return convexPolygons;
+  }
+  static isConcave(index, vertexCount, vertices, indices) {
+    const previous = indices[index > 0 ? index - 1 : vertexCount - 1] << 1;
+    const current = indices[index] << 1;
+    const next = indices[index + 1 < vertexCount ? index + 1 : 0] << 1;
+    return !Triangulator3.positiveArea(vertices[previous], vertices[previous + 1], vertices[current], vertices[current + 1], vertices[next], vertices[next + 1]);
+  }
+  static positiveArea(p1x, p1y, p2x, p2y, p3x, p3y) {
+    return p1x * (p3y - p2y) + p2x * (p1y - p3y) + p3x * (p2y - p1y) >= 0;
+  }
+  static winding(p1x, p1y, p2x, p2y, p3x, p3y) {
+    return p1x * (p3y - p2y) + p2x * (p1y - p3y) + p3x * (p2y - p1y) >= 0 ? 1 : -1;
+  }
+}
+
+// node_modules/spine-webgl-4.3/node_modules/@esotericsoftware/spine-core/dist/SkeletonClipping.js
+class SkeletonClipping3 {
+  triangulator = null;
+  clippingPolygon = [];
+  clippingPolygons = [];
+  clipOutput = [];
+  clippedVertices = [];
+  clippedUVs = [];
+  clippedTriangles = [];
+  inverseVertices = [];
+  _clippedVerticesTyped = new Float32Array(1024);
+  _clippedUVsTyped = new Float32Array(1024);
+  _clippedTrianglesTyped = new Uint16Array(1024);
+  clippedVerticesTyped = new Float32Array(0);
+  clippedUVsTyped = new Float32Array(0);
+  clippedTrianglesTyped = new Uint16Array(0);
+  clippedVerticesLength = 0;
+  clippedUVsLength = 0;
+  clippedTrianglesLength = 0;
+  scratch = [];
+  inverse = false;
+  clipAttachment = null;
+  clipStart(skeleton, slot, clip) {
+    if (this.clipAttachment)
+      return;
+    const n = clip.worldVerticesLength;
+    this.clipAttachment = clip;
+    this.inverse = clip.inverse;
+    const vertices = Utils3.setArraySize(this.clippingPolygon, n);
+    clip.computeWorldVertices(skeleton, slot, 0, n, vertices, 0, 2);
+    const clippingPolygon = this.clippingPolygon;
+    const convex = this.makeClockwise(clippingPolygon);
+    if (convex || this.inverse || clip.convex) {
+      if (!convex)
+        this.makeConvex(clippingPolygon);
+      this.clippingPolygon.push(clippingPolygon[0], clippingPolygon[1]);
+      this.clippingPolygons.push(clippingPolygon);
+    } else {
+      if (this.triangulator === null)
+        this.triangulator = new Triangulator3;
+      this.clippingPolygons.push(...this.triangulator.decompose(clippingPolygon, this.triangulator.triangulate(clippingPolygon)));
+    }
+  }
+  clipEnd(slot) {
+    if (!this.clipAttachment)
+      return;
+    if (slot && this.clipAttachment.endSlot !== slot.data)
+      return;
+    this.clipAttachment = null;
+    this.clippingPolygons.length = 0;
+  }
+  isClipping() {
+    return this.clipAttachment != null;
+  }
+  clipTriangles(vertices, triangles, trianglesLength, uvs, light, dark, twoColor, stride) {
+    return uvs && light && dark && typeof twoColor === "boolean" && typeof stride === "number" ? this.clipTrianglesRender(vertices, triangles, trianglesLength, uvs, light, dark, twoColor, stride) : this.clipTrianglesNoRender(vertices, triangles, trianglesLength);
+  }
+  clipTrianglesNoRender(vertices, triangles, trianglesLength) {
+    const clippedVertices = this.clippedVertices;
+    clippedVertices.length = 0;
+    const clippedTriangles = this.clippedTriangles;
+    clippedTriangles.length = 0;
+    let index = 0;
+    if (this.inverse) {
+      const polygon = this.clippingPolygons[0];
+      for (let i = 0;i < trianglesLength; i += 3) {
+        let t = triangles[i] << 1;
+        const x1 = vertices[t], y1 = vertices[t + 1];
+        t = triangles[i + 1] << 1;
+        const x2 = vertices[t], y2 = vertices[t + 1];
+        t = triangles[i + 2] << 1;
+        const x3 = vertices[t], y3 = vertices[t + 1];
+        this.clipInverse(x1, y1, x2, y2, x3, y3, polygon);
+        const iv = this.inverseVertices;
+        for (let offset = 0, nn = this.inverseVertices.length;offset < nn; ) {
+          const polygonSize = iv[offset++];
+          let vertexCount = polygonSize >> 1, s = clippedVertices.length;
+          const cv = Utils3.setArraySize(clippedVertices, s + polygonSize);
+          Utils3.arrayCopy(iv, offset, cv, s, polygonSize);
+          s = clippedTriangles.length;
+          const ct = Utils3.setArraySize(clippedTriangles, s + 3 * (vertexCount - 2));
+          for (let ii = 1;ii < vertexCount - 1; ii++, s += 3) {
+            ct[s] = index;
+            ct[s + 1] = index + ii;
+            ct[s + 2] = index + ii + 1;
+          }
+          index += vertexCount;
+          offset += polygonSize;
+        }
+      }
+      return true;
+    }
+    const clipOutput = this.clipOutput;
+    const polygons = this.clippingPolygons;
+    const polygonsCount = polygons.length;
+    let clipOutputItems = null;
+    for (let i = 0;i < trianglesLength; i += 3) {
+      let t = triangles[i] << 1;
+      const x1 = vertices[t], y1 = vertices[t + 1];
+      t = triangles[i + 1] << 1;
+      const x2 = vertices[t], y2 = vertices[t + 1];
+      t = triangles[i + 2] << 1;
+      const x3 = vertices[t], y3 = vertices[t + 1];
+      for (let p = 0;p < polygonsCount; p++) {
+        let s = clippedVertices.length;
+        if (this.clip(x1, y1, x2, y2, x3, y3, polygons[p])) {
+          clipOutputItems = this.clipOutput;
+          const clipOutputLength = clipOutput.length;
+          if (clipOutputLength === 0)
+            continue;
+          let clipOutputCount = clipOutputLength >> 1;
+          const cv = Utils3.setArraySize(clippedVertices, s + clipOutputLength);
+          Utils3.arrayCopy(clipOutputItems, 0, cv, s, clipOutputLength);
+          s = clippedTriangles.length;
+          const ct = Utils3.setArraySize(clippedTriangles, s + 3 * (clipOutputCount - 2));
+          for (let ii = 1, nn = clipOutputCount - 1;ii < nn; ii++, s += 3) {
+            ct[s] = index;
+            ct[s + 1] = index + ii;
+            ct[s + 2] = index + ii + 1;
+          }
+          index += clipOutputCount;
+        } else {
+          const cv = Utils3.setArraySize(clippedVertices, s + 3 * 2);
+          cv[s] = x1;
+          cv[s + 1] = y1;
+          cv[s + 2] = x2;
+          cv[s + 3] = y2;
+          cv[s + 4] = x3;
+          cv[s + 5] = y3;
+          s = clippedTriangles.length;
+          const ct = Utils3.setArraySize(clippedTriangles, s + 3);
+          ct[s] = index;
+          ct[s + 1] = index + 1;
+          ct[s + 2] = index + 2;
+          index += 3;
+          break;
+        }
+      }
+    }
+    return clipOutputItems != null;
+  }
+  clipTrianglesRender(vertices, triangles, trianglesLength, uvs, light, dark, twoColor, stride) {
+    const clippedVertices = this.clippedVertices;
+    clippedVertices.length = 0;
+    const clippedTriangles = this.clippedTriangles;
+    clippedTriangles.length = 0;
+    let index = 0;
+    if (this.inverse) {
+      const polygon = this.clippingPolygons[0];
+      for (let i = 0;i < trianglesLength; i += 3) {
+        let t0 = triangles[i], t1 = triangles[i + 1], t2 = triangles[i + 2];
+        const x1 = vertices[t0 * stride], y1 = vertices[t0 * stride + 1];
+        const x2 = vertices[t1 * stride], y2 = vertices[t1 * stride + 1];
+        const x3 = vertices[t2 * stride], y3 = vertices[t2 * stride + 1];
+        this.clipInverse(x1, y1, x2, y2, x3, y3, polygon);
+        const nn = this.inverseVertices.length;
+        if (nn === 0)
+          continue;
+        const u1 = uvs[t0 <<= 1], v1 = uvs[t0 + 1];
+        const u2 = uvs[t1 <<= 1], v2 = uvs[t1 + 1];
+        const u3 = uvs[t2 <<= 1], v3 = uvs[t2 + 1];
+        const d0 = y2 - y3, d1 = x3 - x2, d2 = x1 - x3, d4 = y3 - y1, d = 1 / (d0 * d2 + d1 * (y1 - y3));
+        const iv = this.inverseVertices;
+        for (let offset = 0;offset < nn; ) {
+          const polygonSize = iv[offset++];
+          const vertexCount = polygonSize >> 1;
+          let s = clippedVertices.length;
+          const cv = Utils3.setArraySize(clippedVertices, s + vertexCount * stride);
+          for (let ii = 0;ii < polygonSize; ii += 2, s += stride) {
+            const x = iv[offset + ii], y = iv[offset + ii + 1];
+            cv[s] = x;
+            cv[s + 1] = y;
+            cv[s + 2] = light.r;
+            cv[s + 3] = light.g;
+            cv[s + 4] = light.b;
+            cv[s + 5] = light.a;
+            const c0 = x - x3, c1 = y - y3, a = (d0 * c0 + d1 * c1) * d, b = (d4 * c0 + d2 * c1) * d, c = 1 - a - b;
+            cv[s + 6] = u1 * a + u2 * b + u3 * c;
+            cv[s + 7] = v1 * a + v2 * b + v3 * c;
+            if (twoColor) {
+              cv[s + 8] = dark.r;
+              cv[s + 9] = dark.g;
+              cv[s + 10] = dark.b;
+              cv[s + 11] = dark.a;
+            }
+          }
+          s = clippedTriangles.length;
+          const ct = Utils3.setArraySize(clippedTriangles, s + 3 * (vertexCount - 2));
+          for (let ii = 1;ii < vertexCount - 1; ii++, s += 3) {
+            ct[s] = index;
+            ct[s + 1] = index + ii;
+            ct[s + 2] = index + ii + 1;
+          }
+          index += vertexCount;
+          offset += polygonSize;
+        }
+      }
+      return true;
+    }
+    const clipOutput = this.clipOutput;
+    const polygons = this.clippingPolygons;
+    const polygonsCount = this.clippingPolygons.length;
+    let clipOutputItems = null;
+    for (let i = 0;i < trianglesLength; i += 3) {
+      let t = triangles[i];
+      const x1 = vertices[t * stride], y1 = vertices[t * stride + 1];
+      const u1 = uvs[t << 1], v1 = uvs[(t << 1) + 1];
+      t = triangles[i + 1];
+      const x2 = vertices[t * stride], y2 = vertices[t * stride + 1];
+      const u2 = uvs[t << 1], v2 = uvs[(t << 1) + 1];
+      t = triangles[i + 2];
+      const x3 = vertices[t * stride], y3 = vertices[t * stride + 1];
+      const u3 = uvs[t << 1], v3 = uvs[(t << 1) + 1];
+      let d0 = 0, d1 = 0, d2 = 0, d4 = 0, d = 0;
+      for (let p = 0;p < polygonsCount; p++) {
+        let s = clippedVertices.length;
+        if (this.clip(x1, y1, x2, y2, x3, y3, polygons[p])) {
+          clipOutputItems = this.clipOutput;
+          const clipOutputLength = clipOutput.length;
+          if (clipOutputLength === 0)
+            continue;
+          let clipOutputCount = clipOutputLength >> 1;
+          if (d === 0) {
+            d0 = y2 - y3;
+            d1 = x3 - x2;
+            d2 = x1 - x3;
+            d4 = y3 - y1;
+            d = 1 / (d0 * d2 - d1 * d4);
+          }
+          const cv = Utils3.setArraySize(clippedVertices, s + clipOutputCount * stride);
+          for (let ii = 0;ii < clipOutputLength; ii += 2, s += stride) {
+            const x = clipOutputItems[ii], y = clipOutputItems[ii + 1];
+            cv[s] = x;
+            cv[s + 1] = y;
+            cv[s + 2] = light.r;
+            cv[s + 3] = light.g;
+            cv[s + 4] = light.b;
+            cv[s + 5] = light.a;
+            const c0 = x - x3, c1 = y - y3, a = (d0 * c0 + d1 * c1) * d, b = (d4 * c0 + d2 * c1) * d, c = 1 - a - b;
+            cv[s + 6] = u1 * a + u2 * b + u3 * c;
+            cv[s + 7] = v1 * a + v2 * b + v3 * c;
+            if (twoColor) {
+              cv[s + 8] = dark.r;
+              cv[s + 9] = dark.g;
+              cv[s + 10] = dark.b;
+              cv[s + 11] = dark.a;
+            }
+          }
+          s = clippedTriangles.length;
+          const ct = Utils3.setArraySize(clippedTriangles, s + 3 * (clipOutputCount - 2));
+          clipOutputCount--;
+          for (let ii = 1;ii < clipOutputCount; ii++, s += 3) {
+            ct[s] = index;
+            ct[s + 1] = index + ii;
+            ct[s + 2] = index + ii + 1;
+          }
+          index += clipOutputCount + 1;
+        } else {
+          const cv = Utils3.setArraySize(clippedVertices, s + 3 * stride);
+          cv[s] = x1;
+          cv[s + 1] = y1;
+          cv[s + 2] = light.r;
+          cv[s + 3] = light.g;
+          cv[s + 4] = light.b;
+          cv[s + 5] = light.a;
+          if (!twoColor) {
+            cv[s + 6] = u1;
+            cv[s + 7] = v1;
+            cv[s + 8] = x2;
+            cv[s + 9] = y2;
+            cv[s + 10] = light.r;
+            cv[s + 11] = light.g;
+            cv[s + 12] = light.b;
+            cv[s + 13] = light.a;
+            cv[s + 14] = u2;
+            cv[s + 15] = v2;
+            cv[s + 16] = x3;
+            cv[s + 17] = y3;
+            cv[s + 18] = light.r;
+            cv[s + 19] = light.g;
+            cv[s + 20] = light.b;
+            cv[s + 21] = light.a;
+            cv[s + 22] = u3;
+            cv[s + 23] = v3;
+          } else {
+            cv[s + 6] = u1;
+            cv[s + 7] = v1;
+            cv[s + 8] = dark.r;
+            cv[s + 9] = dark.g;
+            cv[s + 10] = dark.b;
+            cv[s + 11] = dark.a;
+            cv[s + 12] = x2;
+            cv[s + 13] = y2;
+            cv[s + 14] = light.r;
+            cv[s + 15] = light.g;
+            cv[s + 16] = light.b;
+            cv[s + 17] = light.a;
+            cv[s + 18] = u2;
+            cv[s + 19] = v2;
+            cv[s + 20] = dark.r;
+            cv[s + 21] = dark.g;
+            cv[s + 22] = dark.b;
+            cv[s + 23] = dark.a;
+            cv[s + 24] = x3;
+            cv[s + 25] = y3;
+            cv[s + 26] = light.r;
+            cv[s + 27] = light.g;
+            cv[s + 28] = light.b;
+            cv[s + 29] = light.a;
+            cv[s + 30] = u3;
+            cv[s + 31] = v3;
+            cv[s + 32] = dark.r;
+            cv[s + 33] = dark.g;
+            cv[s + 34] = dark.b;
+            cv[s + 35] = dark.a;
+          }
+          s = clippedTriangles.length;
+          const ct = Utils3.setArraySize(clippedTriangles, s + 3);
+          ct[s] = index;
+          ct[s + 1] = index + 1;
+          ct[s + 2] = index + 2;
+          index += 3;
+          break;
+        }
+      }
+    }
+    return clipOutputItems != null;
+  }
+  clipTrianglesUnpacked(vertices, vertexStart, triangles, trianglesLength, uvs, stride = 2) {
+    let clippedVertices = this._clippedVerticesTyped;
+    let clippedUVs = this._clippedUVsTyped;
+    let clippedTriangles = this._clippedTrianglesTyped;
+    let index = 0;
+    this.clippedVerticesLength = 0;
+    this.clippedUVsLength = 0;
+    this.clippedTrianglesLength = 0;
+    if (this.inverse) {
+      const polygon = this.clippingPolygons[0];
+      for (let i = 0;i < trianglesLength; i += 3) {
+        let v = triangles[i] * stride;
+        const x1 = vertices[vertexStart + v], y1 = vertices[vertexStart + v + 1];
+        let uv = triangles[i] << 1;
+        const u1 = uvs[uv], v1 = uvs[uv + 1];
+        v = triangles[i + 1] * stride;
+        const x2 = vertices[vertexStart + v], y2 = vertices[vertexStart + v + 1];
+        uv = triangles[i + 1] << 1;
+        const u2 = uvs[uv], v2 = uvs[uv + 1];
+        v = triangles[i + 2] * stride;
+        const x3 = vertices[vertexStart + v], y3 = vertices[vertexStart + v + 1];
+        uv = triangles[i + 2] << 1;
+        const u3 = uvs[uv], v3 = uvs[uv + 1];
+        this.clipInverse(x1, y1, x2, y2, x3, y3, polygon);
+        const nn = this.inverseVertices.length;
+        if (nn === 0)
+          continue;
+        const d0 = y2 - y3, d1 = x3 - x2, d2 = x1 - x3, d4 = y3 - y1, d = 1 / (d0 * d2 + d1 * (y1 - y3));
+        const iv = this.inverseVertices;
+        for (let offset = 0;offset < nn; ) {
+          const polygonSize = iv[offset++];
+          const vertexCount = polygonSize >> 1;
+          let s = this.clippedVerticesLength;
+          const newLength = s + vertexCount * stride;
+          const newUVLength = this.clippedUVsLength + vertexCount * 2;
+          if (clippedVertices.length < newLength) {
+            this._clippedVerticesTyped = new Float32Array(newLength * 2);
+            this._clippedVerticesTyped.set(clippedVertices.subarray(0, s));
+            clippedVertices = this._clippedVerticesTyped;
+          }
+          if (clippedUVs.length < newUVLength) {
+            this._clippedUVsTyped = new Float32Array(newUVLength * 2);
+            this._clippedUVsTyped.set(clippedUVs.subarray(0, this.clippedUVsLength));
+            clippedUVs = this._clippedUVsTyped;
+          }
+          this.clippedVerticesLength = newLength;
+          this.clippedUVsLength = newUVLength;
+          const cv = this._clippedVerticesTyped;
+          const cu = this._clippedUVsTyped;
+          let uvIndex = newUVLength - vertexCount * 2;
+          for (let ii = 0;ii < polygonSize; ii += 2, s += stride, uvIndex += 2) {
+            const x = iv[offset + ii], y = iv[offset + ii + 1];
+            cv[s] = x;
+            cv[s + 1] = y;
+            const c0 = x - x3, c1 = y - y3, a = (d0 * c0 + d1 * c1) * d, b = (d4 * c0 + d2 * c1) * d, c = 1 - a - b;
+            cu[uvIndex] = u1 * a + u2 * b + u3 * c;
+            cu[uvIndex + 1] = v1 * a + v2 * b + v3 * c;
+          }
+          s = this.clippedTrianglesLength;
+          const newLengthTriangles = s + 3 * (vertexCount - 2);
+          if (clippedTriangles.length < newLengthTriangles) {
+            this._clippedTrianglesTyped = new Uint16Array(newLengthTriangles * 2);
+            this._clippedTrianglesTyped.set(clippedTriangles.subarray(0, s));
+            clippedTriangles = this._clippedTrianglesTyped;
+          }
+          this.clippedTrianglesLength = newLengthTriangles;
+          const ct = clippedTriangles;
+          for (let ii = 1;ii < vertexCount - 1; ii++, s += 3) {
+            ct[s] = index;
+            ct[s + 1] = index + ii;
+            ct[s + 2] = index + ii + 1;
+          }
+          index += vertexCount;
+          offset += polygonSize;
+        }
+      }
+      this.clippedVerticesTyped = this._clippedVerticesTyped.subarray(0, this.clippedVerticesLength);
+      this.clippedUVsTyped = this._clippedUVsTyped.subarray(0, this.clippedUVsLength);
+      this.clippedTrianglesTyped = this._clippedTrianglesTyped.subarray(0, this.clippedTrianglesLength);
+      return true;
+    }
+    const clipOutput = this.clipOutput;
+    const polygons = this.clippingPolygons;
+    const polygonsCount = this.clippingPolygons.length;
+    let clipOutputItems = null;
+    for (let i = 0;i < trianglesLength; i += 3) {
+      let t = triangles[i];
+      let v = t * stride;
+      const x1 = vertices[vertexStart + v], y1 = vertices[vertexStart + v + 1];
+      let uv = t << 1;
+      const u1 = uvs[uv], v1 = uvs[uv + 1];
+      t = triangles[i + 1];
+      v = t * stride;
+      const x2 = vertices[vertexStart + v], y2 = vertices[vertexStart + v + 1];
+      uv = t << 1;
+      const u2 = uvs[uv], v2 = uvs[uv + 1];
+      t = triangles[i + 2];
+      v = t * stride;
+      const x3 = vertices[vertexStart + v], y3 = vertices[vertexStart + v + 1];
+      uv = t << 1;
+      const u3 = uvs[uv], v3 = uvs[uv + 1];
+      let d0 = 0, d1 = 0, d2 = 0, d4 = 0, d = 0;
+      for (let p = 0;p < polygonsCount; p++) {
+        let s = this.clippedVerticesLength;
+        if (this.clip(x1, y1, x2, y2, x3, y3, polygons[p])) {
+          clipOutputItems = clipOutput;
+          const clipOutputLength = clipOutput.length;
+          if (clipOutputLength === 0)
+            continue;
+          let clipOutputCount = clipOutputLength >> 1;
+          if (d === 0) {
+            d0 = y2 - y3;
+            d1 = x3 - x2;
+            d2 = x1 - x3;
+            d4 = y3 - y1;
+            d = 1 / (d0 * d2 - d1 * d4);
+          }
+          const newLength = s + clipOutputCount * stride;
+          if (clippedVertices.length < newLength) {
+            this._clippedVerticesTyped = new Float32Array(newLength * 2);
+            this._clippedVerticesTyped.set(clippedVertices.subarray(0, s));
+            this._clippedUVsTyped = new Float32Array((this.clippedUVsLength + clipOutputCount * 2) * 2);
+            this._clippedUVsTyped.set(clippedUVs.subarray(0, this.clippedUVsLength));
+            clippedVertices = this._clippedVerticesTyped;
+            clippedUVs = this._clippedUVsTyped;
+          }
+          const cv = clippedVertices;
+          const cu = clippedUVs;
+          this.clippedVerticesLength = newLength;
+          let uvIndex = this.clippedUVsLength;
+          this.clippedUVsLength = uvIndex + clipOutputCount * 2;
+          for (let ii = 0;ii < clipOutputLength; ii += 2, s += stride, uvIndex += 2) {
+            const x = clipOutputItems[ii], y = clipOutputItems[ii + 1];
+            cv[s] = x;
+            cv[s + 1] = y;
+            const c0 = x - x3, c1 = y - y3, a = (d0 * c0 + d1 * c1) * d, b = (d4 * c0 + d2 * c1) * d, c = 1 - a - b;
+            cu[uvIndex] = u1 * a + u2 * b + u3 * c;
+            cu[uvIndex + 1] = v1 * a + v2 * b + v3 * c;
+          }
+          s = this.clippedTrianglesLength;
+          const newLengthTriangles = s + 3 * (clipOutputCount - 2);
+          if (clippedTriangles.length < newLengthTriangles) {
+            this._clippedTrianglesTyped = new Uint16Array(newLengthTriangles * 2);
+            this._clippedTrianglesTyped.set(clippedTriangles.subarray(0, s));
+            clippedTriangles = this._clippedTrianglesTyped;
+          }
+          this.clippedTrianglesLength = newLengthTriangles;
+          const ct = clippedTriangles;
+          clipOutputCount--;
+          for (let ii = 1;ii < clipOutputCount; ii++, s += 3) {
+            ct[s] = index;
+            ct[s + 1] = index + ii;
+            ct[s + 2] = index + ii + 1;
+          }
+          index += clipOutputCount + 1;
+        } else {
+          let newLength = s + 3 * stride;
+          if (clippedVertices.length < newLength) {
+            this._clippedVerticesTyped = new Float32Array(newLength * 2);
+            this._clippedVerticesTyped.set(clippedVertices.subarray(0, s));
+            clippedVertices = this._clippedVerticesTyped;
+          }
+          clippedVertices[s] = x1;
+          clippedVertices[s + 1] = y1;
+          clippedVertices[s + stride] = x2;
+          clippedVertices[s + stride + 1] = y2;
+          clippedVertices[s + stride * 2] = x3;
+          clippedVertices[s + stride * 2 + 1] = y3;
+          const uvLength = this.clippedUVsLength + 3 * 2;
+          if (clippedUVs.length < uvLength) {
+            this._clippedUVsTyped = new Float32Array(uvLength * 2);
+            this._clippedUVsTyped.set(clippedUVs.subarray(0, this.clippedUVsLength));
+            clippedUVs = this._clippedUVsTyped;
+          }
+          const uvIndex = this.clippedUVsLength;
+          clippedUVs[uvIndex] = u1;
+          clippedUVs[uvIndex + 1] = v1;
+          clippedUVs[uvIndex + 2] = u2;
+          clippedUVs[uvIndex + 3] = v2;
+          clippedUVs[uvIndex + 4] = u3;
+          clippedUVs[uvIndex + 5] = v3;
+          this.clippedVerticesLength = newLength;
+          this.clippedUVsLength = uvLength;
+          s = this.clippedTrianglesLength;
+          newLength = s + 3;
+          if (clippedTriangles.length < newLength) {
+            this._clippedTrianglesTyped = new Uint16Array(newLength * 2);
+            this._clippedTrianglesTyped.set(clippedTriangles.subarray(0, s));
+            clippedTriangles = this._clippedTrianglesTyped;
+          }
+          const ct = clippedTriangles;
+          ct[s] = index;
+          ct[s + 1] = index + 1;
+          ct[s + 2] = index + 2;
+          index += 3;
+          this.clippedTrianglesLength = newLength;
+          break;
+        }
+      }
+    }
+    this.clippedVerticesTyped = this._clippedVerticesTyped.subarray(0, this.clippedVerticesLength);
+    this.clippedUVsTyped = this._clippedUVsTyped.subarray(0, this.clippedUVsLength);
+    this.clippedTrianglesTyped = this._clippedTrianglesTyped.subarray(0, this.clippedTrianglesLength);
+    return clipOutputItems !== null;
+  }
+  clip(x1, y1, x2, y2, x3, y3, polygon) {
+    const originalOutput = this.clipOutput;
+    let clipped = false;
+    let input, output;
+    if (polygon.length % 4 >= 2) {
+      input = this.clipOutput;
+      output = this.scratch;
+    } else {
+      input = this.scratch;
+      output = this.clipOutput;
+    }
+    const v = polygon;
+    input.length = 8;
+    const iv = input;
+    iv[0] = x1;
+    iv[1] = y1;
+    iv[2] = x2;
+    iv[3] = y2;
+    iv[4] = x3;
+    iv[5] = y3;
+    iv[6] = x1;
+    iv[7] = y1;
+    output.length = 0;
+    const last = polygon.length - 4;
+    for (let i = 0;; i += 2) {
+      const edgeX = v[i], edgeY = v[i + 1], ex = edgeX - v[i + 2], ey = edgeY - v[i + 3];
+      const outputStart = output.length;
+      const iv = input;
+      x1 = iv[0];
+      y1 = iv[1];
+      let s1 = ey * (edgeX - x1) - ex * (edgeY - y1);
+      for (let ii = 2, nn = input.length - 2;ii <= nn; ii += 2) {
+        x2 = iv[ii];
+        y2 = iv[ii + 1];
+        const s2 = ey * (edgeX - x2) - ex * (edgeY - y2);
+        if (s1 > 0) {
+          if (s2 > 0)
+            output.push(x2, y2);
+          else {
+            const ix = x2 - x1, iy = y2 - y1, t = s1 / (ix * ey - iy * ex);
+            if (t >= 0 && t <= 1) {
+              output.push(x1 + ix * t, y1 + iy * t);
+              clipped = true;
+            } else
+              output.push(x2, y2);
+          }
+        } else if (s2 > 0) {
+          const ix = x2 - x1, iy = y2 - y1, t = s1 / (ix * ey - iy * ex);
+          if (t >= 0 && t <= 1) {
+            output.push(x1 + ix * t, y1 + iy * t, x2, y2);
+            clipped = true;
+          } else
+            output.push(x2, y2);
+        } else
+          clipped = true;
+        x1 = x2;
+        y1 = y2;
+        s1 = s2;
+      }
+      if (outputStart === output.length) {
+        originalOutput.length = 0;
+        return true;
+      }
+      output.push(output[0], output[1]);
+      if (i === last)
+        break;
+      const temp = output;
+      output = input;
+      output.length = 0;
+      input = temp;
+    }
+    if (originalOutput !== output) {
+      originalOutput.length = 0;
+      for (let i = 0, n = output.length - 2;i < n; i++)
+        originalOutput[i] = output[i];
+    } else
+      originalOutput.length = originalOutput.length - 2;
+    return clipped;
+  }
+  clipInverse(x1, y1, x2, y2, x3, y3, polygon) {
+    this.inverseVertices.length = 0;
+    const vLast = polygon.length - 4;
+    let input, output;
+    if (polygon.length % 4 >= 2) {
+      input = this.clipOutput;
+      output = this.scratch;
+    } else {
+      input = this.scratch;
+      output = this.clipOutput;
+    }
+    input.length = 8;
+    let v = polygon, iv = input;
+    iv[0] = x1;
+    iv[1] = y1;
+    iv[2] = x2;
+    iv[3] = y2;
+    iv[4] = x3;
+    iv[5] = y3;
+    iv[6] = x1;
+    iv[7] = y1;
+    output.length = 0;
+    for (let i = 0;; i += 2) {
+      const edgeX = v[i], edgeY = v[i + 1], ex = edgeX - v[i + 2], ey = edgeY - v[i + 3];
+      const outputStart = output.length, fragmentStart = this.inverseVertices.length;
+      this.inverseVertices.push(0);
+      iv = input;
+      x1 = iv[0];
+      y1 = iv[1];
+      let s1 = ey * (edgeX - x1) - ex * (edgeY - y1);
+      for (let ii = 2, nn = input.length - 2;ii <= nn; ii += 2) {
+        x2 = iv[ii];
+        y2 = iv[ii + 1];
+        const s2 = ey * (edgeX - x2) - ex * (edgeY - y2);
+        if (s1 > 0) {
+          if (s2 > 0)
+            output.push(x2, y2);
+          else {
+            const ix = x2 - x1, iy = y2 - y1, t = s1 / (ix * ey - iy * ex);
+            if (t >= 0 && t <= 1) {
+              const cx = x1 + ix * t, cy = y1 + iy * t;
+              output.push(cx, cy);
+              this.inverseVertices.push(cx, cy, x2, y2);
+            } else
+              output.push(x2, y2);
+          }
+        } else if (s2 > 0) {
+          const ix = x2 - x1, iy = y2 - y1, t = s1 / (ix * ey - iy * ex);
+          if (t >= 0 && t <= 1) {
+            const cx = x1 + ix * t, cy = y1 + iy * t;
+            this.inverseVertices.push(cx, cy);
+            output.push(cx, cy, x2, y2);
+          } else
+            output.push(x2, y2);
+        } else
+          this.inverseVertices.push(x2, y2);
+        x1 = x2;
+        y1 = y2;
+        s1 = s2;
+      }
+      const fragmentSize = this.inverseVertices.length - fragmentStart - 1;
+      if (fragmentSize >= 6)
+        this.inverseVertices[fragmentStart] = fragmentSize;
+      else
+        this.inverseVertices.length = fragmentStart;
+      if (outputStart === output.length)
+        break;
+      output.push(output[0], output[1]);
+      if (i === vLast)
+        break;
+      const temp = output;
+      output = input;
+      output.length = 0;
+      input = temp;
+    }
+  }
+  makeClockwise(polygon) {
+    const v = polygon;
+    const n = polygon.length;
+    let flips = 0, noCW = true, noCCW = true;
+    let x = v[n - 2], y = v[n - 1], dx = x - v[n - 4], dy = y - v[n - 3], dir = dx !== 0 ? dx : dy, area = 0;
+    for (let i = 0;i < n; i += 2) {
+      const nx = v[i], ny = v[i + 1], ndx = nx - x, ndy = ny - y, ndir = ndx !== 0 ? ndx : ndy;
+      area += x * ny - nx * y;
+      const cross = dx * ndy - dy * ndx;
+      noCCW = noCCW && cross <= 0;
+      noCW = noCW && cross >= 0;
+      if (dir * ndir <= 0)
+        flips++;
+      x = nx;
+      y = ny;
+      dx = ndx;
+      dy = ndy;
+      dir = ndir;
+    }
+    if (area >= 0) {
+      for (let i = 0, lastX = n - 2, half = n >> 1;i < half; i += 2) {
+        const tx = v[i], ty = v[i + 1];
+        const other = lastX - i;
+        v[i] = v[other];
+        v[i + 1] = v[other + 1];
+        v[other] = tx;
+        v[other + 1] = ty;
+      }
+      return noCW && flips <= 2;
+    }
+    return noCCW && flips <= 2;
+  }
+  makeConvex(polygon) {
+    const n = polygon.length;
+    const v = polygon;
+    this.clipOutput.length = n;
+    const sorted = this.clipOutput;
+    sorted[0] = v[0];
+    sorted[1] = v[1];
+    for (let i = 2;i < n; i += 2) {
+      const x = v[i], y = v[i + 1];
+      let p = i - 2;
+      for (;p >= 0 && (sorted[p] > x || sorted[p] === x && sorted[p + 1] > y); p -= 2) {
+        sorted[p + 2] = sorted[p];
+        sorted[p + 3] = sorted[p + 1];
+      }
+      sorted[p + 2] = x;
+      sorted[p + 3] = y;
+    }
+    v[0] = sorted[0];
+    v[1] = sorted[1];
+    v[2] = sorted[2];
+    v[3] = sorted[3];
+    let s = 4;
+    for (let i = 4;i < n; i += 2, s += 2) {
+      const x = sorted[i], y = sorted[i + 1];
+      while ((v[s - 2] - v[s - 4]) * (y - v[s - 3]) - (v[s - 1] - v[s - 3]) * (x - v[s - 4]) >= 0) {
+        s -= 2;
+        if (s === 2)
+          break;
+      }
+      v[s] = x;
+      v[s + 1] = y;
+    }
+    v[s] = sorted[n - 4];
+    v[s + 1] = sorted[n - 3];
+    const t = s;
+    s += 2;
+    for (let i = n - 6;i >= 0; i -= 2, s += 2) {
+      const x = sorted[i], y = sorted[i + 1];
+      while ((v[s - 2] - v[s - 4]) * (y - v[s - 3]) - (v[s - 1] - v[s - 3]) * (x - v[s - 4]) >= 0) {
+        s -= 2;
+        if (s === t)
+          break;
+      }
+      v[s] = x;
+      v[s + 1] = y;
+    }
+    polygon.length = s - 2;
+  }
+}
+// node_modules/spine-webgl-4.3/node_modules/@esotericsoftware/spine-core/dist/SkeletonJson.js
+class SkeletonJson3 {
+  attachmentLoader;
+  scale = 1;
+  linkedMeshes = [];
+  constructor(attachmentLoader) {
+    this.attachmentLoader = attachmentLoader;
+  }
+  readSkeletonData(json) {
+    const scale = this.scale;
+    const skeletonData = new SkeletonData3;
+    const root = typeof json === "string" ? JSON.parse(json) : json;
+    const skeletonMap = root.skeleton;
+    if (skeletonMap) {
+      skeletonData.hash = skeletonMap.hash;
+      skeletonData.version = skeletonMap.spine;
+      skeletonData.x = skeletonMap.x;
+      skeletonData.y = skeletonMap.y;
+      skeletonData.width = skeletonMap.width;
+      skeletonData.height = skeletonMap.height;
+      skeletonData.referenceScale = getValue2(skeletonMap, "referenceScale", 100) * scale;
+      skeletonData.fps = skeletonMap.fps;
+      skeletonData.imagesPath = skeletonMap.images ?? null;
+      skeletonData.audioPath = skeletonMap.audio ?? null;
+    }
+    if (root.bones) {
+      for (let i = 0;i < root.bones.length; i++) {
+        const boneMap = root.bones[i];
+        let parent = null;
+        const parentName = getValue2(boneMap, "parent", null);
+        if (parentName)
+          parent = skeletonData.findBone(parentName);
+        const data = new BoneData3(skeletonData.bones.length, boneMap.name, parent);
+        data.length = getValue2(boneMap, "length", 0) * scale;
+        const setup = data.setupPose;
+        setup.x = getValue2(boneMap, "x", 0) * scale;
+        setup.y = getValue2(boneMap, "y", 0) * scale;
+        setup.rotation = getValue2(boneMap, "rotation", 0);
+        setup.scaleX = getValue2(boneMap, "scaleX", 1);
+        setup.scaleY = getValue2(boneMap, "scaleY", 1);
+        setup.shearX = getValue2(boneMap, "shearX", 0);
+        setup.shearY = getValue2(boneMap, "shearY", 0);
+        setup.inherit = Utils3.enumValue(Inherit, getValue2(boneMap, "inherit", "Normal"));
+        data.skinRequired = getValue2(boneMap, "skin", false);
+        const color = getValue2(boneMap, "color", null);
+        if (color)
+          data.color.setFromString(color);
+        data.icon = getValue2(boneMap, "icon", undefined);
+        data.iconSize = getValue2(boneMap, "iconSize", 1);
+        data.iconRotation = getValue2(boneMap, "iconRotation", 0);
+        skeletonData.bones.push(data);
+      }
+    }
+    if (root.slots) {
+      for (let i = 0;i < root.slots.length; i++) {
+        const slotMap = root.slots[i];
+        const slotName = slotMap.name;
+        const boneData = skeletonData.findBone(slotMap.bone);
+        if (!boneData)
+          throw new Error(`Couldn't find bone ${slotMap.bone} for slot ${slotName}`);
+        const data = new SlotData3(skeletonData.slots.length, slotName, boneData);
+        const color = getValue2(slotMap, "color", null);
+        if (color)
+          data.setupPose.color.setFromString(color);
+        const dark = getValue2(slotMap, "dark", null);
+        if (dark)
+          data.setupPose.darkColor = Color2.fromString(dark);
+        data.attachmentName = getValue2(slotMap, "attachment", null);
+        data.blendMode = Utils3.enumValue(BlendMode2, getValue2(slotMap, "blend", "normal"));
+        data.visible = getValue2(slotMap, "visible", true);
+        skeletonData.slots.push(data);
+      }
+    }
+    if (root.constraints) {
+      for (const constraintMap of root.constraints) {
+        const name = constraintMap.name;
+        const skinRequired = getValue2(constraintMap, "skin", false);
+        switch (getValue2(constraintMap, "type", false)) {
+          case "ik": {
+            const data = new IkConstraintData3(name);
+            data.skinRequired = skinRequired;
+            for (let ii = 0;ii < constraintMap.bones.length; ii++) {
+              const bone = skeletonData.findBone(constraintMap.bones[ii]);
+              if (!bone)
+                throw new Error(`Couldn't find bone ${constraintMap.bones[ii]} for IK constraint ${name}.`);
+              data.bones.push(bone);
+            }
+            const targetName = constraintMap.target;
+            const target = skeletonData.findBone(targetName);
+            if (!target)
+              throw new Error(`Couldn't find target bone ${targetName} for IK constraint ${name}.`);
+            data.target = target;
+            const scaleY = getValue2(constraintMap, "scaleY", null);
+            if (scaleY != null)
+              data.scaleYMode = Utils3.enumValue(ScaleYMode, scaleY);
+            const setup = data.setupPose;
+            setup.mix = getValue2(constraintMap, "mix", 1);
+            setup.softness = getValue2(constraintMap, "softness", 0) * scale;
+            setup.bendDirection = getValue2(constraintMap, "bendPositive", true) ? 1 : -1;
+            setup.compress = getValue2(constraintMap, "compress", false);
+            setup.stretch = getValue2(constraintMap, "stretch", false);
+            skeletonData.constraints.push(data);
+            break;
+          }
+          case "transform": {
+            const data = new TransformConstraintData3(name);
+            data.skinRequired = skinRequired;
+            for (let ii = 0;ii < constraintMap.bones.length; ii++) {
+              const boneName = constraintMap.bones[ii];
+              const bone = skeletonData.findBone(boneName);
+              if (!bone)
+                throw new Error(`Couldn't find bone ${boneName} for transform constraint ${constraintMap.name}.`);
+              data.bones.push(bone);
+            }
+            const sourceName = constraintMap.source;
+            const source = skeletonData.findBone(sourceName);
+            if (!source)
+              throw new Error(`Couldn't find source bone ${sourceName} for transform constraint ${constraintMap.name}.`);
+            data.source = source;
+            data.localSource = getValue2(constraintMap, "localSource", false);
+            data.localTarget = getValue2(constraintMap, "localTarget", false);
+            data.additive = getValue2(constraintMap, "additive", false);
+            data.clamp = getValue2(constraintMap, "clamp", false);
+            let rotate = false, x = false, y = false, scaleX = false, scaleY = false, shearY = false;
+            const fromEntries = Object.entries(getValue2(constraintMap, "properties", {}));
+            for (const [name, fromEntry] of fromEntries) {
+              const from = this.fromProperty(name);
+              const fromScale = this.propertyScale(name, scale);
+              from.offset = getValue2(fromEntry, "offset", 0) * fromScale;
+              const toEntries = Object.entries(getValue2(fromEntry, "to", {}));
+              for (const [name, toEntry] of toEntries) {
+                let toScale = 1;
+                let to;
+                switch (name) {
+                  case "rotate": {
+                    rotate = true;
+                    to = new ToRotate;
+                    break;
+                  }
+                  case "x": {
+                    x = true;
+                    to = new ToX;
+                    toScale = scale;
+                    break;
+                  }
+                  case "y": {
+                    y = true;
+                    to = new ToY;
+                    toScale = scale;
+                    break;
+                  }
+                  case "scaleX": {
+                    scaleX = true;
+                    to = new ToScaleX;
+                    break;
+                  }
+                  case "scaleY": {
+                    scaleY = true;
+                    to = new ToScaleY;
+                    break;
+                  }
+                  case "shearY": {
+                    shearY = true;
+                    to = new ToShearY;
+                    break;
+                  }
+                  default:
+                    throw new Error(`Invalid transform constraint to property: ${name}`);
+                }
+                to.offset = getValue2(toEntry, "offset", 0) * toScale;
+                to.max = getValue2(toEntry, "max", 1) * toScale;
+                to.scale = getValue2(toEntry, "scale", 1) * toScale / fromScale;
+                from.to.push(to);
+              }
+              if (from.to.length > 0)
+                data.properties.push(from);
+            }
+            data.offsets[TransformConstraintData3.ROTATION] = getValue2(constraintMap, "rotation", 0);
+            data.offsets[TransformConstraintData3.X] = getValue2(constraintMap, "x", 0) * scale;
+            data.offsets[TransformConstraintData3.Y] = getValue2(constraintMap, "y", 0) * scale;
+            data.offsets[TransformConstraintData3.SCALEX] = getValue2(constraintMap, "scaleX", 0);
+            data.offsets[TransformConstraintData3.SCALEY] = getValue2(constraintMap, "scaleY", 0);
+            data.offsets[TransformConstraintData3.SHEARY] = getValue2(constraintMap, "shearY", 0);
+            const setup = data.setupPose;
+            if (rotate)
+              setup.mixRotate = getValue2(constraintMap, "mixRotate", 1);
+            if (x)
+              setup.mixX = getValue2(constraintMap, "mixX", 1);
+            if (y)
+              setup.mixY = getValue2(constraintMap, "mixY", setup.mixX);
+            if (scaleX)
+              setup.mixScaleX = getValue2(constraintMap, "mixScaleX", 1);
+            if (scaleY)
+              setup.mixScaleY = getValue2(constraintMap, "mixScaleY", setup.mixScaleX);
+            if (shearY)
+              setup.mixShearY = getValue2(constraintMap, "mixShearY", 1);
+            skeletonData.constraints.push(data);
+            break;
+          }
+          case "path": {
+            const data = new PathConstraintData3(name);
+            data.skinRequired = skinRequired;
+            for (let ii = 0;ii < constraintMap.bones.length; ii++) {
+              const boneName = constraintMap.bones[ii];
+              const bone = skeletonData.findBone(boneName);
+              if (!bone)
+                throw new Error(`Couldn't find bone ${boneName} for path constraint ${constraintMap.name}.`);
+              data.bones.push(bone);
+            }
+            const slotName = constraintMap.slot;
+            const slot = skeletonData.findSlot(slotName);
+            if (!slot)
+              throw new Error(`Couldn't find slot ${slotName} for path constraint ${constraintMap.name}.`);
+            data.slot = slot;
+            data.positionMode = Utils3.enumValue(PositionMode2, getValue2(constraintMap, "positionMode", "Percent"));
+            data.spacingMode = Utils3.enumValue(SpacingMode2, getValue2(constraintMap, "spacingMode", "Length"));
+            data.rotateMode = Utils3.enumValue(RotateMode2, getValue2(constraintMap, "rotateMode", "Tangent"));
+            data.offsetRotation = getValue2(constraintMap, "rotation", 0);
+            const setup = data.setupPose;
+            setup.position = getValue2(constraintMap, "position", 0);
+            if (data.positionMode === PositionMode2.Fixed)
+              setup.position *= scale;
+            setup.spacing = getValue2(constraintMap, "spacing", 0);
+            if (data.spacingMode === SpacingMode2.Length || data.spacingMode === SpacingMode2.Fixed)
+              setup.spacing *= scale;
+            setup.mixRotate = getValue2(constraintMap, "mixRotate", 1);
+            setup.mixX = getValue2(constraintMap, "mixX", 1);
+            setup.mixY = getValue2(constraintMap, "mixY", setup.mixX);
+            skeletonData.constraints.push(data);
+            break;
+          }
+          case "physics": {
+            const data = new PhysicsConstraintData(name);
+            data.skinRequired = skinRequired;
+            const boneName = constraintMap.bone;
+            const bone = skeletonData.findBone(boneName);
+            if (bone == null)
+              throw new Error(`Physics bone not found: ${boneName}`);
+            data.bone = bone;
+            data.x = getValue2(constraintMap, "x", 0);
+            data.y = getValue2(constraintMap, "y", 0);
+            data.rotate = getValue2(constraintMap, "rotate", 0);
+            data.scaleX = getValue2(constraintMap, "scaleX", 0);
+            const scaleY = getValue2(constraintMap, "scaleY", null);
+            if (scaleY != null)
+              data.scaleYMode = Utils3.enumValue(ScaleYMode, scaleY);
+            data.shearX = getValue2(constraintMap, "shearX", 0);
+            data.limit = getValue2(constraintMap, "limit", 5000) * scale;
+            data.step = 1 / getValue2(constraintMap, "fps", 60);
+            const setup = data.setupPose;
+            setup.inertia = getValue2(constraintMap, "inertia", 0.5);
+            setup.strength = getValue2(constraintMap, "strength", 100);
+            setup.damping = getValue2(constraintMap, "damping", 0.85);
+            setup.massInverse = 1 / getValue2(constraintMap, "mass", 1);
+            setup.wind = getValue2(constraintMap, "wind", 0);
+            setup.gravity = getValue2(constraintMap, "gravity", 0);
+            setup.mix = getValue2(constraintMap, "mix", 1);
+            data.inertiaGlobal = getValue2(constraintMap, "inertiaGlobal", false);
+            data.strengthGlobal = getValue2(constraintMap, "strengthGlobal", false);
+            data.dampingGlobal = getValue2(constraintMap, "dampingGlobal", false);
+            data.massGlobal = getValue2(constraintMap, "massGlobal", false);
+            data.windGlobal = getValue2(constraintMap, "windGlobal", false);
+            data.gravityGlobal = getValue2(constraintMap, "gravityGlobal", false);
+            data.mixGlobal = getValue2(constraintMap, "mixGlobal", false);
+            skeletonData.constraints.push(data);
+            break;
+          }
+          case "slider": {
+            const data = new SliderData(name);
+            data.skinRequired = skinRequired;
+            data.additive = getValue2(constraintMap, "additive", false);
+            data.loop = getValue2(constraintMap, "loop", false);
+            data.setupPose.mix = getValue2(constraintMap, "mix", 1);
+            const boneName = constraintMap.bone;
+            if (boneName) {
+              data.bone = skeletonData.findBone(boneName);
+              if (!data.bone)
+                throw new Error(`Slider bone not found: ${boneName}`);
+              const property = constraintMap.property;
+              data.property = this.fromProperty(property);
+              const propertyScale = this.propertyScale(property, scale);
+              data.property.offset = getValue2(constraintMap, "from", 0) * propertyScale;
+              data.offset = getValue2(constraintMap, "to", 0);
+              data.scale = getValue2(constraintMap, "scale", 1) / propertyScale;
+              data.max = getValue2(constraintMap, "max", 0);
+              data.local = getValue2(constraintMap, "local", false);
+            } else
+              data.setupPose.time = getValue2(constraintMap, "time", 0);
+            skeletonData.constraints.push(data);
+            break;
+          }
+        }
+      }
+    }
+    if (root.skins) {
+      for (let i = 0;i < root.skins.length; i++) {
+        const skinMap = root.skins[i];
+        const skin = new Skin3(skinMap.name);
+        if (skinMap.bones) {
+          for (let ii = 0;ii < skinMap.bones.length; ii++) {
+            const boneName = skinMap.bones[ii];
+            const bone = skeletonData.findBone(boneName);
+            if (!bone)
+              throw new Error(`Couldn't find bone ${boneName} for skin ${skinMap.name}.`);
+            skin.bones.push(bone);
+          }
+        }
+        if (skinMap.ik) {
+          for (let ii = 0;ii < skinMap.ik.length; ii++) {
+            const constraintName = skinMap.ik[ii];
+            const constraint = skeletonData.findConstraint(constraintName, IkConstraintData3);
+            if (!constraint)
+              throw new Error(`Couldn't find IK constraint ${constraintName} for skin ${skinMap.name}.`);
+            skin.constraints.push(constraint);
+          }
+        }
+        if (skinMap.transform) {
+          for (let ii = 0;ii < skinMap.transform.length; ii++) {
+            const constraintName = skinMap.transform[ii];
+            const constraint = skeletonData.findConstraint(constraintName, TransformConstraintData3);
+            if (!constraint)
+              throw new Error(`Couldn't find transform constraint ${constraintName} for skin ${skinMap.name}.`);
+            skin.constraints.push(constraint);
+          }
+        }
+        if (skinMap.path) {
+          for (let ii = 0;ii < skinMap.path.length; ii++) {
+            const constraintName = skinMap.path[ii];
+            const constraint = skeletonData.findConstraint(constraintName, PathConstraintData3);
+            if (!constraint)
+              throw new Error(`Couldn't find path constraint ${constraintName} for skin ${skinMap.name}.`);
+            skin.constraints.push(constraint);
+          }
+        }
+        if (skinMap.physics) {
+          for (let ii = 0;ii < skinMap.physics.length; ii++) {
+            const constraintName = skinMap.physics[ii];
+            const constraint = skeletonData.findConstraint(constraintName, PhysicsConstraintData);
+            if (!constraint)
+              throw new Error(`Couldn't find physics constraint ${constraintName} for skin ${skinMap.name}.`);
+            skin.constraints.push(constraint);
+          }
+        }
+        if (skinMap.slider) {
+          for (let ii = 0;ii < skinMap.slider.length; ii++) {
+            const constraintName = skinMap.slider[ii];
+            const constraint = skeletonData.findConstraint(constraintName, SliderData);
+            if (!constraint)
+              throw new Error(`Couldn't find slider constraint ${constraintName} for skin ${skinMap.name}.`);
+            skin.constraints.push(constraint);
+          }
+        }
+        for (const slotName in skinMap.attachments) {
+          const slot = skeletonData.findSlot(slotName);
+          if (!slot)
+            throw new Error(`Couldn't find skin slot ${slotName} for skin ${skinMap.name}.`);
+          const slotMap = skinMap.attachments[slotName];
+          for (const entryName in slotMap) {
+            const attachment = this.readAttachment(slotMap[entryName], skin, slot.index, entryName, skeletonData);
+            if (attachment)
+              skin.setAttachment(slot.index, entryName, attachment);
+          }
+        }
+        skeletonData.skins.push(skin);
+        if (skin.name === "default")
+          skeletonData.defaultSkin = skin;
+      }
+    }
+    for (let i = 0, n = this.linkedMeshes.length;i < n; i++) {
+      const linkedMesh = this.linkedMeshes[i];
+      const skin = !linkedMesh.skin ? skeletonData.defaultSkin : skeletonData.findSkin(linkedMesh.skin);
+      if (!skin)
+        throw new Error(`Skin not found: ${linkedMesh.skin}`);
+      const source = skin.getAttachment(linkedMesh.sourceIndex, linkedMesh.source);
+      if (!source)
+        throw new Error(`Source mesh not found: ${linkedMesh.source}`);
+      linkedMesh.mesh.timelineAttachment = linkedMesh.inheritTimelines ? source : linkedMesh.mesh;
+      linkedMesh.mesh.setSourceMesh(source);
+      linkedMesh.mesh.updateSequence();
+      outer:
+        if (linkedMesh.inheritTimelines && linkedMesh.slotIndex !== linkedMesh.sourceIndex) {
+          const slots = source.timelineSlots;
+          for (const existing of slots)
+            if (existing === linkedMesh.slotIndex)
+              break outer;
+          const newSlots = [...slots];
+          newSlots[slots.length] = linkedMesh.slotIndex;
+          source.timelineSlots = newSlots;
+        }
+    }
+    this.linkedMeshes.length = 0;
+    if (root.events) {
+      for (const eventName in root.events) {
+        const eventMap = root.events[eventName];
+        const data = new EventData3(eventName);
+        const setup = data.setupPose;
+        setup.intValue = getValue2(eventMap, "int", 0);
+        setup.floatValue = getValue2(eventMap, "float", 0);
+        setup.stringValue = getValue2(eventMap, "string", "");
+        data._audioPath = getValue2(eventMap, "audio", null);
+        if (data.audioPath) {
+          setup.volume = getValue2(eventMap, "volume", setup.volume);
+          setup.balance = getValue2(eventMap, "balance", setup.balance);
+        }
+        skeletonData.events.push(data);
+      }
+    }
+    if (root.animations) {
+      for (const animationName in root.animations) {
+        const animationMap = root.animations[animationName];
+        this.readAnimation(animationMap, animationName, skeletonData);
+      }
+    }
+    if (root.constraints) {
+      for (const animationName in root.constraints) {
+        const animationMap = root.constraints[animationName];
+        if (animationMap.type === "slider") {
+          const data = skeletonData.findConstraint(animationMap.name, SliderData);
+          const animationName = animationMap.animation;
+          const animation = skeletonData.findAnimation(animationName);
+          if (!animation)
+            throw new Error(`Slider animation not found: ${animationName}`);
+          data.animation = animation;
+        }
+      }
+    }
+    return skeletonData;
+  }
+  fromProperty(type) {
+    let from;
+    switch (type) {
+      case "rotate":
+        from = new FromRotate;
+        break;
+      case "x":
+        from = new FromX;
+        break;
+      case "y":
+        from = new FromY;
+        break;
+      case "scaleX":
+        from = new FromScaleX;
+        break;
+      case "scaleY":
+        from = new FromScaleY;
+        break;
+      case "shearY":
+        from = new FromShearY;
+        break;
+      default:
+        throw new Error(`Invalid transform constraint from property: ${type}`);
+    }
+    return from;
+  }
+  propertyScale(type, scale) {
+    switch (type) {
+      case "x":
+      case "y":
+        return scale;
+      default:
+        return 1;
+    }
+  }
+  readAttachment(map, skin, slotIndex, placeholder, skeletonData) {
+    const scale = this.scale;
+    const name = getValue2(map, "name", placeholder);
+    switch (getValue2(map, "type", "region")) {
+      case "region": {
+        const path = getValue2(map, "path", name);
+        const sequence = this.readSequence(getValue2(map, "sequence", null));
+        const region = this.attachmentLoader.newRegionAttachment(skin, placeholder, name, path, sequence);
+        if (!region)
+          return null;
+        region.path = path;
+        region.x = getValue2(map, "x", 0) * scale;
+        region.y = getValue2(map, "y", 0) * scale;
+        region.scaleX = getValue2(map, "scaleX", 1);
+        region.scaleY = getValue2(map, "scaleY", 1);
+        region.rotation = getValue2(map, "rotation", 0);
+        region.width = map.width * scale;
+        region.height = map.height * scale;
+        const color = getValue2(map, "color", null);
+        if (color)
+          region.color.setFromString(color);
+        region.updateSequence();
+        return region;
+      }
+      case "boundingbox": {
+        const box = this.attachmentLoader.newBoundingBoxAttachment(skin, placeholder, name);
+        if (!box)
+          return null;
+        this.readVertices(map, box, map.vertexCount << 1);
+        const color = getValue2(map, "color", null);
+        if (color)
+          box.color.setFromString(color);
+        return box;
+      }
+      case "mesh":
+      case "linkedmesh": {
+        const path = getValue2(map, "path", name);
+        const sequence = this.readSequence(getValue2(map, "sequence", null));
+        const mesh = this.attachmentLoader.newMeshAttachment(skin, placeholder, name, path, sequence);
+        if (!mesh)
+          return null;
+        mesh.path = path;
+        const color = getValue2(map, "color", null);
+        if (color)
+          mesh.color.setFromString(color);
+        mesh.width = getValue2(map, "width", 0) * scale;
+        mesh.height = getValue2(map, "height", 0) * scale;
+        const source = getValue2(map, "source", null);
+        if (source) {
+          let sourceIndex = slotIndex;
+          const slot = getValue2(map, "slot", null);
+          if (slot) {
+            const sourceSlot = skeletonData.findSlot(slot);
+            if (!sourceSlot)
+              throw new Error(`Source mesh slot not found: ${slot}`);
+            sourceIndex = sourceSlot.index;
+          }
+          this.linkedMeshes.push(new LinkedMesh4(mesh, getValue2(map, "skin", null), slotIndex, sourceIndex, source, getValue2(map, "timelines", true)));
+          return mesh;
+        }
+        const uvs = map.uvs;
+        this.readVertices(map, mesh, uvs.length);
+        mesh.triangles = map.triangles;
+        mesh.regionUVs = uvs;
+        mesh.edges = getValue2(map, "edges", null);
+        mesh.hullLength = getValue2(map, "hull", 0) * 2;
+        mesh.updateSequence();
+        return mesh;
+      }
+      case "path": {
+        const path = this.attachmentLoader.newPathAttachment(skin, placeholder, name);
+        if (!path)
+          return null;
+        path.closed = getValue2(map, "closed", false);
+        path.constantSpeed = getValue2(map, "constantSpeed", true);
+        const vertexCount = map.vertexCount;
+        this.readVertices(map, path, vertexCount << 1);
+        const lengths = Utils3.newArray(vertexCount / 3, 0);
+        for (let i = 0;i < map.lengths.length; i++)
+          lengths[i] = map.lengths[i] * scale;
+        path.lengths = lengths;
+        const color = getValue2(map, "color", null);
+        if (color)
+          path.color.setFromString(color);
+        return path;
+      }
+      case "point": {
+        const point = this.attachmentLoader.newPointAttachment(skin, placeholder, name);
+        if (!point)
+          return null;
+        point.x = getValue2(map, "x", 0) * scale;
+        point.y = getValue2(map, "y", 0) * scale;
+        point.rotation = getValue2(map, "rotation", 0);
+        const color = getValue2(map, "color", null);
+        if (color)
+          point.color.setFromString(color);
+        return point;
+      }
+      case "clipping": {
+        const clip = this.attachmentLoader.newClippingAttachment(skin, placeholder, name);
+        if (!clip)
+          return null;
+        const end = getValue2(map, "end", null);
+        if (end)
+          clip.endSlot = skeletonData.findSlot(end);
+        clip.convex = getValue2(map, "convex", false);
+        clip.inverse = getValue2(map, "inverse", false);
+        const vertexCount = map.vertexCount;
+        this.readVertices(map, clip, vertexCount << 1);
+        const color = getValue2(map, "color", null);
+        if (color)
+          clip.color.setFromString(color);
+        return clip;
+      }
+    }
+    return null;
+  }
+  readSequence(map) {
+    if (map == null)
+      return new Sequence2(1, false);
+    const sequence = new Sequence2(getValue2(map, "count", 0), true);
+    sequence.start = getValue2(map, "start", 1);
+    sequence.digits = getValue2(map, "digits", 0);
+    sequence.setupIndex = getValue2(map, "setup", 0);
+    return sequence;
+  }
+  readVertices(map, attachment, verticesLength) {
+    const scale = this.scale;
+    attachment.worldVerticesLength = verticesLength;
+    const vertices = map.vertices;
+    if (verticesLength === vertices.length) {
+      const scaledVertices = Utils3.toFloatArray(vertices);
+      if (scale !== 1) {
+        for (let i = 0, n = vertices.length;i < n; i++)
+          scaledVertices[i] *= scale;
+      }
+      attachment.vertices = scaledVertices;
+      return;
+    }
+    const weights = [];
+    const bones = [];
+    for (let i = 0, n = vertices.length;i < n; ) {
+      const boneCount = vertices[i++];
+      bones.push(boneCount);
+      for (let nn = i + boneCount * 4;i < nn; i += 4) {
+        bones.push(vertices[i]);
+        weights.push(vertices[i + 1] * scale);
+        weights.push(vertices[i + 2] * scale);
+        weights.push(vertices[i + 3]);
+      }
+    }
+    attachment.bones = bones;
+    attachment.vertices = Utils3.toFloatArray(weights);
+  }
+  readAnimation(map, name, skeletonData) {
+    const scale = this.scale;
+    const timelines = [];
+    if (map.slots) {
+      for (const slotName in map.slots) {
+        const slotMap = map.slots[slotName];
+        const slot = skeletonData.findSlot(slotName);
+        if (!slot)
+          throw new Error(`Slot not found: ${slotName}`);
+        const slotIndex = slot.index;
+        for (const timelineName in slotMap) {
+          const timelineMap = slotMap[timelineName];
+          if (!timelineMap)
+            continue;
+          const frames = timelineMap.length;
+          switch (timelineName) {
+            case "attachment": {
+              const timeline = new AttachmentTimeline2(frames, slotIndex);
+              for (let frame = 0;frame < frames; frame++) {
+                const keyMap = timelineMap[frame];
+                timeline.setFrame(frame, getValue2(keyMap, "time", 0), getValue2(keyMap, "name", null));
+              }
+              timelines.push(timeline);
+              break;
+            }
+            case "rgba": {
+              const timeline = new RGBATimeline2(frames, frames << 2, slotIndex);
+              let keyMap = timelineMap[0];
+              let time = getValue2(keyMap, "time", 0);
+              let color = Color2.fromString(keyMap.color);
+              for (let frame = 0, bezier = 0;; frame++) {
+                timeline.setFrame(frame, time, color.r, color.g, color.b, color.a);
+                const nextMap = timelineMap[frame + 1];
+                if (!nextMap) {
+                  timeline.shrink(bezier);
+                  break;
+                }
+                const time2 = getValue2(nextMap, "time", 0);
+                const newColor = Color2.fromString(nextMap.color);
+                const curve = keyMap.curve;
+                if (curve) {
+                  bezier = readCurve2(curve, timeline, bezier, frame, 0, time, time2, color.r, newColor.r, 1);
+                  bezier = readCurve2(curve, timeline, bezier, frame, 1, time, time2, color.g, newColor.g, 1);
+                  bezier = readCurve2(curve, timeline, bezier, frame, 2, time, time2, color.b, newColor.b, 1);
+                  bezier = readCurve2(curve, timeline, bezier, frame, 3, time, time2, color.a, newColor.a, 1);
+                }
+                time = time2;
+                color = newColor;
+                keyMap = nextMap;
+              }
+              timelines.push(timeline);
+              break;
+            }
+            case "rgb": {
+              const timeline = new RGBTimeline2(frames, frames * 3, slotIndex);
+              let keyMap = timelineMap[0];
+              let time = getValue2(keyMap, "time", 0);
+              let color = Color2.fromString(keyMap.color);
+              for (let frame = 0, bezier = 0;; frame++) {
+                timeline.setFrame(frame, time, color.r, color.g, color.b);
+                const nextMap = timelineMap[frame + 1];
+                if (!nextMap) {
+                  timeline.shrink(bezier);
+                  break;
+                }
+                const time2 = getValue2(nextMap, "time", 0);
+                const newColor = Color2.fromString(nextMap.color);
+                const curve = keyMap.curve;
+                if (curve) {
+                  bezier = readCurve2(curve, timeline, bezier, frame, 0, time, time2, color.r, newColor.r, 1);
+                  bezier = readCurve2(curve, timeline, bezier, frame, 1, time, time2, color.g, newColor.g, 1);
+                  bezier = readCurve2(curve, timeline, bezier, frame, 2, time, time2, color.b, newColor.b, 1);
+                }
+                time = time2;
+                color = newColor;
+                keyMap = nextMap;
+              }
+              timelines.push(timeline);
+              break;
+            }
+            case "alpha": {
+              readTimeline14(timelines, timelineMap, new AlphaTimeline2(frames, frames, slotIndex), 0, 1);
+              break;
+            }
+            case "rgba2": {
+              const timeline = new RGBA2Timeline2(frames, frames * 7, slotIndex);
+              let keyMap = timelineMap[0];
+              let time = getValue2(keyMap, "time", 0);
+              let color = Color2.fromString(keyMap.light);
+              let color2 = Color2.fromString(keyMap.dark);
+              for (let frame = 0, bezier = 0;; frame++) {
+                timeline.setFrame(frame, time, color.r, color.g, color.b, color.a, color2.r, color2.g, color2.b);
+                const nextMap = timelineMap[frame + 1];
+                if (!nextMap) {
+                  timeline.shrink(bezier);
+                  break;
+                }
+                const time2 = getValue2(nextMap, "time", 0);
+                const newColor = Color2.fromString(nextMap.light);
+                const newColor2 = Color2.fromString(nextMap.dark);
+                const curve = keyMap.curve;
+                if (curve) {
+                  bezier = readCurve2(curve, timeline, bezier, frame, 0, time, time2, color.r, newColor.r, 1);
+                  bezier = readCurve2(curve, timeline, bezier, frame, 1, time, time2, color.g, newColor.g, 1);
+                  bezier = readCurve2(curve, timeline, bezier, frame, 2, time, time2, color.b, newColor.b, 1);
+                  bezier = readCurve2(curve, timeline, bezier, frame, 3, time, time2, color.a, newColor.a, 1);
+                  bezier = readCurve2(curve, timeline, bezier, frame, 4, time, time2, color2.r, newColor2.r, 1);
+                  bezier = readCurve2(curve, timeline, bezier, frame, 5, time, time2, color2.g, newColor2.g, 1);
+                  bezier = readCurve2(curve, timeline, bezier, frame, 6, time, time2, color2.b, newColor2.b, 1);
+                }
+                time = time2;
+                color = newColor;
+                color2 = newColor2;
+                keyMap = nextMap;
+              }
+              timelines.push(timeline);
+              break;
+            }
+            case "rgb2": {
+              const timeline = new RGB2Timeline2(frames, frames * 6, slotIndex);
+              let keyMap = timelineMap[0];
+              let time = getValue2(keyMap, "time", 0);
+              let color = Color2.fromString(keyMap.light);
+              let color2 = Color2.fromString(keyMap.dark);
+              for (let frame = 0, bezier = 0;; frame++) {
+                timeline.setFrame(frame, time, color.r, color.g, color.b, color2.r, color2.g, color2.b);
+                const nextMap = timelineMap[frame + 1];
+                if (!nextMap) {
+                  timeline.shrink(bezier);
+                  break;
+                }
+                const time2 = getValue2(nextMap, "time", 0);
+                const newColor = Color2.fromString(nextMap.light);
+                const newColor2 = Color2.fromString(nextMap.dark);
+                const curve = keyMap.curve;
+                if (curve) {
+                  bezier = readCurve2(curve, timeline, bezier, frame, 0, time, time2, color.r, newColor.r, 1);
+                  bezier = readCurve2(curve, timeline, bezier, frame, 1, time, time2, color.g, newColor.g, 1);
+                  bezier = readCurve2(curve, timeline, bezier, frame, 2, time, time2, color.b, newColor.b, 1);
+                  bezier = readCurve2(curve, timeline, bezier, frame, 3, time, time2, color2.r, newColor2.r, 1);
+                  bezier = readCurve2(curve, timeline, bezier, frame, 4, time, time2, color2.g, newColor2.g, 1);
+                  bezier = readCurve2(curve, timeline, bezier, frame, 5, time, time2, color2.b, newColor2.b, 1);
+                }
+                time = time2;
+                color = newColor;
+                color2 = newColor2;
+                keyMap = nextMap;
+              }
+              timelines.push(timeline);
+              break;
+            }
+            default:
+              throw new Error(`Invalid timeline type for a slot: ${timelineMap.name} (${slotMap.name})`);
+          }
+        }
+      }
+    }
+    if (map.bones) {
+      for (const boneName in map.bones) {
+        const boneMap = map.bones[boneName];
+        const bone = skeletonData.findBone(boneName);
+        if (!bone)
+          throw new Error(`Bone not found: ${boneName}`);
+        const boneIndex = bone.index;
+        for (const timelineName in boneMap) {
+          const timelineMap = boneMap[timelineName];
+          const frames = timelineMap.length;
+          if (frames === 0)
+            continue;
+          switch (timelineName) {
+            case "rotate":
+              readTimeline14(timelines, timelineMap, new RotateTimeline2(frames, frames, boneIndex), 0, 1);
+              break;
+            case "translate":
+              readTimeline24(timelines, timelineMap, new TranslateTimeline2(frames, frames << 1, boneIndex), "x", "y", 0, scale);
+              break;
+            case "translatex":
+              readTimeline14(timelines, timelineMap, new TranslateXTimeline2(frames, frames, boneIndex), 0, scale);
+              break;
+            case "translatey":
+              readTimeline14(timelines, timelineMap, new TranslateYTimeline2(frames, frames, boneIndex), 0, scale);
+              break;
+            case "scale":
+              readTimeline24(timelines, timelineMap, new ScaleTimeline2(frames, frames << 1, boneIndex), "x", "y", 1, 1);
+              break;
+            case "scalex":
+              readTimeline14(timelines, timelineMap, new ScaleXTimeline2(frames, frames, boneIndex), 1, 1);
+              break;
+            case "scaley":
+              readTimeline14(timelines, timelineMap, new ScaleYTimeline2(frames, frames, boneIndex), 1, 1);
+              break;
+            case "shear":
+              readTimeline24(timelines, timelineMap, new ShearTimeline2(frames, frames << 1, boneIndex), "x", "y", 0, 1);
+              break;
+            case "shearx":
+              readTimeline14(timelines, timelineMap, new ShearXTimeline2(frames, frames, boneIndex), 0, 1);
+              break;
+            case "sheary":
+              readTimeline14(timelines, timelineMap, new ShearYTimeline2(frames, frames, boneIndex), 0, 1);
+              break;
+            case "inherit": {
+              const timeline = new InheritTimeline(frames, bone.index);
+              for (let frame = 0;frame < timelineMap.length; frame++) {
+                const aFrame = timelineMap[frame];
+                timeline.setFrame(frame, getValue2(aFrame, "time", 0), Utils3.enumValue(Inherit, getValue2(aFrame, "inherit", "Normal")));
+              }
+              timelines.push(timeline);
+              break;
+            }
+            default:
+              throw new Error(`Invalid timeline type for a bone: ${timelineMap.name} (${boneMap.name})`);
+          }
+        }
+      }
+    }
+    if (map.ik) {
+      for (const constraintName in map.ik) {
+        const constraintMap = map.ik[constraintName];
+        let keyMap = constraintMap[0];
+        if (!keyMap)
+          continue;
+        const constraint = skeletonData.findConstraint(constraintName, IkConstraintData3);
+        if (!constraint)
+          throw new Error(`IK Constraint not found: ${constraintName}`);
+        const timeline = new IkConstraintTimeline2(constraintMap.length, constraintMap.length << 1, skeletonData.constraints.indexOf(constraint));
+        let time = getValue2(keyMap, "time", 0);
+        let mix = getValue2(keyMap, "mix", 1);
+        let softness = getValue2(keyMap, "softness", 0) * scale;
+        for (let frame = 0, bezier = 0;; frame++) {
+          timeline.setFrame(frame, time, mix, softness, getValue2(keyMap, "bendPositive", true) ? 1 : -1, getValue2(keyMap, "compress", false), getValue2(keyMap, "stretch", false));
+          const nextMap = constraintMap[frame + 1];
+          if (!nextMap) {
+            timeline.shrink(bezier);
+            break;
+          }
+          const time2 = getValue2(nextMap, "time", 0);
+          const mix2 = getValue2(nextMap, "mix", 1);
+          const softness2 = getValue2(nextMap, "softness", 0) * scale;
+          const curve = keyMap.curve;
+          if (curve) {
+            bezier = readCurve2(curve, timeline, bezier, frame, 0, time, time2, mix, mix2, 1);
+            bezier = readCurve2(curve, timeline, bezier, frame, 1, time, time2, softness, softness2, scale);
+          }
+          time = time2;
+          mix = mix2;
+          softness = softness2;
+          keyMap = nextMap;
+        }
+        timelines.push(timeline);
+      }
+    }
+    if (map.transform) {
+      for (const constraintName in map.transform) {
+        const timelineMap = map.transform[constraintName];
+        let keyMap = timelineMap[0];
+        if (!keyMap)
+          continue;
+        const constraint = skeletonData.findConstraint(constraintName, TransformConstraintData3);
+        if (!constraint)
+          throw new Error(`Transform constraint not found: ${constraintName}`);
+        const timeline = new TransformConstraintTimeline2(timelineMap.length, timelineMap.length * 6, skeletonData.constraints.indexOf(constraint));
+        let time = getValue2(keyMap, "time", 0);
+        let mixRotate = getValue2(keyMap, "mixRotate", 1);
+        let mixX = getValue2(keyMap, "mixX", 1), mixY = getValue2(keyMap, "mixY", mixX);
+        let mixScaleX = getValue2(keyMap, "mixScaleX", 1), mixScaleY = getValue2(keyMap, "mixScaleY", 1);
+        let mixShearY = getValue2(keyMap, "mixShearY", 1);
+        for (let frame = 0, bezier = 0;; frame++) {
+          timeline.setFrame(frame, time, mixRotate, mixX, mixY, mixScaleX, mixScaleY, mixShearY);
+          const nextMap = timelineMap[frame + 1];
+          if (!nextMap) {
+            timeline.shrink(bezier);
+            break;
+          }
+          const time2 = getValue2(nextMap, "time", 0);
+          const mixRotate2 = getValue2(nextMap, "mixRotate", 1);
+          const mixX2 = getValue2(nextMap, "mixX", 1), mixY2 = getValue2(nextMap, "mixY", mixX2);
+          const mixScaleX2 = getValue2(nextMap, "mixScaleX", 1), mixScaleY2 = getValue2(nextMap, "mixScaleY", 1);
+          const mixShearY2 = getValue2(nextMap, "mixShearY", 1);
+          const curve = keyMap.curve;
+          if (curve) {
+            bezier = readCurve2(curve, timeline, bezier, frame, 0, time, time2, mixRotate, mixRotate2, 1);
+            bezier = readCurve2(curve, timeline, bezier, frame, 1, time, time2, mixX, mixX2, 1);
+            bezier = readCurve2(curve, timeline, bezier, frame, 2, time, time2, mixY, mixY2, 1);
+            bezier = readCurve2(curve, timeline, bezier, frame, 3, time, time2, mixScaleX, mixScaleX2, 1);
+            bezier = readCurve2(curve, timeline, bezier, frame, 4, time, time2, mixScaleY, mixScaleY2, 1);
+            bezier = readCurve2(curve, timeline, bezier, frame, 5, time, time2, mixShearY, mixShearY2, 1);
+          }
+          time = time2;
+          mixRotate = mixRotate2;
+          mixX = mixX2;
+          mixY = mixY2;
+          mixScaleX = mixScaleX2;
+          mixScaleY = mixScaleY2;
+          mixShearY = mixShearY2;
+          keyMap = nextMap;
+        }
+        timelines.push(timeline);
+      }
+    }
+    if (map.path) {
+      for (const constraintName in map.path) {
+        const constraintMap = map.path[constraintName];
+        const constraint = skeletonData.findConstraint(constraintName, PathConstraintData3);
+        if (!constraint)
+          throw new Error(`Path constraint not found: ${constraintName}`);
+        const index = skeletonData.constraints.indexOf(constraint);
+        for (const timelineName in constraintMap) {
+          const timelineMap = constraintMap[timelineName];
+          let keyMap = timelineMap[0];
+          if (!keyMap)
+            continue;
+          const frames = timelineMap.length;
+          switch (timelineName) {
+            case "position": {
+              const timeline = new PathConstraintPositionTimeline2(frames, frames, index);
+              readTimeline14(timelines, timelineMap, timeline, 0, constraint.positionMode === PositionMode2.Fixed ? scale : 1);
+              break;
+            }
+            case "spacing": {
+              const timeline = new PathConstraintSpacingTimeline2(frames, frames, index);
+              readTimeline14(timelines, timelineMap, timeline, 0, constraint.spacingMode === SpacingMode2.Length || constraint.spacingMode === SpacingMode2.Fixed ? scale : 1);
+              break;
+            }
+            case "mix": {
+              const timeline = new PathConstraintMixTimeline2(frames, frames * 3, index);
+              let time = getValue2(keyMap, "time", 0);
+              let mixRotate = getValue2(keyMap, "mixRotate", 1);
+              let mixX = getValue2(keyMap, "mixX", 1);
+              let mixY = getValue2(keyMap, "mixY", mixX);
+              for (let frame = 0, bezier = 0;; frame++) {
+                timeline.setFrame(frame, time, mixRotate, mixX, mixY);
+                const nextMap = timelineMap[frame + 1];
+                if (!nextMap) {
+                  timeline.shrink(bezier);
+                  break;
+                }
+                const time2 = getValue2(nextMap, "time", 0);
+                const mixRotate2 = getValue2(nextMap, "mixRotate", 1);
+                const mixX2 = getValue2(nextMap, "mixX", 1);
+                const mixY2 = getValue2(nextMap, "mixY", mixX2);
+                const curve = keyMap.curve;
+                if (curve) {
+                  bezier = readCurve2(curve, timeline, bezier, frame, 0, time, time2, mixRotate, mixRotate2, 1);
+                  bezier = readCurve2(curve, timeline, bezier, frame, 1, time, time2, mixX, mixX2, 1);
+                  bezier = readCurve2(curve, timeline, bezier, frame, 2, time, time2, mixY, mixY2, 1);
+                }
+                time = time2;
+                mixRotate = mixRotate2;
+                mixX = mixX2;
+                mixY = mixY2;
+                keyMap = nextMap;
+              }
+              timelines.push(timeline);
+              break;
+            }
+          }
+        }
+      }
+    }
+    if (map.physics) {
+      for (const constraintName in map.physics) {
+        const constraintMap = map.physics[constraintName];
+        let index = -1;
+        if (constraintName.length > 0) {
+          const constraint = skeletonData.findConstraint(constraintName, PhysicsConstraintData);
+          if (!constraint)
+            throw new Error(`Physics constraint not found: ${constraintName}`);
+          index = skeletonData.constraints.indexOf(constraint);
+        }
+        for (const timelineName in constraintMap) {
+          const timelineMap = constraintMap[timelineName];
+          let keyMap = timelineMap[0];
+          if (!keyMap)
+            continue;
+          const frames = timelineMap.length;
+          let timeline;
+          let defaultValue = 0;
+          if (timelineName === "reset") {
+            const resetTimeline = new PhysicsConstraintResetTimeline(frames, index);
+            for (let frame = 0;keyMap != null; keyMap = timelineMap[frame + 1], frame++)
+              resetTimeline.setFrame(frame, getValue2(keyMap, "time", 0));
+            timelines.push(resetTimeline);
+            continue;
+          }
+          switch (timelineName) {
+            case "inertia":
+              timeline = new PhysicsConstraintInertiaTimeline(frames, frames, index);
+              break;
+            case "strength":
+              timeline = new PhysicsConstraintStrengthTimeline(frames, frames, index);
+              break;
+            case "damping":
+              timeline = new PhysicsConstraintDampingTimeline(frames, frames, index);
+              break;
+            case "mass":
+              timeline = new PhysicsConstraintMassTimeline(frames, frames, index);
+              break;
+            case "wind":
+              timeline = new PhysicsConstraintWindTimeline(frames, frames, index);
+              break;
+            case "gravity":
+              timeline = new PhysicsConstraintGravityTimeline(frames, frames, index);
+              break;
+            case "mix": {
+              defaultValue = 1;
+              timeline = new PhysicsConstraintMixTimeline(frames, frames, index);
+              break;
+            }
+            default:
+              continue;
+          }
+          readTimeline14(timelines, timelineMap, timeline, defaultValue, 1);
+        }
+      }
+    }
+    if (map.slider) {
+      for (const constraintName in map.slider) {
+        const constraintMap = map.slider[constraintName];
+        const constraint = skeletonData.findConstraint(constraintName, SliderData);
+        if (!constraint)
+          throw new Error(`Slider not found: ${constraintName}`);
+        const index = skeletonData.constraints.indexOf(constraint);
+        for (const timelineName in constraintMap) {
+          const timelineMap = constraintMap[timelineName];
+          const keyMap = timelineMap[0];
+          if (!keyMap)
+            continue;
+          const frames = timelineMap.length;
+          switch (timelineName) {
+            case "time":
+              readTimeline14(timelines, timelineMap, new SliderTimeline(frames, frames, index), 1, 1);
+              break;
+            case "mix":
+              readTimeline14(timelines, timelineMap, new SliderMixTimeline(frames, frames, index), 1, 1);
+              break;
+          }
+        }
+      }
+    }
+    if (map.attachments) {
+      for (const attachmentsName in map.attachments) {
+        const attachmentsMap = map.attachments[attachmentsName];
+        const skin = skeletonData.findSkin(attachmentsName);
+        if (!skin)
+          throw new Error(`Skin not found: ${attachmentsName}`);
+        for (const slotMapName in attachmentsMap) {
+          const slotMap = attachmentsMap[slotMapName];
+          const slot = skeletonData.findSlot(slotMapName);
+          if (!slot)
+            throw new Error(`Attachment slot not found: ${slotMapName}`);
+          const slotIndex = slot.index;
+          for (const attachmentMapName in slotMap) {
+            const attachmentMap = slotMap[attachmentMapName];
+            const attachment = skin.getAttachment(slotIndex, attachmentMapName);
+            if (!attachment)
+              throw new Error(`Timeline attachment not found: ${attachmentMapName}`);
+            for (const timelineMapName in attachmentMap) {
+              const timelineMap = attachmentMap[timelineMapName];
+              let keyMap = timelineMap[0];
+              if (!keyMap)
+                continue;
+              if (timelineMapName === "deform") {
+                const weighted = attachment.bones;
+                const vertices = attachment.vertices;
+                const deformLength = weighted ? vertices.length / 3 * 2 : vertices.length;
+                const timeline = new DeformTimeline2(timelineMap.length, timelineMap.length, slotIndex, attachment);
+                let time = getValue2(keyMap, "time", 0);
+                for (let frame = 0, bezier = 0;; frame++) {
+                  let deform;
+                  const verticesValue = getValue2(keyMap, "vertices", null);
+                  if (!verticesValue)
+                    deform = weighted ? Utils3.newFloatArray(deformLength) : vertices;
+                  else {
+                    deform = Utils3.newFloatArray(deformLength);
+                    const start = getValue2(keyMap, "offset", 0);
+                    Utils3.arrayCopy(verticesValue, 0, deform, start, verticesValue.length);
+                    if (scale !== 1) {
+                      for (let i = start, n = i + verticesValue.length;i < n; i++)
+                        deform[i] *= scale;
+                    }
+                    if (!weighted) {
+                      for (let i = 0;i < deformLength; i++)
+                        deform[i] += vertices[i];
+                    }
+                  }
+                  timeline.setFrame(frame, time, deform);
+                  const nextMap = timelineMap[frame + 1];
+                  if (!nextMap) {
+                    timeline.shrink(bezier);
+                    break;
+                  }
+                  const time2 = getValue2(nextMap, "time", 0);
+                  const curve = keyMap.curve;
+                  if (curve)
+                    bezier = readCurve2(curve, timeline, bezier, frame, 0, time, time2, 0, 1, 1);
+                  time = time2;
+                  keyMap = nextMap;
+                }
+                timelines.push(timeline);
+              } else if (timelineMapName === "sequence") {
+                const timeline = new SequenceTimeline2(timelineMap.length, slotIndex, attachment);
+                let lastDelay = 0;
+                for (let frame = 0;frame < timelineMap.length; frame++) {
+                  const delay = getValue2(keyMap, "delay", lastDelay);
+                  const time = getValue2(keyMap, "time", 0);
+                  const mode = SequenceMode2[getValue2(keyMap, "mode", "hold")];
+                  const index = getValue2(keyMap, "index", 0);
+                  timeline.setFrame(frame, time, mode, index, delay);
+                  lastDelay = delay;
+                  keyMap = timelineMap[frame + 1];
+                }
+                timelines.push(timeline);
+              }
+            }
+          }
+        }
+      }
+    }
+    if (map.drawOrder) {
+      const timeline = new DrawOrderTimeline2(map.drawOrder.length);
+      const slotCount = skeletonData.slots.length;
+      let frame = 0;
+      for (const drawOrderMap of map.drawOrder) {
+        timeline.setFrame(frame++, getValue2(drawOrderMap, "time", 0), readDrawOrder2(skeletonData, drawOrderMap, slotCount, null));
+      }
+      timelines.push(timeline);
+    }
+    if (map.drawOrderFolder) {
+      for (const timelineMap of map.drawOrderFolder) {
+        const slotEntries = getValue2(timelineMap, "slots", []);
+        const folderSlots = new Array(slotEntries.length);
+        let ii = 0;
+        for (const slotEntry of slotEntries) {
+          const slot = skeletonData.findSlot(slotEntry);
+          if (!slot)
+            throw new Error(`Draw order folder slot not found: ${slotEntry}`);
+          folderSlots[ii++] = slot.index;
+        }
+        const drawOrderFolderEntries = getValue2(timelineMap, "keys", []);
+        const timeline = new DrawOrderFolderTimeline(drawOrderFolderEntries.length, folderSlots, skeletonData.slots.length);
+        let frame = 0;
+        for (const drawOrderFolderMap of drawOrderFolderEntries) {
+          timeline.setFrame(frame++, getValue2(drawOrderFolderMap, "time", 0), readDrawOrder2(skeletonData, drawOrderFolderMap, folderSlots.length, folderSlots));
+        }
+        timelines.push(timeline);
+      }
+    }
+    if (map.events) {
+      const timeline = new EventTimeline2(map.events.length);
+      let frame = 0;
+      for (let i = 0;i < map.events.length; i++, frame++) {
+        const eventMap = map.events[i];
+        const data = skeletonData.findEvent(eventMap.name);
+        if (!data)
+          throw new Error(`Event not found: ${eventMap.name}`);
+        const setup = data.setupPose;
+        const event = new Event3(Utils3.toSinglePrecision(getValue2(eventMap, "time", 0)), data);
+        event.intValue = getValue2(eventMap, "int", setup.intValue);
+        event.floatValue = getValue2(eventMap, "float", setup.floatValue);
+        event.stringValue = getValue2(eventMap, "string", setup.stringValue);
+        if (event.data.audioPath) {
+          event.volume = getValue2(eventMap, "volume", setup.volume);
+          event.balance = getValue2(eventMap, "balance", setup.volume);
+        }
+        timeline.setFrame(frame, event);
+      }
+      timelines.push(timeline);
+    }
+    let duration = 0;
+    for (let i = 0, n = timelines.length;i < n; i++)
+      duration = Math.max(duration, timelines[i].getDuration());
+    const animation = new Animation3(name, timelines, duration);
+    const color = getValue2(map, "color", null);
+    if (color !== null)
+      animation.color.setFromString(color);
+    skeletonData.animations.push(animation);
+  }
+}
+
+class LinkedMesh4 {
+  source;
+  skin;
+  slotIndex;
+  sourceIndex;
+  mesh;
+  inheritTimelines;
+  constructor(mesh, skin, slotIndex, sourceIndex, source, inheritTimelines) {
+    this.mesh = mesh;
+    this.skin = skin;
+    this.slotIndex = slotIndex;
+    this.sourceIndex = sourceIndex;
+    this.source = source;
+    this.inheritTimelines = inheritTimelines;
+  }
+}
+function readTimeline14(timelines, keys, timeline, defaultValue, scale) {
+  let keyMap = keys[0];
+  let time = keyMap.time ?? 0;
+  let value = (keyMap.value ?? defaultValue) * scale;
+  let bezier = 0;
+  for (let frame = 0;; frame++) {
+    timeline.setFrame(frame, time, value);
+    const nextMap = keys[frame + 1];
+    if (!nextMap) {
+      timeline.shrink(bezier);
+      timelines.push(timeline);
+      return;
+    }
+    const time2 = nextMap.time ?? 0;
+    const value2 = (nextMap.value ?? defaultValue) * scale;
+    if (keyMap.curve)
+      bezier = readCurve2(keyMap.curve, timeline, bezier, frame, 0, time, time2, value, value2, scale);
+    time = time2;
+    value = value2;
+    keyMap = nextMap;
+  }
+}
+function readTimeline24(timelines, keys, timeline, name1, name2, defaultValue, scale) {
+  let keyMap = keys[0];
+  let time = keyMap.time ?? 0;
+  let value1 = (keyMap[name1] ?? defaultValue) * scale;
+  let value2 = (keyMap[name2] ?? defaultValue) * scale;
+  let bezier = 0;
+  for (let frame = 0;; frame++) {
+    timeline.setFrame(frame, time, value1, value2);
+    const nextMap = keys[frame + 1];
+    if (!nextMap) {
+      timeline.shrink(bezier);
+      timelines.push(timeline);
+      return;
+    }
+    const time2 = nextMap.time ?? 0;
+    const nvalue1 = (nextMap[name1] ?? defaultValue) * scale;
+    const nvalue2 = (nextMap[name2] ?? defaultValue) * scale;
+    const curve = keyMap.curve;
+    if (curve) {
+      bezier = readCurve2(curve, timeline, bezier, frame, 0, time, time2, value1, nvalue1, scale);
+      bezier = readCurve2(curve, timeline, bezier, frame, 1, time, time2, value2, nvalue2, scale);
+    }
+    time = time2;
+    value1 = nvalue1;
+    value2 = nvalue2;
+    keyMap = nextMap;
+  }
+}
+function readDrawOrder2(skeletonData, keys, slotCount, folderSlots) {
+  const changes = keys.offsets;
+  if (!changes)
+    return null;
+  const drawOrder = new Array(slotCount).fill(-1);
+  const unchanged = new Array(slotCount - changes.length);
+  let originalIndex = 0, unchangedIndex = 0;
+  for (const offsetMap of changes) {
+    const slot = skeletonData.findSlot(offsetMap.slot);
+    if (slot == null)
+      throw new Error(`Draw order slot not found: ${offsetMap.slot}`);
+    let index = 0;
+    if (!folderSlots)
+      index = slot.index;
+    else {
+      index = -1;
+      for (let i = 0;i < slotCount; i++) {
+        if (folderSlots[i] === slot.index) {
+          index = i;
+          break;
+        }
+      }
+      if (index === -1)
+        throw new Error(`Slot not in folder: ${offsetMap.slot}`);
+    }
+    while (originalIndex !== index)
+      unchanged[unchangedIndex++] = originalIndex++;
+    drawOrder[originalIndex + offsetMap.offset] = originalIndex++;
+  }
+  while (originalIndex < slotCount)
+    unchanged[unchangedIndex++] = originalIndex++;
+  for (let i = slotCount - 1;i >= 0; i--)
+    if (drawOrder[i] === -1)
+      drawOrder[i] = unchanged[--unchangedIndex];
+  return drawOrder;
+}
+function readCurve2(curve, timeline, bezier, frame, value, time1, time2, value1, value2, scale) {
+  if (curve === "stepped") {
+    timeline.setStepped(frame);
+    return bezier;
+  }
+  const i = value << 2;
+  const cx1 = curve[i];
+  const cy1 = curve[i + 1] * scale;
+  const cx2 = curve[i + 2];
+  const cy2 = curve[i + 3] * scale;
+  timeline.setBezier(bezier, frame, value, time1, value1, cx1, cy1, cx2, cy2, time2, value2);
+  return bezier + 1;
+}
+function getValue2(map, property, defaultValue) {
+  return map[property] !== undefined ? map[property] : defaultValue;
+}
+// node_modules/spine-webgl-4.3/node_modules/@esotericsoftware/spine-core/dist/SkeletonPhysicsMovement.js
+class SkeletonPhysicsMovement {
+  skeleton;
+  adapter;
+  positionInheritanceFactorX = 0;
+  positionInheritanceFactorY = 0;
+  rotationInheritanceFactor = 0;
+  hasLastTransform = false;
+  lastX = 0;
+  lastY = 0;
+  lastZ = 0;
+  lastRotation = 0;
+  currentTransform = { x: 0, y: 0, z: 0, rotation: 0 };
+  currentPosition = { x: 0, y: 0, z: 0 };
+  lastPosition = { x: 0, y: 0, z: 0 };
+  constructor(skeleton, adapter, options = {}) {
+    this.skeleton = skeleton;
+    this.adapter = adapter;
+    this.positionInheritanceFactorX = options.positionInheritanceX ?? 0;
+    this.positionInheritanceFactorY = options.positionInheritanceY ?? 0;
+    this.rotationInheritanceFactor = options.rotationInheritance ?? 0;
+  }
+  get positionInheritanceX() {
+    return this.positionInheritanceFactorX;
+  }
+  get positionInheritanceY() {
+    return this.positionInheritanceFactorY;
+  }
+  setPositionInheritance(x, y) {
+    const wasDisabled = this.positionInheritanceFactorX === 0 && this.positionInheritanceFactorY === 0;
+    const isEnabled = x !== 0 || y !== 0;
+    this.positionInheritanceFactorX = x;
+    this.positionInheritanceFactorY = y;
+    if (wasDisabled && isEnabled)
+      this.resetPosition();
+  }
+  get rotationInheritance() {
+    return this.rotationInheritanceFactor;
+  }
+  set rotationInheritance(value) {
+    const wasDisabled = this.rotationInheritanceFactor === 0;
+    this.rotationInheritanceFactor = value;
+    if (wasDisabled && value !== 0)
+      this.resetRotation();
+  }
+  resetPosition() {
+    const transform = this.currentTransform;
+    const readRotation = !this.hasLastTransform && this.rotationInheritanceFactor !== 0;
+    this.adapter.readTransform(transform, readRotation);
+    this.lastX = transform.x;
+    this.lastY = transform.y;
+    this.lastZ = transform.z;
+    if (readRotation)
+      this.lastRotation = transform.rotation;
+    this.hasLastTransform = true;
+  }
+  resetRotation() {
+    const transform = this.currentTransform;
+    this.adapter.readTransform(transform, true);
+    this.lastRotation = transform.rotation;
+    if (!this.hasLastTransform) {
+      this.lastX = transform.x;
+      this.lastY = transform.y;
+      this.lastZ = transform.z;
+    }
+    this.hasLastTransform = true;
+  }
+  resetTransform() {
+    const transform = this.currentTransform;
+    this.adapter.readTransform(transform, true);
+    this.setLastTransform(transform.x, transform.y, transform.z, transform.rotation);
+  }
+  applyTransformMovement() {
+    const inheritPosition = this.positionInheritanceFactorX !== 0 || this.positionInheritanceFactorY !== 0;
+    const inheritRotation = this.rotationInheritanceFactor !== 0;
+    if (!inheritPosition && !inheritRotation)
+      return;
+    const transform = this.currentTransform;
+    this.adapter.readTransform(transform, inheritRotation);
+    const { x, y, z } = transform;
+    const currentRotation = inheritRotation ? transform.rotation : this.lastRotation;
+    const positionChanged = x !== this.lastX || y !== this.lastY || z !== this.lastZ;
+    if (this.hasLastTransform) {
+      if (!positionChanged && currentRotation === this.lastRotation)
+        return;
+      if (inheritPosition && positionChanged)
+        this.applyPositionMovement(x, y, z);
+      if (inheritRotation && currentRotation !== this.lastRotation)
+        this.applyRotationMovement(currentRotation);
+    }
+    this.setLastTransform(x, y, z, currentRotation);
+  }
+  applyPositionMovement(currentX, currentY, currentZ) {
+    const currentPosition = this.currentPosition;
+    currentPosition.x = currentX;
+    currentPosition.y = currentY;
+    currentPosition.z = currentZ;
+    this.adapter.worldToSkeleton(currentPosition);
+    const lastPosition = this.lastPosition;
+    lastPosition.x = this.lastX;
+    lastPosition.y = this.lastY;
+    lastPosition.z = this.lastZ;
+    this.adapter.worldToSkeleton(lastPosition);
+    this.skeleton.physicsTranslate((currentPosition.x - lastPosition.x) * this.positionInheritanceFactorX, (currentPosition.y - lastPosition.y) * this.positionInheritanceFactorY);
+  }
+  applyRotationMovement(currentRotation) {
+    const rotationFactor = this.rotationInheritanceFactor;
+    if (rotationFactor === 0)
+      return;
+    this.skeleton.physicsRotate(0, 0, this.getRotationDelta(currentRotation, this.lastRotation) * rotationFactor);
+  }
+  setLastTransform(x, y, z, rotation) {
+    this.lastX = x;
+    this.lastY = y;
+    this.lastZ = z;
+    this.lastRotation = rotation;
+    this.hasLastTransform = true;
+  }
+  getRotationDelta(current, previous) {
+    let delta = current - previous;
+    delta = (delta + 180) % 360 - 180;
+    return delta < -180 ? delta + 360 : delta;
+  }
+}
+// node_modules/spine-webgl-4.3/node_modules/@esotericsoftware/spine-core/dist/SkeletonRendererCore.js
+class SkeletonRendererCore {
+  commandPool = new CommandPool;
+  worldVertices = new Float32Array(12 * 1024);
+  quadIndices = new Uint16Array([0, 1, 2, 2, 3, 0]);
+  clipping = new SkeletonClipping3;
+  renderCommands = [];
+  render(skeleton, pma = false, inColor, stride = 2, slotZOffset = 0) {
+    this.commandPool.reset();
+    this.renderCommands.length = 0;
+    const clipper = this.clipping;
+    let z = 0;
+    const drawOrder = skeleton.drawOrder.appliedPose;
+    for (let i = 0, n = drawOrder.length;i < n; i++) {
+      const slot = drawOrder[i];
+      if (!slot.bone.active) {
+        clipper.clipEnd(slot);
+        continue;
+      }
+      const pose = slot.appliedPose;
+      const attachment = pose.attachment;
+      if (!attachment) {
+        clipper.clipEnd(slot);
+        continue;
+      }
+      const slotColor = pose.color;
+      const alpha = slotColor.a;
+      if (alpha === 0 && !(attachment instanceof ClippingAttachment3)) {
+        clipper.clipEnd(slot);
+        continue;
+      }
+      let vertices;
+      let verticesCount;
+      let uvs;
+      let indices;
+      let indicesCount;
+      let attachmentColor;
+      let texture;
+      if (attachment instanceof RegionAttachment3) {
+        attachmentColor = attachment.color;
+        if (attachmentColor.a === 0) {
+          clipper.clipEnd(slot);
+          continue;
+        }
+        const sequence = attachment.sequence;
+        const sequenceIndex = sequence.resolveIndex(pose);
+        attachment.computeWorldVertices(slot, attachment.getOffsets(pose), this.worldVertices, 0, stride);
+        vertices = this.worldVertices;
+        verticesCount = 4;
+        uvs = sequence.getUVs(sequenceIndex);
+        indices = this.quadIndices;
+        indicesCount = 6;
+        texture = sequence.regions[sequenceIndex]?.texture;
+      } else if (attachment instanceof MeshAttachment3) {
+        attachmentColor = attachment.color;
+        if (attachmentColor.a === 0) {
+          clipper.clipEnd(slot);
+          continue;
+        }
+        if (this.worldVertices.length < attachment.worldVerticesLength)
+          this.worldVertices = new Float32Array(attachment.worldVerticesLength);
+        attachment.computeWorldVertices(skeleton, slot, 0, attachment.worldVerticesLength, this.worldVertices, 0, stride);
+        vertices = this.worldVertices;
+        verticesCount = attachment.worldVerticesLength >> 1;
+        const sequence = attachment.sequence;
+        const sequenceIndex = sequence.resolveIndex(pose);
+        uvs = sequence.getUVs(sequenceIndex);
+        indices = attachment.triangles;
+        indicesCount = indices.length;
+        texture = sequence.regions[sequenceIndex]?.texture;
+      } else if (attachment instanceof ClippingAttachment3) {
+        clipper.clipEnd(slot);
+        clipper.clipStart(skeleton, slot, attachment);
+        continue;
+      } else {
+        clipper.clipEnd(slot);
+        continue;
+      }
+      if (!texture) {
+        clipper.clipEnd(slot);
+        continue;
+      }
+      const skelColor = skeleton.color;
+      let color, darkColor;
+      if (pma) {
+        let a;
+        if (inColor) {
+          a = Math.floor(inColor[3] * skelColor.a * slotColor.a * attachmentColor.a * 255);
+          const r = Math.floor(a * inColor[0] * skelColor.r * slotColor.r * attachmentColor.r);
+          const g = Math.floor(a * inColor[1] * skelColor.g * slotColor.g * attachmentColor.g);
+          const b = Math.floor(a * inColor[2] * skelColor.b * slotColor.b * attachmentColor.b);
+          color = a << 24 | r << 16 | g << 8 | b;
+        } else {
+          a = Math.floor(skelColor.a * slotColor.a * attachmentColor.a * 255);
+          const r = Math.floor(a * skelColor.r * slotColor.r * attachmentColor.r);
+          const g = Math.floor(a * skelColor.g * slotColor.g * attachmentColor.g);
+          const b = Math.floor(a * skelColor.b * slotColor.b * attachmentColor.b);
+          color = a << 24 | r << 16 | g << 8 | b;
+        }
+        darkColor = 4278190080;
+        if (pose.darkColor) {
+          const { r, g, b } = pose.darkColor;
+          darkColor = 4278190080 | Math.floor(r * a) << 16 | Math.floor(g * a) << 8 | Math.floor(b * a);
+        }
+      } else {
+        if (inColor) {
+          const a = Math.floor(inColor[3] * skelColor.a * slotColor.a * attachmentColor.a * 255);
+          const r = Math.floor(inColor[0] * skelColor.r * slotColor.r * attachmentColor.r * 255);
+          const g = Math.floor(inColor[1] * skelColor.g * slotColor.g * attachmentColor.g * 255);
+          const b = Math.floor(inColor[2] * skelColor.b * slotColor.b * attachmentColor.b * 255);
+          color = a << 24 | r << 16 | g << 8 | b;
+        } else {
+          const a = Math.floor(skelColor.a * slotColor.a * attachmentColor.a * 255);
+          const r = Math.floor(skelColor.r * slotColor.r * attachmentColor.r * 255);
+          const g = Math.floor(skelColor.g * slotColor.g * attachmentColor.g * 255);
+          const b = Math.floor(skelColor.b * slotColor.b * attachmentColor.b * 255);
+          color = a << 24 | r << 16 | g << 8 | b;
+        }
+        darkColor = 0;
+        if (pose.darkColor) {
+          const { r, g, b } = pose.darkColor;
+          darkColor = Math.floor(r * 255) << 16 | Math.floor(g * 255) << 8 | Math.floor(b * 255);
+        }
+      }
+      if (clipper.isClipping()) {
+        clipper.clipTrianglesUnpacked(vertices, 0, indices, indicesCount, uvs, stride);
+        vertices = clipper.clippedVerticesTyped;
+        verticesCount = clipper.clippedVerticesLength / stride;
+        uvs = clipper.clippedUVsTyped;
+        indices = clipper.clippedTrianglesTyped;
+        indicesCount = clipper.clippedTrianglesLength;
+      }
+      const cmd = this.commandPool.getCommand(verticesCount, indicesCount, stride);
+      cmd.blendMode = slot.data.blendMode;
+      cmd.texture = texture;
+      cmd.positions.set(vertices.subarray(0, verticesCount * stride));
+      if (stride >= 3) {
+        for (let j = 2, n = verticesCount * stride;j < n; j += stride)
+          cmd.positions[j] = z;
+      }
+      cmd.uvs.set(uvs.subarray(0, verticesCount << 1));
+      for (let j = 0;j < verticesCount; j++) {
+        cmd.colors[j] = color;
+        cmd.darkColors[j] = darkColor;
+      }
+      if (indices instanceof Uint16Array) {
+        cmd.indices.set(indices.subarray(0, indicesCount));
+      } else {
+        cmd.indices.set(indices.slice(0, indicesCount));
+      }
+      this.renderCommands.push(cmd);
+      z += slotZOffset;
+      clipper.clipEnd(slot);
+    }
+    clipper.clipEnd();
+    return this.batchCommands(stride);
+  }
+  batchSubCommands(commands, first, last, numVertices, numIndices, stride) {
+    const firstCmd = commands[first];
+    const batched = this.commandPool.getCommand(numVertices, numIndices, stride);
+    batched.blendMode = firstCmd.blendMode;
+    batched.texture = firstCmd.texture;
+    let positionsOffset = 0;
+    let uvsOffset = 0;
+    let colorsOffset = 0;
+    let indicesOffset = 0;
+    let vertexOffset = 0;
+    for (let i = first;i <= last; i++) {
+      const cmd = commands[i];
+      batched.positions.set(cmd.positions, positionsOffset);
+      positionsOffset += cmd.numVertices * stride;
+      batched.uvs.set(cmd.uvs, uvsOffset);
+      uvsOffset += cmd.numVertices << 1;
+      batched.colors.set(cmd.colors, colorsOffset);
+      batched.darkColors.set(cmd.darkColors, colorsOffset);
+      colorsOffset += cmd.numVertices;
+      for (let j = 0;j < cmd.numIndices; j++)
+        batched.indices[indicesOffset + j] = cmd.indices[j] + vertexOffset;
+      indicesOffset += cmd.numIndices;
+      vertexOffset += cmd.numVertices;
+    }
+    return batched;
+  }
+  batchCommands(stride) {
+    if (this.renderCommands.length === 0)
+      return;
+    let root;
+    let last;
+    let first = this.renderCommands[0];
+    let startIndex = 0;
+    let i = 1;
+    let numVertices = first.numVertices;
+    let numIndices = first.numIndices;
+    while (i <= this.renderCommands.length) {
+      const cmd = i < this.renderCommands.length ? this.renderCommands[i] : null;
+      if (cmd && cmd.numVertices === 0 && cmd.numIndices === 0) {
+        i++;
+        continue;
+      }
+      const canBatch = cmd !== null && cmd.texture === first.texture && cmd.blendMode === first.blendMode && cmd.colors[0] === first.colors[0] && cmd.darkColors[0] === first.darkColors[0] && numIndices + cmd.numIndices < 65535;
+      if (canBatch) {
+        numVertices += cmd.numVertices;
+        numIndices += cmd.numIndices;
+      } else {
+        const batched = this.batchSubCommands(this.renderCommands, startIndex, i - 1, numVertices, numIndices, stride);
+        if (!last) {
+          root = last = batched;
+        } else {
+          last.next = batched;
+          last = batched;
+        }
+        if (i === this.renderCommands.length)
+          break;
+        first = this.renderCommands[i];
+        startIndex = i;
+        numVertices = first.numVertices;
+        numIndices = first.numIndices;
+      }
+      i++;
+    }
+    return root;
+  }
+}
+
+class CommandPool {
+  pool = [];
+  inUse = [];
+  getCommand(numVertices, numIndices, stride) {
+    let cmd;
+    for (const c of this.pool) {
+      if (c._positions.length >= numVertices * stride && c._indices.length >= numIndices) {
+        cmd = c;
+        break;
+      }
+    }
+    if (!cmd) {
+      const _positions = new Float32Array(numVertices * stride);
+      const _uvs = new Float32Array(numVertices << 1);
+      const _colors = new Uint32Array(numVertices);
+      const _darkColors = new Uint32Array(numVertices);
+      const _indices = new Uint16Array(numIndices);
+      cmd = {
+        positions: _positions,
+        uvs: _uvs,
+        colors: _colors,
+        darkColors: _darkColors,
+        indices: _indices,
+        _positions,
+        _uvs,
+        _colors,
+        _darkColors,
+        _indices,
+        numVertices,
+        numIndices,
+        blendMode: BlendMode2.Normal,
+        texture: null
+      };
+    } else {
+      this.pool.splice(this.pool.indexOf(cmd), 1);
+      cmd.next = undefined;
+      cmd.numVertices = numVertices;
+      cmd.numIndices = numIndices;
+      cmd.positions = cmd._positions.subarray(0, numVertices * stride);
+      cmd.uvs = cmd._uvs.subarray(0, numVertices << 1);
+      cmd.colors = cmd._colors.subarray(0, numVertices);
+      cmd.darkColors = cmd._darkColors.subarray(0, numVertices);
+      cmd.indices = cmd._indices.subarray(0, numIndices);
+    }
+    this.inUse.push(cmd);
+    return cmd;
+  }
+  reset() {
+    this.pool.push(...this.inUse);
+    this.inUse.length = 0;
+  }
+}
+// node_modules/spine-webgl-4.3/dist/WebGL.js
+class ManagedWebGLRenderingContext2 {
+  canvas;
+  gl;
+  restorables = [];
+  constructor(canvasOrContext, contextConfig = { alpha: true }) {
+    if (!(canvasOrContext instanceof WebGLRenderingContext || typeof WebGL2RenderingContext !== "undefined" && canvasOrContext instanceof WebGL2RenderingContext)) {
+      const canvas = canvasOrContext;
+      this.gl = canvas.getContext("webgl2", contextConfig) || canvas.getContext("webgl", contextConfig);
+      this.canvas = canvas;
+      canvas.addEventListener("webglcontextlost", this.contextLostHandler);
+      canvas.addEventListener("webglcontextrestored", this.contextRestoredHandler);
+    } else {
+      this.gl = canvasOrContext;
+      this.canvas = this.gl.canvas;
+    }
+  }
+  contextLostHandler = (e) => {
+    if (e)
+      e.preventDefault();
+  };
+  contextRestoredHandler = () => {
+    this.restore();
+  };
+  restore() {
+    for (let i = 0, n = this.restorables.length;i < n; i++)
+      this.restorables[i].restore();
+  }
+  dispose() {
+    this.canvas.removeEventListener("webglcontextlost", this.contextLostHandler);
+    this.canvas.removeEventListener("webglcontextrestored", this.contextRestoredHandler);
+  }
+  addRestorable(restorable) {
+    this.restorables.push(restorable);
+  }
+  removeRestorable(restorable) {
+    const index = this.restorables.indexOf(restorable);
+    if (index > -1)
+      this.restorables.splice(index, 1);
+  }
+}
+
+// node_modules/spine-webgl-4.3/dist/GLTexture.js
+class GLTexture3 extends Texture3 {
+  context;
+  texture = null;
+  boundUnit = 0;
+  pma;
+  useMipMaps;
+  constructor(context, image, pma, useMipMaps = false) {
+    super(image);
+    this.context = context instanceof ManagedWebGLRenderingContext2 ? context : new ManagedWebGLRenderingContext2(context);
+    this.pma = pma;
+    this.useMipMaps = useMipMaps;
+    this.restore();
+    this.context.addRestorable(this);
+  }
+  setFilters(minFilter, magFilter) {
+    const gl = this.context.gl;
+    this.bind();
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, minFilter);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, GLTexture3.validateMagFilter(magFilter));
+    this.useMipMaps = GLTexture3.usesMipMaps(minFilter);
+    if (this.useMipMaps)
+      gl.generateMipmap(gl.TEXTURE_2D);
+  }
+  static validateMagFilter(magFilter) {
+    switch (magFilter) {
+      case TextureFilter2.MipMapLinearLinear:
+      case TextureFilter2.MipMapLinearNearest:
+      case TextureFilter2.MipMapNearestLinear:
+      case TextureFilter2.MipMapNearestNearest:
+        return TextureFilter2.Linear;
+      default:
+        return magFilter;
+    }
+  }
+  static usesMipMaps(filter) {
+    switch (filter) {
+      case TextureFilter2.MipMapLinearLinear:
+      case TextureFilter2.MipMapLinearNearest:
+      case TextureFilter2.MipMapNearestLinear:
+      case TextureFilter2.MipMapNearestNearest:
+        return true;
+      default:
+        return false;
+    }
+  }
+  setWraps(uWrap, vWrap) {
+    const gl = this.context.gl;
+    this.bind();
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, uWrap);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, vWrap);
+  }
+  update(useMipMaps) {
+    const gl = this.context.gl;
+    if (!this.texture)
+      this.texture = this.context.gl.createTexture();
+    this.bind();
+    const previousUnpackPmaValue = gl.getParameter(gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL);
+    gl.pixelStorei(gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL, !this.pma);
+    gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, this._image);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, useMipMaps ? gl.LINEAR_MIPMAP_LINEAR : gl.LINEAR);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
+    if (useMipMaps)
+      gl.generateMipmap(gl.TEXTURE_2D);
+    gl.pixelStorei(gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL, previousUnpackPmaValue);
+  }
+  restore() {
+    this.texture = null;
+    this.update(this.useMipMaps);
+  }
+  bind(unit = 0) {
+    const gl = this.context.gl;
+    this.boundUnit = unit;
+    gl.activeTexture(gl.TEXTURE0 + unit);
+    gl.bindTexture(gl.TEXTURE_2D, this.texture);
+  }
+  unbind() {
+    const gl = this.context.gl;
+    gl.activeTexture(gl.TEXTURE0 + this.boundUnit);
+    gl.bindTexture(gl.TEXTURE_2D, null);
+  }
+  dispose() {
+    this.context.removeRestorable(this);
+    const gl = this.context.gl;
+    gl.deleteTexture(this.texture);
+  }
+}
+
+// node_modules/spine-webgl-4.3/dist/AssetManager.js
+class AssetManager3 extends AssetManagerBase3 {
+  constructor(context, pathPrefix = "", downloader = new Downloader2) {
+    super((image, pma = false) => new GLTexture3(context, image, pma), pathPrefix, downloader);
+  }
+}
+// node_modules/spine-webgl-4.3/dist/Vector3.js
+class Vector33 {
+  x = 0;
+  y = 0;
+  z = 0;
+  constructor(x = 0, y = 0, z = 0) {
+    this.x = x;
+    this.y = y;
+    this.z = z;
+  }
+  setFrom(v) {
+    this.x = v.x;
+    this.y = v.y;
+    this.z = v.z;
+    return this;
+  }
+  set(x, y, z) {
+    this.x = x;
+    this.y = y;
+    this.z = z;
+    return this;
+  }
+  add(v) {
+    this.x += v.x;
+    this.y += v.y;
+    this.z += v.z;
+    return this;
+  }
+  sub(v) {
+    this.x -= v.x;
+    this.y -= v.y;
+    this.z -= v.z;
+    return this;
+  }
+  scale(s) {
+    this.x *= s;
+    this.y *= s;
+    this.z *= s;
+    return this;
+  }
+  normalize() {
+    let len = this.length();
+    if (len === 0)
+      return this;
+    len = 1 / len;
+    this.x *= len;
+    this.y *= len;
+    this.z *= len;
+    return this;
+  }
+  cross(v) {
+    return this.set(this.y * v.z - this.z * v.y, this.z * v.x - this.x * v.z, this.x * v.y - this.y * v.x);
+  }
+  multiply(matrix) {
+    const l_mat = matrix.values;
+    return this.set(this.x * l_mat[M002] + this.y * l_mat[M012] + this.z * l_mat[M022] + l_mat[M032], this.x * l_mat[M102] + this.y * l_mat[M112] + this.z * l_mat[M122] + l_mat[M132], this.x * l_mat[M202] + this.y * l_mat[M212] + this.z * l_mat[M222] + l_mat[M232]);
+  }
+  project(matrix) {
+    const l_mat = matrix.values;
+    const l_w = 1 / (this.x * l_mat[M302] + this.y * l_mat[M312] + this.z * l_mat[M322] + l_mat[M332]);
+    return this.set((this.x * l_mat[M002] + this.y * l_mat[M012] + this.z * l_mat[M022] + l_mat[M032]) * l_w, (this.x * l_mat[M102] + this.y * l_mat[M112] + this.z * l_mat[M122] + l_mat[M132]) * l_w, (this.x * l_mat[M202] + this.y * l_mat[M212] + this.z * l_mat[M222] + l_mat[M232]) * l_w);
+  }
+  dot(v) {
+    return this.x * v.x + this.y * v.y + this.z * v.z;
+  }
+  length() {
+    return Math.sqrt(this.x * this.x + this.y * this.y + this.z * this.z);
+  }
+  distance(v) {
+    const a = v.x - this.x;
+    const b = v.y - this.y;
+    const c = v.z - this.z;
+    return Math.sqrt(a * a + b * b + c * c);
+  }
+}
+
+// node_modules/spine-webgl-4.3/dist/Matrix4.js
+var M002 = 0;
+var M012 = 4;
+var M022 = 8;
+var M032 = 12;
+var M102 = 1;
+var M112 = 5;
+var M122 = 9;
+var M132 = 13;
+var M202 = 2;
+var M212 = 6;
+var M222 = 10;
+var M232 = 14;
+var M302 = 3;
+var M312 = 7;
+var M322 = 11;
+var M332 = 15;
+
+class Matrix43 {
+  temp = new Float32Array(16);
+  values = new Float32Array(16);
+  static xAxis = new Vector33;
+  static yAxis = new Vector33;
+  static zAxis = new Vector33;
+  static tmpMatrix = new Matrix43;
+  constructor() {
+    const v = this.values;
+    v[M002] = 1;
+    v[M112] = 1;
+    v[M222] = 1;
+    v[M332] = 1;
+  }
+  set(values) {
+    this.values.set(values);
+    return this;
+  }
+  transpose() {
+    const t = this.temp;
+    const v = this.values;
+    t[M002] = v[M002];
+    t[M012] = v[M102];
+    t[M022] = v[M202];
+    t[M032] = v[M302];
+    t[M102] = v[M012];
+    t[M112] = v[M112];
+    t[M122] = v[M212];
+    t[M132] = v[M312];
+    t[M202] = v[M022];
+    t[M212] = v[M122];
+    t[M222] = v[M222];
+    t[M232] = v[M322];
+    t[M302] = v[M032];
+    t[M312] = v[M132];
+    t[M322] = v[M232];
+    t[M332] = v[M332];
+    return this.set(t);
+  }
+  identity() {
+    const v = this.values;
+    v[M002] = 1;
+    v[M012] = 0;
+    v[M022] = 0;
+    v[M032] = 0;
+    v[M102] = 0;
+    v[M112] = 1;
+    v[M122] = 0;
+    v[M132] = 0;
+    v[M202] = 0;
+    v[M212] = 0;
+    v[M222] = 1;
+    v[M232] = 0;
+    v[M302] = 0;
+    v[M312] = 0;
+    v[M322] = 0;
+    v[M332] = 1;
+    return this;
+  }
+  invert() {
+    const v = this.values;
+    const t = this.temp;
+    const l_det = v[M302] * v[M212] * v[M122] * v[M032] - v[M202] * v[M312] * v[M122] * v[M032] - v[M302] * v[M112] * v[M222] * v[M032] + v[M102] * v[M312] * v[M222] * v[M032] + v[M202] * v[M112] * v[M322] * v[M032] - v[M102] * v[M212] * v[M322] * v[M032] - v[M302] * v[M212] * v[M022] * v[M132] + v[M202] * v[M312] * v[M022] * v[M132] + v[M302] * v[M012] * v[M222] * v[M132] - v[M002] * v[M312] * v[M222] * v[M132] - v[M202] * v[M012] * v[M322] * v[M132] + v[M002] * v[M212] * v[M322] * v[M132] + v[M302] * v[M112] * v[M022] * v[M232] - v[M102] * v[M312] * v[M022] * v[M232] - v[M302] * v[M012] * v[M122] * v[M232] + v[M002] * v[M312] * v[M122] * v[M232] + v[M102] * v[M012] * v[M322] * v[M232] - v[M002] * v[M112] * v[M322] * v[M232] - v[M202] * v[M112] * v[M022] * v[M332] + v[M102] * v[M212] * v[M022] * v[M332] + v[M202] * v[M012] * v[M122] * v[M332] - v[M002] * v[M212] * v[M122] * v[M332] - v[M102] * v[M012] * v[M222] * v[M332] + v[M002] * v[M112] * v[M222] * v[M332];
+    if (l_det === 0)
+      throw new Error("non-invertible matrix");
+    const inv_det = 1 / l_det;
+    t[M002] = v[M122] * v[M232] * v[M312] - v[M132] * v[M222] * v[M312] + v[M132] * v[M212] * v[M322] - v[M112] * v[M232] * v[M322] - v[M122] * v[M212] * v[M332] + v[M112] * v[M222] * v[M332];
+    t[M012] = v[M032] * v[M222] * v[M312] - v[M022] * v[M232] * v[M312] - v[M032] * v[M212] * v[M322] + v[M012] * v[M232] * v[M322] + v[M022] * v[M212] * v[M332] - v[M012] * v[M222] * v[M332];
+    t[M022] = v[M022] * v[M132] * v[M312] - v[M032] * v[M122] * v[M312] + v[M032] * v[M112] * v[M322] - v[M012] * v[M132] * v[M322] - v[M022] * v[M112] * v[M332] + v[M012] * v[M122] * v[M332];
+    t[M032] = v[M032] * v[M122] * v[M212] - v[M022] * v[M132] * v[M212] - v[M032] * v[M112] * v[M222] + v[M012] * v[M132] * v[M222] + v[M022] * v[M112] * v[M232] - v[M012] * v[M122] * v[M232];
+    t[M102] = v[M132] * v[M222] * v[M302] - v[M122] * v[M232] * v[M302] - v[M132] * v[M202] * v[M322] + v[M102] * v[M232] * v[M322] + v[M122] * v[M202] * v[M332] - v[M102] * v[M222] * v[M332];
+    t[M112] = v[M022] * v[M232] * v[M302] - v[M032] * v[M222] * v[M302] + v[M032] * v[M202] * v[M322] - v[M002] * v[M232] * v[M322] - v[M022] * v[M202] * v[M332] + v[M002] * v[M222] * v[M332];
+    t[M122] = v[M032] * v[M122] * v[M302] - v[M022] * v[M132] * v[M302] - v[M032] * v[M102] * v[M322] + v[M002] * v[M132] * v[M322] + v[M022] * v[M102] * v[M332] - v[M002] * v[M122] * v[M332];
+    t[M132] = v[M022] * v[M132] * v[M202] - v[M032] * v[M122] * v[M202] + v[M032] * v[M102] * v[M222] - v[M002] * v[M132] * v[M222] - v[M022] * v[M102] * v[M232] + v[M002] * v[M122] * v[M232];
+    t[M202] = v[M112] * v[M232] * v[M302] - v[M132] * v[M212] * v[M302] + v[M132] * v[M202] * v[M312] - v[M102] * v[M232] * v[M312] - v[M112] * v[M202] * v[M332] + v[M102] * v[M212] * v[M332];
+    t[M212] = v[M032] * v[M212] * v[M302] - v[M012] * v[M232] * v[M302] - v[M032] * v[M202] * v[M312] + v[M002] * v[M232] * v[M312] + v[M012] * v[M202] * v[M332] - v[M002] * v[M212] * v[M332];
+    t[M222] = v[M012] * v[M132] * v[M302] - v[M032] * v[M112] * v[M302] + v[M032] * v[M102] * v[M312] - v[M002] * v[M132] * v[M312] - v[M012] * v[M102] * v[M332] + v[M002] * v[M112] * v[M332];
+    t[M232] = v[M032] * v[M112] * v[M202] - v[M012] * v[M132] * v[M202] - v[M032] * v[M102] * v[M212] + v[M002] * v[M132] * v[M212] + v[M012] * v[M102] * v[M232] - v[M002] * v[M112] * v[M232];
+    t[M302] = v[M122] * v[M212] * v[M302] - v[M112] * v[M222] * v[M302] - v[M122] * v[M202] * v[M312] + v[M102] * v[M222] * v[M312] + v[M112] * v[M202] * v[M322] - v[M102] * v[M212] * v[M322];
+    t[M312] = v[M012] * v[M222] * v[M302] - v[M022] * v[M212] * v[M302] + v[M022] * v[M202] * v[M312] - v[M002] * v[M222] * v[M312] - v[M012] * v[M202] * v[M322] + v[M002] * v[M212] * v[M322];
+    t[M322] = v[M022] * v[M112] * v[M302] - v[M012] * v[M122] * v[M302] - v[M022] * v[M102] * v[M312] + v[M002] * v[M122] * v[M312] + v[M012] * v[M102] * v[M322] - v[M002] * v[M112] * v[M322];
+    t[M332] = v[M012] * v[M122] * v[M202] - v[M022] * v[M112] * v[M202] + v[M022] * v[M102] * v[M212] - v[M002] * v[M122] * v[M212] - v[M012] * v[M102] * v[M222] + v[M002] * v[M112] * v[M222];
+    v[M002] = t[M002] * inv_det;
+    v[M012] = t[M012] * inv_det;
+    v[M022] = t[M022] * inv_det;
+    v[M032] = t[M032] * inv_det;
+    v[M102] = t[M102] * inv_det;
+    v[M112] = t[M112] * inv_det;
+    v[M122] = t[M122] * inv_det;
+    v[M132] = t[M132] * inv_det;
+    v[M202] = t[M202] * inv_det;
+    v[M212] = t[M212] * inv_det;
+    v[M222] = t[M222] * inv_det;
+    v[M232] = t[M232] * inv_det;
+    v[M302] = t[M302] * inv_det;
+    v[M312] = t[M312] * inv_det;
+    v[M322] = t[M322] * inv_det;
+    v[M332] = t[M332] * inv_det;
+    return this;
+  }
+  determinant() {
+    const v = this.values;
+    return v[M302] * v[M212] * v[M122] * v[M032] - v[M202] * v[M312] * v[M122] * v[M032] - v[M302] * v[M112] * v[M222] * v[M032] + v[M102] * v[M312] * v[M222] * v[M032] + v[M202] * v[M112] * v[M322] * v[M032] - v[M102] * v[M212] * v[M322] * v[M032] - v[M302] * v[M212] * v[M022] * v[M132] + v[M202] * v[M312] * v[M022] * v[M132] + v[M302] * v[M012] * v[M222] * v[M132] - v[M002] * v[M312] * v[M222] * v[M132] - v[M202] * v[M012] * v[M322] * v[M132] + v[M002] * v[M212] * v[M322] * v[M132] + v[M302] * v[M112] * v[M022] * v[M232] - v[M102] * v[M312] * v[M022] * v[M232] - v[M302] * v[M012] * v[M122] * v[M232] + v[M002] * v[M312] * v[M122] * v[M232] + v[M102] * v[M012] * v[M322] * v[M232] - v[M002] * v[M112] * v[M322] * v[M232] - v[M202] * v[M112] * v[M022] * v[M332] + v[M102] * v[M212] * v[M022] * v[M332] + v[M202] * v[M012] * v[M122] * v[M332] - v[M002] * v[M212] * v[M122] * v[M332] - v[M102] * v[M012] * v[M222] * v[M332] + v[M002] * v[M112] * v[M222] * v[M332];
+  }
+  translate(x, y, z) {
+    const v = this.values;
+    v[M032] += x;
+    v[M132] += y;
+    v[M232] += z;
+    return this;
+  }
+  copy() {
+    return new Matrix43().set(this.values);
+  }
+  projection(near, far, fovy, aspectRatio) {
+    this.identity();
+    const l_fd = 1 / Math.tan(fovy * (Math.PI / 180) / 2);
+    const l_a1 = (far + near) / (near - far);
+    const l_a2 = 2 * far * near / (near - far);
+    const v = this.values;
+    v[M002] = l_fd / aspectRatio;
+    v[M102] = 0;
+    v[M202] = 0;
+    v[M302] = 0;
+    v[M012] = 0;
+    v[M112] = l_fd;
+    v[M212] = 0;
+    v[M312] = 0;
+    v[M022] = 0;
+    v[M122] = 0;
+    v[M222] = l_a1;
+    v[M322] = -1;
+    v[M032] = 0;
+    v[M132] = 0;
+    v[M232] = l_a2;
+    v[M332] = 0;
+    return this;
+  }
+  ortho2d(x, y, width, height) {
+    return this.ortho(x, x + width, y, y + height, 0, 1);
+  }
+  ortho(left, right, bottom, top, near, far) {
+    this.identity();
+    const x_orth = 2 / (right - left);
+    const y_orth = 2 / (top - bottom);
+    const z_orth = -2 / (far - near);
+    const tx = -(right + left) / (right - left);
+    const ty = -(top + bottom) / (top - bottom);
+    const tz = -(far + near) / (far - near);
+    const v = this.values;
+    v[M002] = x_orth;
+    v[M102] = 0;
+    v[M202] = 0;
+    v[M302] = 0;
+    v[M012] = 0;
+    v[M112] = y_orth;
+    v[M212] = 0;
+    v[M312] = 0;
+    v[M022] = 0;
+    v[M122] = 0;
+    v[M222] = z_orth;
+    v[M322] = 0;
+    v[M032] = tx;
+    v[M132] = ty;
+    v[M232] = tz;
+    v[M332] = 1;
+    return this;
+  }
+  multiply(matrix) {
+    const t = this.temp;
+    const v = this.values;
+    const m = matrix.values;
+    t[M002] = v[M002] * m[M002] + v[M012] * m[M102] + v[M022] * m[M202] + v[M032] * m[M302];
+    t[M012] = v[M002] * m[M012] + v[M012] * m[M112] + v[M022] * m[M212] + v[M032] * m[M312];
+    t[M022] = v[M002] * m[M022] + v[M012] * m[M122] + v[M022] * m[M222] + v[M032] * m[M322];
+    t[M032] = v[M002] * m[M032] + v[M012] * m[M132] + v[M022] * m[M232] + v[M032] * m[M332];
+    t[M102] = v[M102] * m[M002] + v[M112] * m[M102] + v[M122] * m[M202] + v[M132] * m[M302];
+    t[M112] = v[M102] * m[M012] + v[M112] * m[M112] + v[M122] * m[M212] + v[M132] * m[M312];
+    t[M122] = v[M102] * m[M022] + v[M112] * m[M122] + v[M122] * m[M222] + v[M132] * m[M322];
+    t[M132] = v[M102] * m[M032] + v[M112] * m[M132] + v[M122] * m[M232] + v[M132] * m[M332];
+    t[M202] = v[M202] * m[M002] + v[M212] * m[M102] + v[M222] * m[M202] + v[M232] * m[M302];
+    t[M212] = v[M202] * m[M012] + v[M212] * m[M112] + v[M222] * m[M212] + v[M232] * m[M312];
+    t[M222] = v[M202] * m[M022] + v[M212] * m[M122] + v[M222] * m[M222] + v[M232] * m[M322];
+    t[M232] = v[M202] * m[M032] + v[M212] * m[M132] + v[M222] * m[M232] + v[M232] * m[M332];
+    t[M302] = v[M302] * m[M002] + v[M312] * m[M102] + v[M322] * m[M202] + v[M332] * m[M302];
+    t[M312] = v[M302] * m[M012] + v[M312] * m[M112] + v[M322] * m[M212] + v[M332] * m[M312];
+    t[M322] = v[M302] * m[M022] + v[M312] * m[M122] + v[M322] * m[M222] + v[M332] * m[M322];
+    t[M332] = v[M302] * m[M032] + v[M312] * m[M132] + v[M322] * m[M232] + v[M332] * m[M332];
+    return this.set(this.temp);
+  }
+  multiplyLeft(matrix) {
+    const t = this.temp;
+    const v = this.values;
+    const m = matrix.values;
+    t[M002] = m[M002] * v[M002] + m[M012] * v[M102] + m[M022] * v[M202] + m[M032] * v[M302];
+    t[M012] = m[M002] * v[M012] + m[M012] * v[M112] + m[M022] * v[M212] + m[M032] * v[M312];
+    t[M022] = m[M002] * v[M022] + m[M012] * v[M122] + m[M022] * v[M222] + m[M032] * v[M322];
+    t[M032] = m[M002] * v[M032] + m[M012] * v[M132] + m[M022] * v[M232] + m[M032] * v[M332];
+    t[M102] = m[M102] * v[M002] + m[M112] * v[M102] + m[M122] * v[M202] + m[M132] * v[M302];
+    t[M112] = m[M102] * v[M012] + m[M112] * v[M112] + m[M122] * v[M212] + m[M132] * v[M312];
+    t[M122] = m[M102] * v[M022] + m[M112] * v[M122] + m[M122] * v[M222] + m[M132] * v[M322];
+    t[M132] = m[M102] * v[M032] + m[M112] * v[M132] + m[M122] * v[M232] + m[M132] * v[M332];
+    t[M202] = m[M202] * v[M002] + m[M212] * v[M102] + m[M222] * v[M202] + m[M232] * v[M302];
+    t[M212] = m[M202] * v[M012] + m[M212] * v[M112] + m[M222] * v[M212] + m[M232] * v[M312];
+    t[M222] = m[M202] * v[M022] + m[M212] * v[M122] + m[M222] * v[M222] + m[M232] * v[M322];
+    t[M232] = m[M202] * v[M032] + m[M212] * v[M132] + m[M222] * v[M232] + m[M232] * v[M332];
+    t[M302] = m[M302] * v[M002] + m[M312] * v[M102] + m[M322] * v[M202] + m[M332] * v[M302];
+    t[M312] = m[M302] * v[M012] + m[M312] * v[M112] + m[M322] * v[M212] + m[M332] * v[M312];
+    t[M322] = m[M302] * v[M022] + m[M312] * v[M122] + m[M322] * v[M222] + m[M332] * v[M322];
+    t[M332] = m[M302] * v[M032] + m[M312] * v[M132] + m[M322] * v[M232] + m[M332] * v[M332];
+    return this.set(this.temp);
+  }
+  lookAt(position, direction, up) {
+    const { xAxis, yAxis, zAxis } = Matrix43;
+    zAxis.setFrom(direction).normalize();
+    xAxis.setFrom(direction).normalize();
+    xAxis.cross(up).normalize();
+    yAxis.setFrom(xAxis).cross(zAxis).normalize();
+    this.identity();
+    const val = this.values;
+    val[M002] = xAxis.x;
+    val[M012] = xAxis.y;
+    val[M022] = xAxis.z;
+    val[M102] = yAxis.x;
+    val[M112] = yAxis.y;
+    val[M122] = yAxis.z;
+    val[M202] = -zAxis.x;
+    val[M212] = -zAxis.y;
+    val[M222] = -zAxis.z;
+    Matrix43.tmpMatrix.identity();
+    Matrix43.tmpMatrix.values[M032] = -position.x;
+    Matrix43.tmpMatrix.values[M132] = -position.y;
+    Matrix43.tmpMatrix.values[M232] = -position.z;
+    this.multiply(Matrix43.tmpMatrix);
+    return this;
+  }
+}
+
+// node_modules/spine-webgl-4.3/dist/Camera.js
+class OrthoCamera2 {
+  position = new Vector33(0, 0, 0);
+  direction = new Vector33(0, 0, -1);
+  up = new Vector33(0, 1, 0);
+  near = 0;
+  far = 100;
+  zoom = 1;
+  viewportWidth = 0;
+  viewportHeight = 0;
+  projectionView = new Matrix43;
+  inverseProjectionView = new Matrix43;
+  projection = new Matrix43;
+  view = new Matrix43;
+  constructor(viewportWidth, viewportHeight) {
+    this.viewportWidth = viewportWidth;
+    this.viewportHeight = viewportHeight;
+    this.update();
+  }
+  update() {
+    const projection = this.projection;
+    const view = this.view;
+    const projectionView = this.projectionView;
+    const inverseProjectionView = this.inverseProjectionView;
+    const zoom = this.zoom, viewportWidth = this.viewportWidth, viewportHeight = this.viewportHeight;
+    projection.ortho(zoom * (-viewportWidth / 2), zoom * (viewportWidth / 2), zoom * (-viewportHeight / 2), zoom * (viewportHeight / 2), this.near, this.far);
+    view.lookAt(this.position, this.direction, this.up);
+    projectionView.set(projection.values);
+    projectionView.multiply(view);
+    inverseProjectionView.set(projectionView.values).invert();
+  }
+  screenToWorld(screenCoords, screenWidth, screenHeight) {
+    const x = screenCoords.x, y = screenHeight - screenCoords.y - 1;
+    screenCoords.x = 2 * x / screenWidth - 1;
+    screenCoords.y = 2 * y / screenHeight - 1;
+    screenCoords.z = 2 * screenCoords.z - 1;
+    screenCoords.project(this.inverseProjectionView);
+    return screenCoords;
+  }
+  worldToScreen(worldCoords, screenWidth, screenHeight) {
+    worldCoords.project(this.projectionView);
+    worldCoords.x = screenWidth * (worldCoords.x + 1) / 2;
+    worldCoords.y = screenHeight * (worldCoords.y + 1) / 2;
+    worldCoords.z = (worldCoords.z + 1) / 2;
+    return worldCoords;
+  }
+  setViewport(viewportWidth, viewportHeight) {
+    this.viewportWidth = viewportWidth;
+    this.viewportHeight = viewportHeight;
+  }
+}
+// node_modules/spine-webgl-4.3/dist/Input.js
+class Input3 {
+  element;
+  mouseX = 0;
+  mouseY = 0;
+  buttonDown = false;
+  touch0 = null;
+  touch1 = null;
+  initialPinchDistance = 0;
+  listeners = [];
+  autoPreventDefault;
+  isTouch = false;
+  callbacks;
+  constructor(element, autoPreventDefault = true) {
+    this.element = element;
+    this.autoPreventDefault = autoPreventDefault;
+    this.callbacks = this.setupCallbacks(element);
+  }
+  setupCallbacks(element) {
+    const mouseDown = (ev) => {
+      if (ev instanceof MouseEvent && !this.isTouch) {
+        const rect = element.getBoundingClientRect();
+        this.mouseX = ev.clientX - rect.left;
+        this.mouseY = ev.clientY - rect.top;
+        this.buttonDown = true;
+        this.listeners.map((listener) => {
+          if (listener.down)
+            listener.down(this.mouseX, this.mouseY, ev);
+        });
+      }
+    };
+    const mouseMove = (ev) => {
+      if (ev instanceof MouseEvent && !this.isTouch) {
+        const rect = element.getBoundingClientRect();
+        this.mouseX = ev.clientX - rect.left;
+        this.mouseY = ev.clientY - rect.top;
+        this.listeners.map((listener) => {
+          if (this.buttonDown) {
+            if (listener.dragged)
+              listener.dragged(this.mouseX, this.mouseY, ev);
+          } else {
+            if (listener.moved)
+              listener.moved(this.mouseX, this.mouseY, ev);
+          }
+        });
+      }
+    };
+    const mouseUp = (ev) => {
+      if (ev instanceof MouseEvent && !this.isTouch) {
+        const rect = element.getBoundingClientRect();
+        this.mouseX = ev.clientX - rect.left;
+        this.mouseY = ev.clientY - rect.top;
+        this.buttonDown = false;
+        this.listeners.map((listener) => {
+          if (listener.up)
+            listener.up(this.mouseX, this.mouseY, ev);
+        });
+      }
+    };
+    const mouseWheel = (ev) => {
+      if (this.autoPreventDefault)
+        ev.preventDefault();
+      let deltaY = ev.deltaY;
+      if (ev.deltaMode === WheelEvent.DOM_DELTA_LINE)
+        deltaY *= 8;
+      if (ev.deltaMode === WheelEvent.DOM_DELTA_PAGE)
+        deltaY *= 24;
+      this.listeners.map((listener) => {
+        if (listener.wheel)
+          listener.wheel(deltaY, ev);
+      });
+    };
+    const touchStart = (ev) => {
+      this.isTouch = true;
+      if (!this.touch0 || !this.touch1) {
+        const touches = ev.changedTouches;
+        const nativeTouch = touches.item(0);
+        if (!nativeTouch)
+          return;
+        const rect = element.getBoundingClientRect();
+        const x = nativeTouch.clientX - rect.left;
+        const y = nativeTouch.clientY - rect.top;
+        const touch = new Touch2(nativeTouch.identifier, x, y);
+        this.mouseX = x;
+        this.mouseY = y;
+        this.buttonDown = true;
+        if (!this.touch0) {
+          this.touch0 = touch;
+          this.listeners.map((listener) => {
+            if (listener.down)
+              listener.down(touch.x, touch.y, ev);
+          });
+        } else if (!this.touch1) {
+          this.touch1 = touch;
+          const dx = this.touch1.x - this.touch0.x;
+          const dy = this.touch1.x - this.touch0.x;
+          this.initialPinchDistance = Math.sqrt(dx * dx + dy * dy);
+          this.listeners.map((listener) => {
+            if (listener.zoom)
+              listener.zoom(this.initialPinchDistance, this.initialPinchDistance, ev);
+          });
+        }
+      }
+      if (this.autoPreventDefault)
+        ev.preventDefault();
+    };
+    const touchMove = (ev) => {
+      this.isTouch = true;
+      if (this.touch0) {
+        const touches = ev.changedTouches;
+        const rect = element.getBoundingClientRect();
+        for (let i = 0;i < touches.length; i++) {
+          const nativeTouch = touches[i];
+          const x = nativeTouch.clientX - rect.left;
+          const y = nativeTouch.clientY - rect.top;
+          if (this.touch0.identifier === nativeTouch.identifier) {
+            this.touch0.x = this.mouseX = x;
+            this.touch0.y = this.mouseY = y;
+            this.listeners.map((listener) => {
+              if (listener.dragged)
+                listener.dragged(x, y, ev);
+            });
+          }
+          if (this.touch1 && this.touch1.identifier === nativeTouch.identifier) {
+            this.touch1.x = this.mouseX = x;
+            this.touch1.y = this.mouseY = y;
+          }
+        }
+        if (this.touch0 && this.touch1) {
+          const dx = this.touch1.x - this.touch0.x;
+          const dy = this.touch1.x - this.touch0.x;
+          const distance = Math.sqrt(dx * dx + dy * dy);
+          this.listeners.map((listener) => {
+            if (listener.zoom)
+              listener.zoom(this.initialPinchDistance, distance, ev);
+          });
+        }
+      }
+      if (this.autoPreventDefault)
+        ev.preventDefault();
+    };
+    const touchEnd = (ev) => {
+      this.isTouch = true;
+      const touch0 = this.touch0;
+      if (touch0) {
+        const touches = ev.changedTouches;
+        const rect = element.getBoundingClientRect();
+        for (let i = 0;i < touches.length; i++) {
+          const nativeTouch = touches[i];
+          const x = nativeTouch.clientX - rect.left;
+          const y = nativeTouch.clientY - rect.top;
+          if (touch0.identifier === nativeTouch.identifier) {
+            this.touch0 = null;
+            this.mouseX = x;
+            this.mouseY = y;
+            this.listeners.map((listener) => {
+              if (listener.up)
+                listener.up(x, y, ev);
+            });
+            if (!this.touch1) {
+              this.buttonDown = false;
+              break;
+            } else {
+              const touch0 = this.touch0 = this.touch1;
+              this.touch1 = null;
+              this.mouseX = touch0.x;
+              this.mouseY = touch0.y;
+              this.buttonDown = true;
+              this.listeners.map((listener) => {
+                if (listener.down)
+                  listener.down(touch0.x, touch0.y, ev);
+              });
+            }
+          }
+          if (this.touch1?.identifier) {
+            this.touch1 = null;
+          }
+        }
+      }
+      if (this.autoPreventDefault)
+        ev.preventDefault();
+    };
+    element.addEventListener("mousedown", mouseDown, true);
+    element.addEventListener("mousemove", mouseMove, true);
+    element.addEventListener("mouseup", mouseUp, true);
+    element.addEventListener("wheel", mouseWheel, true);
+    element.addEventListener("touchstart", touchStart, { passive: false, capture: false });
+    element.addEventListener("touchmove", touchMove, { passive: false, capture: false });
+    element.addEventListener("touchend", touchEnd, { passive: false, capture: false });
+    element.addEventListener("touchcancel", touchEnd);
+    return {
+      mouseDown,
+      mouseMove,
+      mouseUp,
+      mouseWheel,
+      touchStart,
+      touchMove,
+      touchEnd
+    };
+  }
+  dispose() {
+    const element = this.element;
+    element.removeEventListener("mousedown", this.callbacks.mouseDown, true);
+    element.removeEventListener("mousemove", this.callbacks.mouseMove, true);
+    element.removeEventListener("mouseup", this.callbacks.mouseUp, true);
+    element.removeEventListener("wheel", this.callbacks.mouseWheel, true);
+    element.removeEventListener("touchstart", this.callbacks.touchStart, { capture: false });
+    element.removeEventListener("touchmove", this.callbacks.touchMove, { capture: false });
+    element.removeEventListener("touchend", this.callbacks.touchEnd, { capture: false });
+    element.removeEventListener("touchcancel", this.callbacks.touchEnd);
+    this.listeners.length = 0;
+  }
+  addListener(listener) {
+    this.listeners.push(listener);
+  }
+  removeListener(listener) {
+    const idx = this.listeners.indexOf(listener);
+    if (idx > -1) {
+      this.listeners.splice(idx, 1);
+    }
+  }
+}
+
+class Touch2 {
+  identifier;
+  x;
+  y;
+  constructor(identifier, x, y) {
+    this.identifier = identifier;
+    this.x = x;
+    this.y = y;
+  }
+}
+
+// node_modules/spine-webgl-4.3/dist/CameraController.js
+class CameraController3 {
+  canvas;
+  camera;
+  constructor(canvas, camera) {
+    this.canvas = canvas;
+    this.camera = camera;
+    let cameraX = 0, cameraY = 0;
+    let mouseX = 0, mouseY = 0;
+    let lastX = 0, lastY = 0;
+    let initialZoom = 0;
+    new Input3(canvas).addListener({
+      down: (x, y) => {
+        cameraX = camera.position.x;
+        cameraY = camera.position.y;
+        mouseX = lastX = x;
+        mouseY = lastY = y;
+        initialZoom = camera.zoom;
+      },
+      dragged: (x, y) => {
+        const deltaX = x - mouseX;
+        const deltaY = y - mouseY;
+        const originWorld = camera.screenToWorld(new Vector33(0, 0), canvas.clientWidth, canvas.clientHeight);
+        const deltaWorld = camera.screenToWorld(new Vector33(deltaX, deltaY), canvas.clientWidth, canvas.clientHeight).sub(originWorld);
+        camera.position.set(cameraX - deltaWorld.x, cameraY - deltaWorld.y, 0);
+        camera.update();
+        lastX = x;
+        lastY = y;
+      },
+      wheel: (delta) => {
+        const zoomAmount = delta / 200 * camera.zoom;
+        const newZoom = camera.zoom + zoomAmount;
+        if (newZoom > 0) {
+          let x = 0, y = 0;
+          if (delta < 0) {
+            x = lastX;
+            y = lastY;
+          } else {
+            const viewCenter = new Vector33(canvas.clientWidth / 2 + 15, canvas.clientHeight / 2);
+            const mouseToCenterX = lastX - viewCenter.x;
+            const mouseToCenterY = canvas.clientHeight - 1 - lastY - viewCenter.y;
+            x = viewCenter.x - mouseToCenterX;
+            y = canvas.clientHeight - 1 - viewCenter.y + mouseToCenterY;
+          }
+          const oldDistance = camera.screenToWorld(new Vector33(x, y), canvas.clientWidth, canvas.clientHeight);
+          camera.zoom = newZoom;
+          camera.update();
+          const newDistance = camera.screenToWorld(new Vector33(x, y), canvas.clientWidth, canvas.clientHeight);
+          camera.position.add(oldDistance.sub(newDistance));
+          camera.update();
+        }
+      },
+      zoom: (initialDistance, distance) => {
+        const newZoom = initialDistance / distance;
+        camera.zoom = initialZoom * newZoom;
+      },
+      up: (x, y) => {
+        lastX = x;
+        lastY = y;
+      },
+      moved: (x, y) => {
+        lastX = x;
+        lastY = y;
+      }
+    });
+  }
+}
+// node_modules/spine-webgl-4.3/dist/Shader.js
+class Shader3 {
+  vertexShader;
+  fragmentShader;
+  static MVP_MATRIX = "u_projTrans";
+  static POSITION = "a_position";
+  static COLOR = "a_color";
+  static COLOR2 = "a_color2";
+  static TEXCOORDS = "a_texCoords";
+  static SAMPLER = "u_texture";
+  context;
+  vs = null;
+  vsSource;
+  fs = null;
+  fsSource;
+  program = null;
+  tmp2x2 = new Float32Array(2 * 2);
+  tmp3x3 = new Float32Array(3 * 3);
+  tmp4x4 = new Float32Array(4 * 4);
+  getProgram() {
+    return this.program;
+  }
+  getVertexShader() {
+    return this.vertexShader;
+  }
+  getFragmentShader() {
+    return this.fragmentShader;
+  }
+  getVertexShaderSource() {
+    return this.vsSource;
+  }
+  getFragmentSource() {
+    return this.fsSource;
+  }
+  constructor(context, vertexShader, fragmentShader) {
+    this.vertexShader = vertexShader;
+    this.fragmentShader = fragmentShader;
+    this.vsSource = vertexShader;
+    this.fsSource = fragmentShader;
+    this.context = context instanceof ManagedWebGLRenderingContext2 ? context : new ManagedWebGLRenderingContext2(context);
+    this.context.addRestorable(this);
+    this.compile();
+  }
+  compile() {
+    const gl = this.context.gl;
+    try {
+      this.vs = this.compileShader(gl.VERTEX_SHADER, this.vertexShader);
+      if (!this.vs)
+        throw new Error("Couldn't compile vertex shader.");
+      this.fs = this.compileShader(gl.FRAGMENT_SHADER, this.fragmentShader);
+      if (!this.fs)
+        throw new Error("Couldn#t compile fragment shader.");
+      this.program = this.compileProgram(this.vs, this.fs);
+    } catch (e) {
+      this.dispose();
+      throw e;
+    }
+  }
+  compileShader(type, source) {
+    const gl = this.context.gl;
+    const shader = gl.createShader(type);
+    if (!shader)
+      throw new Error("Couldn't create shader.");
+    gl.shaderSource(shader, source);
+    gl.compileShader(shader);
+    if (!gl.getShaderParameter(shader, gl.COMPILE_STATUS)) {
+      const error = `Couldn't compile shader: ${gl.getShaderInfoLog(shader)}`;
+      gl.deleteShader(shader);
+      if (!gl.isContextLost())
+        throw new Error(error);
+    }
+    return shader;
+  }
+  compileProgram(vs, fs) {
+    const gl = this.context.gl;
+    const program = gl.createProgram();
+    if (!program)
+      throw new Error("Couldn't compile program.");
+    gl.attachShader(program, vs);
+    gl.attachShader(program, fs);
+    gl.linkProgram(program);
+    if (!gl.getProgramParameter(program, gl.LINK_STATUS)) {
+      const error = `Couldn't compile shader program: ${gl.getProgramInfoLog(program)}`;
+      gl.deleteProgram(program);
+      if (!gl.isContextLost())
+        throw new Error(error);
+    }
+    return program;
+  }
+  restore() {
+    this.compile();
+  }
+  bind() {
+    this.context.gl.useProgram(this.program);
+  }
+  unbind() {
+    this.context.gl.useProgram(null);
+  }
+  setUniformi(uniform, value) {
+    this.context.gl.uniform1i(this.getUniformLocation(uniform), value);
+  }
+  setUniformf(uniform, value) {
+    this.context.gl.uniform1f(this.getUniformLocation(uniform), value);
+  }
+  setUniform2f(uniform, value, value2) {
+    this.context.gl.uniform2f(this.getUniformLocation(uniform), value, value2);
+  }
+  setUniform3f(uniform, value, value2, value3) {
+    this.context.gl.uniform3f(this.getUniformLocation(uniform), value, value2, value3);
+  }
+  setUniform4f(uniform, value, value2, value3, value4) {
+    this.context.gl.uniform4f(this.getUniformLocation(uniform), value, value2, value3, value4);
+  }
+  setUniform2x2f(uniform, value) {
+    const gl = this.context.gl;
+    this.tmp2x2.set(value);
+    gl.uniformMatrix2fv(this.getUniformLocation(uniform), false, this.tmp2x2);
+  }
+  setUniform3x3f(uniform, value) {
+    const gl = this.context.gl;
+    this.tmp3x3.set(value);
+    gl.uniformMatrix3fv(this.getUniformLocation(uniform), false, this.tmp3x3);
+  }
+  setUniform4x4f(uniform, value) {
+    const gl = this.context.gl;
+    this.tmp4x4.set(value);
+    gl.uniformMatrix4fv(this.getUniformLocation(uniform), false, this.tmp4x4);
+  }
+  getUniformLocation(uniform) {
+    const gl = this.context.gl;
+    if (!this.program)
+      throw new Error("Shader not compiled.");
+    const location = gl.getUniformLocation(this.program, uniform);
+    if (!location && !gl.isContextLost())
+      throw new Error(`Couldn't find location for uniform ${uniform}`);
+    return location;
+  }
+  getAttributeLocation(attribute) {
+    const gl = this.context.gl;
+    if (!this.program)
+      throw new Error("Shader not compiled.");
+    const location = gl.getAttribLocation(this.program, attribute);
+    if (location === -1 && !gl.isContextLost())
+      throw new Error(`Couldn't find location for attribute ${attribute}`);
+    return location;
+  }
+  dispose() {
+    this.context.removeRestorable(this);
+    const gl = this.context.gl;
+    if (this.vs) {
+      gl.deleteShader(this.vs);
+      this.vs = null;
+    }
+    if (this.fs) {
+      gl.deleteShader(this.fs);
+      this.fs = null;
+    }
+    if (this.program) {
+      gl.deleteProgram(this.program);
+      this.program = null;
+    }
+  }
+  static newColoredTextured(context) {
+    const vs = `
+attribute vec4 ${Shader3.POSITION};
+attribute vec4 ${Shader3.COLOR};
+attribute vec2 ${Shader3.TEXCOORDS};
+uniform mat4 ${Shader3.MVP_MATRIX};
+varying vec4 v_color;
+varying vec2 v_texCoords;
+
+void main () {
+	v_color = ${Shader3.COLOR};
+	v_texCoords = ${Shader3.TEXCOORDS};
+	gl_Position = ${Shader3.MVP_MATRIX} * ${Shader3.POSITION};
+}
+`;
+    const fs = `
+#ifdef GL_ES
+	#define LOWP lowp
+	precision mediump float;
+#else
+	#define LOWP
+#endif
+varying LOWP vec4 v_color;
+varying vec2 v_texCoords;
+uniform sampler2D u_texture;
+
+void main () {
+	gl_FragColor = v_color * texture2D(u_texture, v_texCoords);
+}
+`;
+    return new Shader3(context, vs, fs);
+  }
+  static newTwoColoredTextured(context) {
+    const vs = `
+attribute vec4 ${Shader3.POSITION};
+attribute vec4 ${Shader3.COLOR};
+attribute vec4 ${Shader3.COLOR2};
+attribute vec2 ${Shader3.TEXCOORDS};
+uniform mat4 ${Shader3.MVP_MATRIX};
+varying vec4 v_light;
+varying vec4 v_dark;
+varying vec2 v_texCoords;
+
+void main () {
+	v_light = ${Shader3.COLOR};
+	v_dark = ${Shader3.COLOR2};
+	v_texCoords = ${Shader3.TEXCOORDS};
+	gl_Position = ${Shader3.MVP_MATRIX} * ${Shader3.POSITION};
+}
+`;
+    const fs = `
+#ifdef GL_ES
+	#define LOWP lowp
+	precision mediump float;
+#else
+	#define LOWP
+#endif
+varying LOWP vec4 v_light;
+varying LOWP vec4 v_dark;
+varying vec2 v_texCoords;
+uniform sampler2D u_texture;
+
+void main () {
+	vec4 texColor = texture2D(u_texture, v_texCoords);
+	gl_FragColor.a = texColor.a * v_light.a;
+	gl_FragColor.rgb = ((texColor.a - 1.0) * v_dark.a + 1.0 - texColor.rgb) * v_dark.rgb + texColor.rgb * v_light.rgb;
+}
+`;
+    return new Shader3(context, vs, fs);
+  }
+  static newColored(context) {
+    const vs = `
+attribute vec4 ${Shader3.POSITION};
+attribute vec4 ${Shader3.COLOR};
+uniform mat4 ${Shader3.MVP_MATRIX};
+varying vec4 v_color;
+
+void main () {
+	v_color = ${Shader3.COLOR};
+	gl_Position = ${Shader3.MVP_MATRIX} * ${Shader3.POSITION};
+}
+`;
+    const fs = `
+#ifdef GL_ES
+	#define LOWP lowp
+	precision mediump float;
+#else
+	#define LOWP
+#endif
+varying LOWP vec4 v_color;
+
+void main () {
+	gl_FragColor = v_color;
+}
+`;
+    return new Shader3(context, vs, fs);
+  }
+}
+
+// node_modules/spine-webgl-4.3/dist/Mesh.js
+class Mesh3 {
+  attributes;
+  context;
+  vertices;
+  verticesBuffer = null;
+  verticesLength = 0;
+  dirtyVertices = false;
+  indices;
+  indicesBuffer = null;
+  indicesLength = 0;
+  dirtyIndices = false;
+  elementsPerVertex = 0;
+  getAttributes() {
+    return this.attributes;
+  }
+  maxVertices() {
+    return this.vertices.length / this.elementsPerVertex;
+  }
+  numVertices() {
+    return this.verticesLength / this.elementsPerVertex;
+  }
+  setVerticesLength(length) {
+    this.dirtyVertices = true;
+    this.verticesLength = length;
+  }
+  getVertices() {
+    return this.vertices;
+  }
+  maxIndices() {
+    return this.indices.length;
+  }
+  numIndices() {
+    return this.indicesLength;
+  }
+  setIndicesLength(length) {
+    this.dirtyIndices = true;
+    this.indicesLength = length;
+  }
+  getIndices() {
+    return this.indices;
+  }
+  getVertexSizeInFloats() {
+    let size = 0;
+    for (let i = 0;i < this.attributes.length; i++) {
+      const attribute = this.attributes[i];
+      size += attribute.numElements;
+    }
+    return size;
+  }
+  constructor(context, attributes, maxVertices, maxIndices) {
+    this.attributes = attributes;
+    this.context = context instanceof ManagedWebGLRenderingContext2 ? context : new ManagedWebGLRenderingContext2(context);
+    this.elementsPerVertex = 0;
+    for (let i = 0;i < attributes.length; i++) {
+      this.elementsPerVertex += attributes[i].numElements;
+    }
+    this.vertices = new Float32Array(maxVertices * this.elementsPerVertex);
+    this.indices = new Uint16Array(maxIndices);
+    this.context.addRestorable(this);
+  }
+  setVertices(vertices) {
+    this.dirtyVertices = true;
+    if (vertices.length > this.vertices.length)
+      throw Error(`Mesh can't store more than ${this.maxVertices()} vertices`);
+    this.vertices.set(vertices, 0);
+    this.verticesLength = vertices.length;
+  }
+  setIndices(indices) {
+    this.dirtyIndices = true;
+    if (indices.length > this.indices.length)
+      throw Error(`Mesh can't store more than ${this.maxIndices()} indices`);
+    this.indices.set(indices, 0);
+    this.indicesLength = indices.length;
+  }
+  draw(shader, primitiveType) {
+    this.drawWithOffset(shader, primitiveType, 0, this.indicesLength > 0 ? this.indicesLength : this.verticesLength / this.elementsPerVertex);
+  }
+  drawWithOffset(shader, primitiveType, offset, count) {
+    const gl = this.context.gl;
+    if (this.dirtyVertices || this.dirtyIndices)
+      this.update();
+    this.bind(shader);
+    if (this.indicesLength > 0) {
+      gl.drawElements(primitiveType, count, gl.UNSIGNED_SHORT, offset * 2);
+    } else {
+      gl.drawArrays(primitiveType, offset, count);
+    }
+    this.unbind(shader);
+  }
+  bind(shader) {
+    const gl = this.context.gl;
+    gl.bindBuffer(gl.ARRAY_BUFFER, this.verticesBuffer);
+    let offset = 0;
+    for (let i = 0;i < this.attributes.length; i++) {
+      const attrib = this.attributes[i];
+      const location = shader.getAttributeLocation(attrib.name);
+      gl.enableVertexAttribArray(location);
+      gl.vertexAttribPointer(location, attrib.numElements, gl.FLOAT, false, this.elementsPerVertex * 4, offset * 4);
+      offset += attrib.numElements;
+    }
+    if (this.indicesLength > 0)
+      gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, this.indicesBuffer);
+  }
+  unbind(shader) {
+    const gl = this.context.gl;
+    for (let i = 0;i < this.attributes.length; i++) {
+      const attrib = this.attributes[i];
+      const location = shader.getAttributeLocation(attrib.name);
+      gl.disableVertexAttribArray(location);
+    }
+    gl.bindBuffer(gl.ARRAY_BUFFER, null);
+    if (this.indicesLength > 0)
+      gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, null);
+  }
+  update() {
+    const gl = this.context.gl;
+    if (this.dirtyVertices) {
+      if (!this.verticesBuffer) {
+        this.verticesBuffer = gl.createBuffer();
+      }
+      gl.bindBuffer(gl.ARRAY_BUFFER, this.verticesBuffer);
+      gl.bufferData(gl.ARRAY_BUFFER, this.vertices.subarray(0, this.verticesLength), gl.DYNAMIC_DRAW);
+      this.dirtyVertices = false;
+    }
+    if (this.dirtyIndices) {
+      if (!this.indicesBuffer) {
+        this.indicesBuffer = gl.createBuffer();
+      }
+      gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, this.indicesBuffer);
+      gl.bufferData(gl.ELEMENT_ARRAY_BUFFER, this.indices.subarray(0, this.indicesLength), gl.DYNAMIC_DRAW);
+      this.dirtyIndices = false;
+    }
+  }
+  restore() {
+    this.verticesBuffer = null;
+    this.indicesBuffer = null;
+    this.update();
+  }
+  dispose() {
+    this.context.removeRestorable(this);
+    const gl = this.context.gl;
+    gl.deleteBuffer(this.verticesBuffer);
+    gl.deleteBuffer(this.indicesBuffer);
+  }
+}
+
+class VertexAttribute2 {
+  name;
+  type;
+  numElements;
+  constructor(name, type, numElements) {
+    this.name = name;
+    this.type = type;
+    this.numElements = numElements;
+  }
+}
+
+class Position2Attribute2 extends VertexAttribute2 {
+  constructor() {
+    super(Shader3.POSITION, VertexAttributeType2.Float, 2);
+  }
+}
+
+class Position3Attribute2 extends VertexAttribute2 {
+  constructor() {
+    super(Shader3.POSITION, VertexAttributeType2.Float, 3);
+  }
+}
+
+class TexCoordAttribute2 extends VertexAttribute2 {
+  constructor(unit = 0) {
+    super(Shader3.TEXCOORDS + (unit === 0 ? "" : unit), VertexAttributeType2.Float, 2);
+  }
+}
+
+class ColorAttribute2 extends VertexAttribute2 {
+  constructor() {
+    super(Shader3.COLOR, VertexAttributeType2.Float, 4);
+  }
+}
+
+class Color2Attribute2 extends VertexAttribute2 {
+  constructor() {
+    super(Shader3.COLOR2, VertexAttributeType2.Float, 4);
+  }
+}
+var VertexAttributeType2;
+(function(VertexAttributeType) {
+  VertexAttributeType[VertexAttributeType["Float"] = 0] = "Float";
+})(VertexAttributeType2 || (VertexAttributeType2 = {}));
+
+// node_modules/spine-webgl-4.3/dist/PolygonBatcher.js
+var GL_ONE2 = 1;
+var GL_ONE_MINUS_SRC_COLOR2 = 769;
+var GL_ONE_MINUS_SRC_ALPHA2 = 771;
+var GL_DST_COLOR2 = 774;
+
+class PolygonBatcher3 {
+  static disableCulling = false;
+  context;
+  drawCalls = 0;
+  static globalDrawCalls = 0;
+  isDrawing = false;
+  mesh;
+  shader = null;
+  lastTexture = null;
+  verticesLength = 0;
+  indicesLength = 0;
+  srcColorBlend;
+  srcAlphaBlend;
+  dstBlend;
+  cullWasEnabled = false;
+  constructor(context, twoColorTint = true, maxVertices = 10920) {
+    if (maxVertices > 10920)
+      throw new Error(`Can't have more than 10920 triangles per batch: ${maxVertices}`);
+    this.context = context instanceof ManagedWebGLRenderingContext2 ? context : new ManagedWebGLRenderingContext2(context);
+    const attributes = twoColorTint ? [new Position2Attribute2, new ColorAttribute2, new TexCoordAttribute2, new Color2Attribute2] : [new Position2Attribute2, new ColorAttribute2, new TexCoordAttribute2];
+    this.mesh = new Mesh3(context, attributes, maxVertices, maxVertices * 3);
+    const gl = this.context.gl;
+    this.srcColorBlend = gl.SRC_ALPHA;
+    this.srcAlphaBlend = gl.ONE;
+    this.dstBlend = gl.ONE_MINUS_SRC_ALPHA;
+  }
+  begin(shader) {
+    if (this.isDrawing)
+      throw new Error("PolygonBatch is already drawing. Call PolygonBatch.end() before calling PolygonBatch.begin()");
+    this.drawCalls = 0;
+    this.shader = shader;
+    this.lastTexture = null;
+    this.isDrawing = true;
+    const gl = this.context.gl;
+    gl.enable(gl.BLEND);
+    gl.blendFuncSeparate(this.srcColorBlend, this.dstBlend, this.srcAlphaBlend, this.dstBlend);
+    if (PolygonBatcher3.disableCulling) {
+      this.cullWasEnabled = gl.isEnabled(gl.CULL_FACE);
+      if (this.cullWasEnabled)
+        gl.disable(gl.CULL_FACE);
+    }
+  }
+  static blendModesGL = [
+    { srcRgbPma: GL_ONE2, dstRgb: GL_ONE_MINUS_SRC_ALPHA2, srcAlpha: GL_ONE2 },
+    { srcRgbPma: GL_ONE2, dstRgb: GL_ONE2, srcAlpha: GL_ONE2 },
+    { srcRgbPma: GL_DST_COLOR2, dstRgb: GL_ONE_MINUS_SRC_ALPHA2, srcAlpha: GL_ONE2 },
+    { srcRgbPma: GL_ONE2, dstRgb: GL_ONE_MINUS_SRC_COLOR2, srcAlpha: GL_ONE2 }
+  ];
+  setBlendMode(blendMode) {
+    const blendModeGL = PolygonBatcher3.blendModesGL[blendMode];
+    const srcColorBlend = blendModeGL.srcRgbPma;
+    const srcAlphaBlend = blendModeGL.srcAlpha;
+    const dstBlend = blendModeGL.dstRgb;
+    if (this.srcColorBlend === srcColorBlend && this.srcAlphaBlend === srcAlphaBlend && this.dstBlend === dstBlend)
+      return;
+    this.srcColorBlend = srcColorBlend;
+    this.srcAlphaBlend = srcAlphaBlend;
+    this.dstBlend = dstBlend;
+    if (this.isDrawing) {
+      this.flush();
+    }
+    const gl = this.context.gl;
+    gl.blendFuncSeparate(srcColorBlend, dstBlend, srcAlphaBlend, dstBlend);
+  }
+  draw(texture, vertices, indices) {
+    if (texture !== this.lastTexture) {
+      this.flush();
+      this.lastTexture = texture;
+    } else if (this.verticesLength + vertices.length > this.mesh.getVertices().length || this.indicesLength + indices.length > this.mesh.getIndices().length) {
+      this.flush();
+    }
+    const indexStart = this.mesh.numVertices();
+    this.mesh.getVertices().set(vertices, this.verticesLength);
+    this.verticesLength += vertices.length;
+    this.mesh.setVerticesLength(this.verticesLength);
+    const indicesArray = this.mesh.getIndices();
+    for (let i = this.indicesLength, j = 0;j < indices.length; i++, j++)
+      indicesArray[i] = indices[j] + indexStart;
+    this.indicesLength += indices.length;
+    this.mesh.setIndicesLength(this.indicesLength);
+  }
+  flush() {
+    if (this.verticesLength === 0)
+      return;
+    if (!this.lastTexture)
+      throw new Error("No texture set.");
+    if (!this.shader)
+      throw new Error("No shader set.");
+    this.lastTexture.bind();
+    this.mesh.draw(this.shader, this.context.gl.TRIANGLES);
+    this.verticesLength = 0;
+    this.indicesLength = 0;
+    this.mesh.setVerticesLength(0);
+    this.mesh.setIndicesLength(0);
+    this.drawCalls++;
+    PolygonBatcher3.globalDrawCalls++;
+  }
+  end() {
+    if (!this.isDrawing)
+      throw new Error("PolygonBatch is not drawing. Call PolygonBatch.begin() before calling PolygonBatch.end()");
+    if (this.verticesLength > 0 || this.indicesLength > 0)
+      this.flush();
+    this.shader = null;
+    this.lastTexture = null;
+    this.isDrawing = false;
+    const gl = this.context.gl;
+    gl.disable(gl.BLEND);
+    if (PolygonBatcher3.disableCulling) {
+      if (this.cullWasEnabled)
+        gl.enable(gl.CULL_FACE);
+    }
+  }
+  getDrawCalls() {
+    return this.drawCalls;
+  }
+  static getAndResetGlobalDrawCalls() {
+    const result = PolygonBatcher3.globalDrawCalls;
+    PolygonBatcher3.globalDrawCalls = 0;
+    return result;
+  }
+  dispose() {
+    this.mesh.dispose();
+  }
+}
+
+// node_modules/spine-webgl-4.3/dist/ShapeRenderer.js
+class ShapeRenderer3 {
+  context;
+  isDrawing = false;
+  mesh;
+  shapeType = ShapeType2.Filled;
+  color = new Color2(1, 1, 1, 1);
+  shader = null;
+  vertexIndex = 0;
+  tmp = new Vector22;
+  srcColorBlend;
+  srcAlphaBlend;
+  dstBlend;
+  constructor(context, maxVertices = 10920) {
+    if (maxVertices > 10920)
+      throw new Error(`Can't have more than 10920 triangles per batch: ${maxVertices}`);
+    this.context = context instanceof ManagedWebGLRenderingContext2 ? context : new ManagedWebGLRenderingContext2(context);
+    this.mesh = new Mesh3(context, [new Position2Attribute2, new ColorAttribute2], maxVertices, 0);
+    const gl = this.context.gl;
+    this.srcColorBlend = gl.SRC_ALPHA;
+    this.srcAlphaBlend = gl.ONE;
+    this.dstBlend = gl.ONE_MINUS_SRC_ALPHA;
+  }
+  begin(shader) {
+    if (this.isDrawing)
+      throw new Error("ShapeRenderer.begin() has already been called");
+    this.shader = shader;
+    this.vertexIndex = 0;
+    this.isDrawing = true;
+    const gl = this.context.gl;
+    gl.enable(gl.BLEND);
+    gl.blendFuncSeparate(this.srcColorBlend, this.dstBlend, this.srcAlphaBlend, this.dstBlend);
+  }
+  setBlendMode(srcColorBlend, srcAlphaBlend, dstBlend) {
+    this.srcColorBlend = srcColorBlend;
+    this.srcAlphaBlend = srcAlphaBlend;
+    this.dstBlend = dstBlend;
+    if (this.isDrawing) {
+      this.flush();
+      const gl = this.context.gl;
+      gl.blendFuncSeparate(srcColorBlend, dstBlend, srcAlphaBlend, dstBlend);
+    }
+  }
+  setColor(color) {
+    this.color.setFromColor(color);
+  }
+  setColorWith(r, g, b, a) {
+    this.color.set(r, g, b, a);
+  }
+  point(x, y, color) {
+    this.check(ShapeType2.Point, 1);
+    if (!color)
+      color = this.color;
+    this.vertex(x, y, color);
+  }
+  line(x, y, x2, y2, color) {
+    this.check(ShapeType2.Line, 2);
+    if (!color)
+      color = this.color;
+    this.vertex(x, y, color);
+    this.vertex(x2, y2, color);
+  }
+  triangle(filled, x, y, x2, y2, x3, y3, color, color2, color3) {
+    this.check(filled ? ShapeType2.Filled : ShapeType2.Line, 3);
+    if (!color)
+      color = this.color;
+    if (!color2)
+      color2 = this.color;
+    if (!color3)
+      color3 = this.color;
+    if (filled) {
+      this.vertex(x, y, color);
+      this.vertex(x2, y2, color2);
+      this.vertex(x3, y3, color3);
+    } else {
+      this.vertex(x, y, color);
+      this.vertex(x2, y2, color2);
+      this.vertex(x2, y2, color);
+      this.vertex(x3, y3, color2);
+      this.vertex(x3, y3, color);
+      this.vertex(x, y, color2);
+    }
+  }
+  quad(filled, x, y, x2, y2, x3, y3, x4, y4, color, color2, color3, color4) {
+    this.check(filled ? ShapeType2.Filled : ShapeType2.Line, 3);
+    if (!color)
+      color = this.color;
+    if (!color2)
+      color2 = this.color;
+    if (!color3)
+      color3 = this.color;
+    if (!color4)
+      color4 = this.color;
+    if (filled) {
+      this.vertex(x, y, color);
+      this.vertex(x2, y2, color2);
+      this.vertex(x3, y3, color3);
+      this.vertex(x3, y3, color3);
+      this.vertex(x4, y4, color4);
+      this.vertex(x, y, color);
+    } else {
+      this.vertex(x, y, color);
+      this.vertex(x2, y2, color2);
+      this.vertex(x2, y2, color2);
+      this.vertex(x3, y3, color3);
+      this.vertex(x3, y3, color3);
+      this.vertex(x4, y4, color4);
+      this.vertex(x4, y4, color4);
+      this.vertex(x, y, color);
+    }
+  }
+  rect(filled, x, y, width, height, color) {
+    this.quad(filled, x, y, x + width, y, x + width, y + height, x, y + height, color, color, color, color);
+  }
+  rectLine(filled, x1, y1, x2, y2, width, color) {
+    this.check(filled ? ShapeType2.Filled : ShapeType2.Line, 8);
+    if (!color)
+      color = this.color;
+    const t = this.tmp.set(y2 - y1, x1 - x2);
+    t.normalize();
+    width *= 0.5;
+    const tx = t.x * width;
+    const ty = t.y * width;
+    if (!filled) {
+      this.vertex(x1 + tx, y1 + ty, color);
+      this.vertex(x1 - tx, y1 - ty, color);
+      this.vertex(x2 + tx, y2 + ty, color);
+      this.vertex(x2 - tx, y2 - ty, color);
+      this.vertex(x2 + tx, y2 + ty, color);
+      this.vertex(x1 + tx, y1 + ty, color);
+      this.vertex(x2 - tx, y2 - ty, color);
+      this.vertex(x1 - tx, y1 - ty, color);
+    } else {
+      this.vertex(x1 + tx, y1 + ty, color);
+      this.vertex(x1 - tx, y1 - ty, color);
+      this.vertex(x2 + tx, y2 + ty, color);
+      this.vertex(x2 - tx, y2 - ty, color);
+      this.vertex(x2 + tx, y2 + ty, color);
+      this.vertex(x1 - tx, y1 - ty, color);
+    }
+  }
+  x(x, y, size) {
+    this.line(x - size, y - size, x + size, y + size);
+    this.line(x - size, y + size, x + size, y - size);
+  }
+  polygon(polygonVertices, offset, count, color) {
+    if (count < 3)
+      throw new Error("Polygon must contain at least 3 vertices");
+    this.check(ShapeType2.Line, count * 2);
+    if (!color)
+      color = this.color;
+    offset <<= 1;
+    count <<= 1;
+    const firstX = polygonVertices[offset];
+    const firstY = polygonVertices[offset + 1];
+    const last = offset + count;
+    for (let i = offset, n = offset + count - 2;i < n; i += 2) {
+      const x1 = polygonVertices[i];
+      const y1 = polygonVertices[i + 1];
+      let x2 = 0;
+      let y2 = 0;
+      if (i + 2 >= last) {
+        x2 = firstX;
+        y2 = firstY;
+      } else {
+        x2 = polygonVertices[i + 2];
+        y2 = polygonVertices[i + 3];
+      }
+      this.vertex(x1, y1, color);
+      this.vertex(x2, y2, color);
+    }
+  }
+  circle(filled, x, y, radius, color, segments = 0) {
+    if (segments === 0)
+      segments = Math.max(1, 6 * MathUtils2.cbrt(radius) | 0);
+    if (segments <= 0)
+      throw new Error("segments must be > 0.");
+    if (!color)
+      color = this.color;
+    const angle = 2 * MathUtils2.PI / segments;
+    const cos = Math.cos(angle);
+    const sin = Math.sin(angle);
+    let cx = radius, cy = 0;
+    if (!filled) {
+      this.check(ShapeType2.Line, segments * 2 + 2);
+      for (let i = 0;i < segments; i++) {
+        this.vertex(x + cx, y + cy, color);
+        const temp = cx;
+        cx = cos * cx - sin * cy;
+        cy = sin * temp + cos * cy;
+        this.vertex(x + cx, y + cy, color);
+      }
+      this.vertex(x + cx, y + cy, color);
+    } else {
+      this.check(ShapeType2.Filled, segments * 3 + 3);
+      segments--;
+      for (let i = 0;i < segments; i++) {
+        this.vertex(x, y, color);
+        this.vertex(x + cx, y + cy, color);
+        const temp = cx;
+        cx = cos * cx - sin * cy;
+        cy = sin * temp + cos * cy;
+        this.vertex(x + cx, y + cy, color);
+      }
+      this.vertex(x, y, color);
+      this.vertex(x + cx, y + cy, color);
+    }
+    cx = radius;
+    cy = 0;
+    this.vertex(x + cx, y + cy, color);
+  }
+  curve(x1, y1, cx1, cy1, cx2, cy2, x2, y2, segments, color) {
+    this.check(ShapeType2.Line, segments * 2 + 2);
+    if (!color)
+      color = this.color;
+    const subdiv_step = 1 / segments;
+    const subdiv_step2 = subdiv_step * subdiv_step;
+    const subdiv_step3 = subdiv_step * subdiv_step * subdiv_step;
+    const pre1 = 3 * subdiv_step;
+    const pre2 = 3 * subdiv_step2;
+    const pre4 = 6 * subdiv_step2;
+    const pre5 = 6 * subdiv_step3;
+    const tmp1x = x1 - cx1 * 2 + cx2;
+    const tmp1y = y1 - cy1 * 2 + cy2;
+    const tmp2x = (cx1 - cx2) * 3 - x1 + x2;
+    const tmp2y = (cy1 - cy2) * 3 - y1 + y2;
+    let fx = x1;
+    let fy = y1;
+    let dfx = (cx1 - x1) * pre1 + tmp1x * pre2 + tmp2x * subdiv_step3;
+    let dfy = (cy1 - y1) * pre1 + tmp1y * pre2 + tmp2y * subdiv_step3;
+    let ddfx = tmp1x * pre4 + tmp2x * pre5;
+    let ddfy = tmp1y * pre4 + tmp2y * pre5;
+    const dddfx = tmp2x * pre5;
+    const dddfy = tmp2y * pre5;
+    while (segments-- > 0) {
+      this.vertex(fx, fy, color);
+      fx += dfx;
+      fy += dfy;
+      dfx += ddfx;
+      dfy += ddfy;
+      ddfx += dddfx;
+      ddfy += dddfy;
+      this.vertex(fx, fy, color);
+    }
+    this.vertex(fx, fy, color);
+    this.vertex(x2, y2, color);
+  }
+  vertex(x, y, color) {
+    let idx = this.vertexIndex;
+    const vertices = this.mesh.getVertices();
+    vertices[idx++] = x;
+    vertices[idx++] = y;
+    vertices[idx++] = color.r;
+    vertices[idx++] = color.g;
+    vertices[idx++] = color.b;
+    vertices[idx++] = color.a;
+    this.vertexIndex = idx;
+  }
+  end() {
+    if (!this.isDrawing)
+      throw new Error("ShapeRenderer.begin() has not been called");
+    this.flush();
+    const gl = this.context.gl;
+    gl.disable(gl.BLEND);
+    this.isDrawing = false;
+  }
+  flush() {
+    if (this.vertexIndex === 0)
+      return;
+    if (!this.shader)
+      throw new Error("No shader set.");
+    this.mesh.setVerticesLength(this.vertexIndex);
+    this.mesh.draw(this.shader, this.shapeType);
+    this.vertexIndex = 0;
+  }
+  check(shapeType, numVertices) {
+    if (!this.isDrawing)
+      throw new Error("ShapeRenderer.begin() has not been called");
+    if (this.shapeType === shapeType) {
+      if (this.mesh.maxVertices() - this.mesh.numVertices() < numVertices)
+        this.flush();
+      else
+        return;
+    } else {
+      this.flush();
+      this.shapeType = shapeType;
+    }
+  }
+  dispose() {
+    this.mesh.dispose();
+  }
+}
+var ShapeType2;
+(function(ShapeType) {
+  ShapeType[ShapeType["Point"] = 0] = "Point";
+  ShapeType[ShapeType["Line"] = 1] = "Line";
+  ShapeType[ShapeType["Filled"] = 4] = "Filled";
+})(ShapeType2 || (ShapeType2 = {}));
+
+// node_modules/spine-webgl-4.3/dist/SkeletonDebugRenderer.js
+class SkeletonDebugRenderer3 {
+  boneLineColor = new Color2(1, 0, 0, 1);
+  boneOriginColor = new Color2(0, 1, 0, 1);
+  attachmentLineColor = new Color2(0, 0, 1, 0.5);
+  triangleLineColor = new Color2(1, 0.64, 0, 0.5);
+  pathColor = new Color2().setFromString("FF7F00");
+  clipColor = new Color2(0.8, 0, 0, 2);
+  aabbColor = new Color2(0, 1, 0, 0.5);
+  drawBones = true;
+  drawRegionAttachments = true;
+  drawBoundingBoxes = true;
+  drawMeshHull = true;
+  drawMeshTriangles = true;
+  drawPaths = true;
+  drawSkeletonXY = false;
+  drawClipping = true;
+  scale = 1;
+  boneWidth = 2;
+  context;
+  bounds = new SkeletonBounds3;
+  temp = [];
+  vertices = Utils3.newFloatArray(2 * 1024);
+  static LIGHT_GRAY = new Color2(192 / 255, 192 / 255, 192 / 255, 1);
+  static GREEN = new Color2(0, 1, 0, 1);
+  constructor(context) {
+    this.context = context instanceof ManagedWebGLRenderingContext2 ? context : new ManagedWebGLRenderingContext2(context);
+  }
+  draw(shapes, skeleton, ignoredBones) {
+    const skeletonX = skeleton.x;
+    const skeletonY = skeleton.y;
+    const gl = this.context.gl;
+    shapes.setBlendMode(gl.ONE, gl.ONE, gl.ONE_MINUS_SRC_ALPHA);
+    const bones = skeleton.bones;
+    if (this.drawBones) {
+      shapes.setColor(this.boneLineColor);
+      for (let i = 0, n = bones.length;i < n; i++) {
+        const bone = bones[i];
+        if (ignoredBones && ignoredBones.indexOf(bone.data.name) > -1)
+          continue;
+        if (!bone.parent)
+          continue;
+        const boneApplied = bone.appliedPose;
+        const x = bone.data.length * boneApplied.a + boneApplied.worldX;
+        const y = bone.data.length * boneApplied.c + boneApplied.worldY;
+        shapes.rectLine(true, boneApplied.worldX, boneApplied.worldY, x, y, this.boneWidth * this.scale);
+      }
+      if (this.drawSkeletonXY)
+        shapes.x(skeletonX, skeletonY, 4 * this.scale);
+    }
+    if (this.drawRegionAttachments) {
+      shapes.setColor(this.attachmentLineColor);
+      const slots = skeleton.slots;
+      for (let i = 0, n = slots.length;i < n; i++) {
+        const slot = slots[i];
+        if (!slot.bone.active)
+          continue;
+        const attachment = slot.appliedPose.attachment;
+        if (attachment instanceof RegionAttachment3) {
+          const vertices = this.vertices;
+          attachment.computeWorldVertices(slot, attachment.getOffsets(slot.appliedPose), vertices, 0, 2);
+          shapes.line(vertices[0], vertices[1], vertices[2], vertices[3]);
+          shapes.line(vertices[2], vertices[3], vertices[4], vertices[5]);
+          shapes.line(vertices[4], vertices[5], vertices[6], vertices[7]);
+          shapes.line(vertices[6], vertices[7], vertices[0], vertices[1]);
+        }
+      }
+    }
+    if (this.drawMeshHull || this.drawMeshTriangles) {
+      const slots = skeleton.slots;
+      for (let i = 0, n = slots.length;i < n; i++) {
+        const slot = slots[i];
+        if (!slot.bone.active)
+          continue;
+        const attachment = slot.appliedPose.attachment;
+        if (!(attachment instanceof MeshAttachment3))
+          continue;
+        const vertices = this.vertices;
+        attachment.computeWorldVertices(skeleton, slot, 0, attachment.worldVerticesLength, vertices, 0, 2);
+        const triangles = attachment.triangles;
+        let hullLength = attachment.hullLength;
+        if (this.drawMeshTriangles) {
+          shapes.setColor(this.triangleLineColor);
+          for (let ii = 0, nn = triangles.length;ii < nn; ii += 3) {
+            const v1 = triangles[ii] * 2, v2 = triangles[ii + 1] * 2, v3 = triangles[ii + 2] * 2;
+            shapes.triangle(false, vertices[v1], vertices[v1 + 1], vertices[v2], vertices[v2 + 1], vertices[v3], vertices[v3 + 1]);
+          }
+        }
+        if (this.drawMeshHull && hullLength > 0) {
+          shapes.setColor(this.attachmentLineColor);
+          hullLength = (hullLength >> 1) * 2;
+          let lastX = vertices[hullLength - 2], lastY = vertices[hullLength - 1];
+          for (let ii = 0, nn = hullLength;ii < nn; ii += 2) {
+            const x = vertices[ii], y = vertices[ii + 1];
+            shapes.line(x, y, lastX, lastY);
+            lastX = x;
+            lastY = y;
+          }
+        }
+      }
+    }
+    if (this.drawBoundingBoxes) {
+      const bounds = this.bounds;
+      bounds.update(skeleton, true);
+      shapes.setColor(this.aabbColor);
+      shapes.rect(false, bounds.minX, bounds.minY, bounds.getWidth(), bounds.getHeight());
+      const polygons = bounds.polygons;
+      const boxes = bounds.boundingBoxes;
+      for (let i = 0, n = polygons.length;i < n; i++) {
+        const polygon = polygons[i];
+        shapes.setColor(boxes[i].color);
+        shapes.polygon(polygon, 0, polygon.length);
+      }
+    }
+    if (this.drawPaths) {
+      const slots = skeleton.slots;
+      for (let i = 0, n = slots.length;i < n; i++) {
+        const slot = slots[i];
+        if (!slot.bone.active)
+          continue;
+        const attachment = slot.appliedPose.attachment;
+        if (!(attachment instanceof PathAttachment3))
+          continue;
+        let nn = attachment.worldVerticesLength;
+        const world = this.temp = Utils3.setArraySize(this.temp, nn, 0);
+        attachment.computeWorldVertices(skeleton, slot, 0, nn, world, 0, 2);
+        const color = this.pathColor;
+        let x1 = world[2], y1 = world[3], x2 = 0, y2 = 0;
+        if (attachment.closed) {
+          shapes.setColor(color);
+          const cx1 = world[0], cy1 = world[1], cx2 = world[nn - 2], cy2 = world[nn - 1];
+          x2 = world[nn - 4];
+          y2 = world[nn - 3];
+          shapes.curve(x1, y1, cx1, cy1, cx2, cy2, x2, y2, 32);
+          shapes.setColor(SkeletonDebugRenderer3.LIGHT_GRAY);
+          shapes.line(x1, y1, cx1, cy1);
+          shapes.line(x2, y2, cx2, cy2);
+        }
+        nn -= 4;
+        for (let ii = 4;ii < nn; ii += 6) {
+          const cx1 = world[ii], cy1 = world[ii + 1], cx2 = world[ii + 2], cy2 = world[ii + 3];
+          x2 = world[ii + 4];
+          y2 = world[ii + 5];
+          shapes.setColor(color);
+          shapes.curve(x1, y1, cx1, cy1, cx2, cy2, x2, y2, 32);
+          shapes.setColor(SkeletonDebugRenderer3.LIGHT_GRAY);
+          shapes.line(x1, y1, cx1, cy1);
+          shapes.line(x2, y2, cx2, cy2);
+          x1 = x2;
+          y1 = y2;
+        }
+      }
+    }
+    if (this.drawBones) {
+      shapes.setColor(this.boneOriginColor);
+      for (let i = 0, n = bones.length;i < n; i++) {
+        const bone = bones[i];
+        if (ignoredBones && ignoredBones.indexOf(bone.data.name) > -1)
+          continue;
+        const boneApplied = bone.appliedPose;
+        shapes.circle(true, boneApplied.worldX, boneApplied.worldY, 3 * this.scale, this.boneOriginColor, 8);
+      }
+    }
+    if (this.drawClipping) {
+      const slots = skeleton.slots;
+      shapes.setColor(this.clipColor);
+      for (let i = 0, n = slots.length;i < n; i++) {
+        const slot = slots[i];
+        if (!slot.bone.active)
+          continue;
+        const attachment = slot.appliedPose.attachment;
+        if (!(attachment instanceof ClippingAttachment3))
+          continue;
+        const nn = attachment.worldVerticesLength;
+        const world = this.temp = Utils3.setArraySize(this.temp, nn, 0);
+        attachment.computeWorldVertices(skeleton, slot, 0, nn, world, 0, 2);
+        for (let i = 0, n = world.length;i < n; i += 2) {
+          const x = world[i];
+          const y = world[i + 1];
+          const x2 = world[(i + 2) % world.length];
+          const y2 = world[(i + 3) % world.length];
+          shapes.line(x, y, x2, y2);
+        }
+      }
+    }
+  }
+  dispose() {}
+}
+
+// node_modules/spine-webgl-4.3/dist/SkeletonRenderer.js
+class Renderable2 {
+  vertices;
+  numVertices;
+  numFloats;
+  constructor(vertices, numVertices, numFloats) {
+    this.vertices = vertices;
+    this.numVertices = numVertices;
+    this.numFloats = numFloats;
+  }
+}
+
+class SkeletonRenderer3 {
+  static QUAD_TRIANGLES = [0, 1, 2, 2, 3, 0];
+  tempColor = new Color2;
+  tempColor2 = new Color2;
+  vertices;
+  vertexSize = 2 + 2 + 4;
+  twoColorTint = false;
+  renderable = new Renderable2([], 0, 0);
+  clipper = new SkeletonClipping3;
+  pmaAdditiveBatching = true;
+  constructor(context, twoColorTint = true) {
+    this.twoColorTint = twoColorTint;
+    if (twoColorTint)
+      this.vertexSize += 4;
+    this.vertices = Utils3.newFloatArray(this.vertexSize * 1024);
+  }
+  draw(batcher, skeleton, slotRangeStart = -1, slotRangeEnd = -1, transformer = null) {
+    const clipper = this.clipper;
+    const twoColorTint = this.twoColorTint;
+    let blendMode = null;
+    const renderable = this.renderable;
+    let uvs;
+    let triangles;
+    const drawOrder = skeleton.drawOrder.appliedPose;
+    let attachmentColor;
+    const skeletonColor = skeleton.color;
+    const vertexSize = twoColorTint ? 12 : 8;
+    let inRange = false;
+    if (slotRangeStart === -1)
+      inRange = true;
+    for (let i = 0, n = drawOrder.length;i < n; i++) {
+      const slot = drawOrder[i];
+      if (!slot.bone.active) {
+        clipper.clipEnd(slot);
+        continue;
+      }
+      if (slotRangeStart >= 0 && slotRangeStart === slot.data.index) {
+        inRange = true;
+      }
+      if (!inRange) {
+        clipper.clipEnd(slot);
+        continue;
+      }
+      if (slotRangeEnd >= 0 && slotRangeEnd === slot.data.index) {
+        inRange = false;
+      }
+      const pose = slot.appliedPose;
+      const attachment = pose.attachment;
+      let texture;
+      if (attachment instanceof RegionAttachment3) {
+        renderable.vertices = this.vertices;
+        renderable.numVertices = 4;
+        renderable.numFloats = vertexSize << 2;
+        const sequence = attachment.sequence;
+        const sequenceIndex = sequence.resolveIndex(pose);
+        attachment.computeWorldVertices(slot, attachment.getOffsets(pose), renderable.vertices, 0, vertexSize);
+        triangles = SkeletonRenderer3.QUAD_TRIANGLES;
+        uvs = sequence.getUVs(sequenceIndex);
+        texture = sequence.regions[sequenceIndex]?.texture;
+        attachmentColor = attachment.color;
+      } else if (attachment instanceof MeshAttachment3) {
+        renderable.vertices = this.vertices;
+        renderable.numVertices = attachment.worldVerticesLength >> 1;
+        renderable.numFloats = renderable.numVertices * vertexSize;
+        if (renderable.numFloats > renderable.vertices.length) {
+          renderable.vertices = this.vertices = Utils3.newFloatArray(renderable.numFloats);
+        }
+        attachment.computeWorldVertices(skeleton, slot, 0, attachment.worldVerticesLength, renderable.vertices, 0, vertexSize);
+        triangles = attachment.triangles;
+        const sequence = attachment.sequence;
+        const sequenceIndex = sequence.resolveIndex(pose);
+        texture = sequence.regions[sequenceIndex]?.texture;
+        uvs = sequence.getUVs(sequenceIndex);
+        attachmentColor = attachment.color;
+      } else if (attachment instanceof ClippingAttachment3) {
+        clipper.clipEnd(slot);
+        clipper.clipStart(skeleton, slot, attachment);
+        continue;
+      } else {
+        clipper.clipEnd(slot);
+        continue;
+      }
+      if (texture) {
+        const slotColor = pose.color;
+        const finalColor = this.tempColor;
+        const alpha = skeletonColor.a * slotColor.a * attachmentColor.a;
+        finalColor.r = skeletonColor.r * slotColor.r * attachmentColor.r * alpha;
+        finalColor.g = skeletonColor.g * slotColor.g * attachmentColor.g * alpha;
+        finalColor.b = skeletonColor.b * slotColor.b * attachmentColor.b * alpha;
+        const slotBlendMode = slot.data.blendMode;
+        const additiveBlend = this.pmaAdditiveBatching && slotBlendMode === BlendMode2.Additive;
+        finalColor.a = additiveBlend ? 0 : alpha;
+        const darkColor = this.tempColor2;
+        if (!pose.darkColor)
+          darkColor.set(0, 0, 0, 1);
+        else {
+          darkColor.r = pose.darkColor.r * alpha;
+          darkColor.g = pose.darkColor.g * alpha;
+          darkColor.b = pose.darkColor.b * alpha;
+          darkColor.a = 1;
+        }
+        const batchBlendMode = additiveBlend ? BlendMode2.Normal : slotBlendMode;
+        if (batchBlendMode !== blendMode) {
+          blendMode = batchBlendMode;
+          batcher.setBlendMode(blendMode);
+        }
+        if (clipper.isClipping() && clipper.clipTriangles(renderable.vertices, triangles, triangles.length, uvs, finalColor, darkColor, twoColorTint, vertexSize)) {
+          const clippedVertices = new Float32Array(clipper.clippedVertices);
+          const clippedTriangles = clipper.clippedTriangles;
+          if (transformer)
+            transformer(clippedVertices, clippedVertices.length, vertexSize);
+          batcher.draw(texture, clippedVertices, clippedTriangles);
+        } else {
+          const verts = renderable.vertices;
+          if (!twoColorTint) {
+            for (let v = 2, u = 0, n = renderable.numFloats;v < n; v += vertexSize, u += 2) {
+              verts[v] = finalColor.r;
+              verts[v + 1] = finalColor.g;
+              verts[v + 2] = finalColor.b;
+              verts[v + 3] = finalColor.a;
+              verts[v + 4] = uvs[u];
+              verts[v + 5] = uvs[u + 1];
+            }
+          } else {
+            for (let v = 2, u = 0, n = renderable.numFloats;v < n; v += vertexSize, u += 2) {
+              verts[v] = finalColor.r;
+              verts[v + 1] = finalColor.g;
+              verts[v + 2] = finalColor.b;
+              verts[v + 3] = finalColor.a;
+              verts[v + 4] = uvs[u];
+              verts[v + 5] = uvs[u + 1];
+              verts[v + 6] = darkColor.r;
+              verts[v + 7] = darkColor.g;
+              verts[v + 8] = darkColor.b;
+              verts[v + 9] = darkColor.a;
+            }
+          }
+          const view = renderable.vertices.subarray(0, renderable.numFloats);
+          if (transformer)
+            transformer(renderable.vertices, renderable.numFloats, vertexSize);
+          batcher.draw(texture, view, triangles);
+        }
+      }
+      clipper.clipEnd(slot);
+    }
+    clipper.clipEnd();
+  }
+  getSkeletonClipping() {
+    return this.clipper;
+  }
+}
+
+// node_modules/spine-webgl-4.3/dist/SceneRenderer.js
+var quad2 = [
+  0,
+  0,
+  1,
+  1,
+  1,
+  1,
+  0,
+  0,
+  0,
+  0,
+  1,
+  1,
+  1,
+  1,
+  0,
+  0,
+  0,
+  0,
+  1,
+  1,
+  1,
+  1,
+  0,
+  0,
+  0,
+  0,
+  1,
+  1,
+  1,
+  1,
+  0,
+  0
+];
+var QUAD_TRIANGLES2 = [0, 1, 2, 2, 3, 0];
+var WHITE2 = new Color2(1, 1, 1, 1);
+
+class SceneRenderer3 {
+  context;
+  canvas;
+  camera;
+  batcher;
+  twoColorTint = false;
+  batcherShader;
+  shapes;
+  shapesShader;
+  activeRenderer = null;
+  maxCanvasWidth = 0;
+  maxCanvasHeight = 0;
+  skeletonRenderer;
+  skeletonDebugRenderer;
+  constructor(canvas, context, twoColorTint = true) {
+    this.canvas = canvas;
+    this.context = context instanceof ManagedWebGLRenderingContext2 ? context : new ManagedWebGLRenderingContext2(context);
+    this.twoColorTint = twoColorTint;
+    this.camera = new OrthoCamera2(canvas.width, canvas.height);
+    this.batcherShader = twoColorTint ? Shader3.newTwoColoredTextured(this.context) : Shader3.newColoredTextured(this.context);
+    this.batcher = new PolygonBatcher3(this.context, twoColorTint);
+    this.shapesShader = Shader3.newColored(this.context);
+    this.shapes = new ShapeRenderer3(this.context);
+    this.skeletonRenderer = new SkeletonRenderer3(this.context, twoColorTint);
+    this.skeletonDebugRenderer = new SkeletonDebugRenderer3(this.context);
+  }
+  dispose() {
+    this.batcher.dispose();
+    this.batcherShader.dispose();
+    this.shapes.dispose();
+    this.shapesShader.dispose();
+    this.skeletonDebugRenderer.dispose();
+  }
+  begin() {
+    this.camera.update();
+    this.enableRenderer(this.batcher);
+  }
+  drawSkeleton(skeleton, slotRangeStart = -1, slotRangeEnd = -1, transform = null) {
+    this.enableRenderer(this.batcher);
+    this.skeletonRenderer.draw(this.batcher, skeleton, slotRangeStart, slotRangeEnd, transform);
+  }
+  drawSkeletonDebug(skeleton, ignoredBones) {
+    this.enableRenderer(this.shapes);
+    this.skeletonDebugRenderer.draw(this.shapes, skeleton, ignoredBones);
+  }
+  drawTexture(texture, x, y, width, height, color) {
+    this.enableRenderer(this.batcher);
+    if (!color)
+      color = WHITE2;
+    var i = 0;
+    quad2[i++] = x;
+    quad2[i++] = y;
+    quad2[i++] = color.r;
+    quad2[i++] = color.g;
+    quad2[i++] = color.b;
+    quad2[i++] = color.a;
+    quad2[i++] = 0;
+    quad2[i++] = 1;
+    if (this.twoColorTint) {
+      quad2[i++] = 0;
+      quad2[i++] = 0;
+      quad2[i++] = 0;
+      quad2[i++] = 0;
+    }
+    quad2[i++] = x + width;
+    quad2[i++] = y;
+    quad2[i++] = color.r;
+    quad2[i++] = color.g;
+    quad2[i++] = color.b;
+    quad2[i++] = color.a;
+    quad2[i++] = 1;
+    quad2[i++] = 1;
+    if (this.twoColorTint) {
+      quad2[i++] = 0;
+      quad2[i++] = 0;
+      quad2[i++] = 0;
+      quad2[i++] = 0;
+    }
+    quad2[i++] = x + width;
+    quad2[i++] = y + height;
+    quad2[i++] = color.r;
+    quad2[i++] = color.g;
+    quad2[i++] = color.b;
+    quad2[i++] = color.a;
+    quad2[i++] = 1;
+    quad2[i++] = 0;
+    if (this.twoColorTint) {
+      quad2[i++] = 0;
+      quad2[i++] = 0;
+      quad2[i++] = 0;
+      quad2[i++] = 0;
+    }
+    quad2[i++] = x;
+    quad2[i++] = y + height;
+    quad2[i++] = color.r;
+    quad2[i++] = color.g;
+    quad2[i++] = color.b;
+    quad2[i++] = color.a;
+    quad2[i++] = 0;
+    quad2[i++] = 0;
+    if (this.twoColorTint) {
+      quad2[i++] = 0;
+      quad2[i++] = 0;
+      quad2[i++] = 0;
+      quad2[i] = 0;
+    }
+    this.batcher.draw(texture, quad2, QUAD_TRIANGLES2);
+  }
+  drawTextureUV(texture, x, y, width, height, u, v, u2, v2, color) {
+    this.enableRenderer(this.batcher);
+    if (!color)
+      color = WHITE2;
+    var i = 0;
+    quad2[i++] = x;
+    quad2[i++] = y;
+    quad2[i++] = color.r;
+    quad2[i++] = color.g;
+    quad2[i++] = color.b;
+    quad2[i++] = color.a;
+    quad2[i++] = u;
+    quad2[i++] = v;
+    if (this.twoColorTint) {
+      quad2[i++] = 0;
+      quad2[i++] = 0;
+      quad2[i++] = 0;
+      quad2[i++] = 0;
+    }
+    quad2[i++] = x + width;
+    quad2[i++] = y;
+    quad2[i++] = color.r;
+    quad2[i++] = color.g;
+    quad2[i++] = color.b;
+    quad2[i++] = color.a;
+    quad2[i++] = u2;
+    quad2[i++] = v;
+    if (this.twoColorTint) {
+      quad2[i++] = 0;
+      quad2[i++] = 0;
+      quad2[i++] = 0;
+      quad2[i++] = 0;
+    }
+    quad2[i++] = x + width;
+    quad2[i++] = y + height;
+    quad2[i++] = color.r;
+    quad2[i++] = color.g;
+    quad2[i++] = color.b;
+    quad2[i++] = color.a;
+    quad2[i++] = u2;
+    quad2[i++] = v2;
+    if (this.twoColorTint) {
+      quad2[i++] = 0;
+      quad2[i++] = 0;
+      quad2[i++] = 0;
+      quad2[i++] = 0;
+    }
+    quad2[i++] = x;
+    quad2[i++] = y + height;
+    quad2[i++] = color.r;
+    quad2[i++] = color.g;
+    quad2[i++] = color.b;
+    quad2[i++] = color.a;
+    quad2[i++] = u;
+    quad2[i++] = v2;
+    if (this.twoColorTint) {
+      quad2[i++] = 0;
+      quad2[i++] = 0;
+      quad2[i++] = 0;
+      quad2[i] = 0;
+    }
+    this.batcher.draw(texture, quad2, QUAD_TRIANGLES2);
+  }
+  drawTextureRotated(texture, x, y, width, height, pivotX, pivotY, angle, color) {
+    this.enableRenderer(this.batcher);
+    if (!color)
+      color = WHITE2;
+    const worldOriginX = x + pivotX;
+    const worldOriginY = y + pivotY;
+    const fx = -pivotX;
+    const fy = -pivotY;
+    const fx2 = width - pivotX;
+    const fy2 = height - pivotY;
+    const p1x = fx;
+    const p1y = fy;
+    const p2x = fx;
+    const p2y = fy2;
+    const p3x = fx2;
+    const p3y = fy2;
+    const p4x = fx2;
+    const p4y = fy;
+    let x1 = 0;
+    let y1 = 0;
+    let x2 = 0;
+    let y2 = 0;
+    let x3 = 0;
+    let y3 = 0;
+    let x4 = 0;
+    let y4 = 0;
+    if (angle !== 0) {
+      const cos = MathUtils2.cosDeg(angle);
+      const sin = MathUtils2.sinDeg(angle);
+      x1 = cos * p1x - sin * p1y;
+      y1 = sin * p1x + cos * p1y;
+      x4 = cos * p2x - sin * p2y;
+      y4 = sin * p2x + cos * p2y;
+      x3 = cos * p3x - sin * p3y;
+      y3 = sin * p3x + cos * p3y;
+      x2 = x3 + (x1 - x4);
+      y2 = y3 + (y1 - y4);
+    } else {
+      x1 = p1x;
+      y1 = p1y;
+      x4 = p2x;
+      y4 = p2y;
+      x3 = p3x;
+      y3 = p3y;
+      x2 = p4x;
+      y2 = p4y;
+    }
+    x1 += worldOriginX;
+    y1 += worldOriginY;
+    x2 += worldOriginX;
+    y2 += worldOriginY;
+    x3 += worldOriginX;
+    y3 += worldOriginY;
+    x4 += worldOriginX;
+    y4 += worldOriginY;
+    var i = 0;
+    quad2[i++] = x1;
+    quad2[i++] = y1;
+    quad2[i++] = color.r;
+    quad2[i++] = color.g;
+    quad2[i++] = color.b;
+    quad2[i++] = color.a;
+    quad2[i++] = 0;
+    quad2[i++] = 1;
+    if (this.twoColorTint) {
+      quad2[i++] = 0;
+      quad2[i++] = 0;
+      quad2[i++] = 0;
+      quad2[i++] = 0;
+    }
+    quad2[i++] = x2;
+    quad2[i++] = y2;
+    quad2[i++] = color.r;
+    quad2[i++] = color.g;
+    quad2[i++] = color.b;
+    quad2[i++] = color.a;
+    quad2[i++] = 1;
+    quad2[i++] = 1;
+    if (this.twoColorTint) {
+      quad2[i++] = 0;
+      quad2[i++] = 0;
+      quad2[i++] = 0;
+      quad2[i++] = 0;
+    }
+    quad2[i++] = x3;
+    quad2[i++] = y3;
+    quad2[i++] = color.r;
+    quad2[i++] = color.g;
+    quad2[i++] = color.b;
+    quad2[i++] = color.a;
+    quad2[i++] = 1;
+    quad2[i++] = 0;
+    if (this.twoColorTint) {
+      quad2[i++] = 0;
+      quad2[i++] = 0;
+      quad2[i++] = 0;
+      quad2[i++] = 0;
+    }
+    quad2[i++] = x4;
+    quad2[i++] = y4;
+    quad2[i++] = color.r;
+    quad2[i++] = color.g;
+    quad2[i++] = color.b;
+    quad2[i++] = color.a;
+    quad2[i++] = 0;
+    quad2[i++] = 0;
+    if (this.twoColorTint) {
+      quad2[i++] = 0;
+      quad2[i++] = 0;
+      quad2[i++] = 0;
+      quad2[i] = 0;
+    }
+    this.batcher.draw(texture, quad2, QUAD_TRIANGLES2);
+  }
+  drawRegion(region, x, y, width, height, color) {
+    this.enableRenderer(this.batcher);
+    if (!color)
+      color = WHITE2;
+    var i = 0;
+    quad2[i++] = x;
+    quad2[i++] = y;
+    quad2[i++] = color.r;
+    quad2[i++] = color.g;
+    quad2[i++] = color.b;
+    quad2[i++] = color.a;
+    quad2[i++] = region.u;
+    quad2[i++] = region.v2;
+    if (this.twoColorTint) {
+      quad2[i++] = 0;
+      quad2[i++] = 0;
+      quad2[i++] = 0;
+      quad2[i++] = 0;
+    }
+    quad2[i++] = x + width;
+    quad2[i++] = y;
+    quad2[i++] = color.r;
+    quad2[i++] = color.g;
+    quad2[i++] = color.b;
+    quad2[i++] = color.a;
+    quad2[i++] = region.u2;
+    quad2[i++] = region.v2;
+    if (this.twoColorTint) {
+      quad2[i++] = 0;
+      quad2[i++] = 0;
+      quad2[i++] = 0;
+      quad2[i++] = 0;
+    }
+    quad2[i++] = x + width;
+    quad2[i++] = y + height;
+    quad2[i++] = color.r;
+    quad2[i++] = color.g;
+    quad2[i++] = color.b;
+    quad2[i++] = color.a;
+    quad2[i++] = region.u2;
+    quad2[i++] = region.v;
+    if (this.twoColorTint) {
+      quad2[i++] = 0;
+      quad2[i++] = 0;
+      quad2[i++] = 0;
+      quad2[i++] = 0;
+    }
+    quad2[i++] = x;
+    quad2[i++] = y + height;
+    quad2[i++] = color.r;
+    quad2[i++] = color.g;
+    quad2[i++] = color.b;
+    quad2[i++] = color.a;
+    quad2[i++] = region.u;
+    quad2[i++] = region.v;
+    if (this.twoColorTint) {
+      quad2[i++] = 0;
+      quad2[i++] = 0;
+      quad2[i++] = 0;
+      quad2[i] = 0;
+    }
+    this.batcher.draw(region.page.texture, quad2, QUAD_TRIANGLES2);
+  }
+  line(x, y, x2, y2, color, color2) {
+    this.enableRenderer(this.shapes);
+    this.shapes.line(x, y, x2, y2, color);
+  }
+  triangle(filled, x, y, x2, y2, x3, y3, color, color2, color3) {
+    this.enableRenderer(this.shapes);
+    this.shapes.triangle(filled, x, y, x2, y2, x3, y3, color, color2, color3);
+  }
+  quad(filled, x, y, x2, y2, x3, y3, x4, y4, color, color2, color3, color4) {
+    this.enableRenderer(this.shapes);
+    this.shapes.quad(filled, x, y, x2, y2, x3, y3, x4, y4, color, color2, color3, color4);
+  }
+  rect(filled, x, y, width, height, color) {
+    this.enableRenderer(this.shapes);
+    this.shapes.rect(filled, x, y, width, height, color);
+  }
+  rectLine(filled, x1, y1, x2, y2, width, color) {
+    this.enableRenderer(this.shapes);
+    this.shapes.rectLine(filled, x1, y1, x2, y2, width, color);
+  }
+  polygon(polygonVertices, offset, count, color) {
+    this.enableRenderer(this.shapes);
+    this.shapes.polygon(polygonVertices, offset, count, color);
+  }
+  circle(filled, x, y, radius, color, segments = 0) {
+    this.enableRenderer(this.shapes);
+    this.shapes.circle(filled, x, y, radius, color, segments);
+  }
+  curve(x1, y1, cx1, cy1, cx2, cy2, x2, y2, segments, color) {
+    this.enableRenderer(this.shapes);
+    this.shapes.curve(x1, y1, cx1, cy1, cx2, cy2, x2, y2, segments, color);
+  }
+  end() {
+    if (this.activeRenderer === this.batcher)
+      this.batcher.end();
+    else if (this.activeRenderer === this.shapes)
+      this.shapes.end();
+    this.activeRenderer = null;
+  }
+  resize(resizeMode, worldWidth, worldHeight) {
+    const canvas = this.canvas;
+    const dpr = this.getSafeDevicePixelRatio(canvas.clientWidth, canvas.clientHeight);
+    var w = Math.round(canvas.clientWidth * dpr);
+    var h = Math.round(canvas.clientHeight * dpr);
+    if (canvas.width !== w || canvas.height !== h) {
+      canvas.width = w;
+      canvas.height = h;
+    }
+    if (resizeMode === ResizeMode2.FitClip && worldWidth !== undefined && worldHeight !== undefined) {
+      const targetRatio = h / w, sourceRatio = worldHeight / worldWidth;
+      const scale = targetRatio > sourceRatio ? w / worldWidth : h / worldHeight;
+      worldWidth *= scale;
+      worldHeight *= scale;
+      this.camera.setViewport(worldWidth, worldHeight);
+      this.context.gl.viewport((w - worldWidth) / 2, (h - worldHeight) / 2, worldWidth, worldHeight);
+    } else {
+      if (resizeMode === ResizeMode2.Fit) {
+        const targetWidth = this.camera.viewportWidth, targetHeight = this.camera.viewportHeight;
+        const targetRatio = targetHeight / targetWidth, sourceRatio = h / w;
+        const scale = targetRatio < sourceRatio ? targetWidth / w : targetHeight / h;
+        this.camera.setViewport(w * scale, h * scale);
+      } else if (resizeMode === ResizeMode2.Expand)
+        this.camera.setViewport(w, h);
+      this.context.gl.viewport(0, 0, w, h);
+    }
+    this.camera.update();
+  }
+  getSafeDevicePixelRatio(cssWidth, cssHeight) {
+    const dpr = window.devicePixelRatio || 1;
+    if (cssWidth <= 0 || cssHeight <= 0)
+      return dpr;
+    if (this.maxCanvasWidth === 0 || this.maxCanvasHeight === 0) {
+      const gl = this.context.gl;
+      const maxRenderbufferSize = gl.getParameter(gl.MAX_RENDERBUFFER_SIZE);
+      const maxViewportDims = gl.getParameter(gl.MAX_VIEWPORT_DIMS);
+      this.maxCanvasWidth = Math.min(maxRenderbufferSize, maxViewportDims[0]);
+      this.maxCanvasHeight = Math.min(maxRenderbufferSize, maxViewportDims[1]);
+    }
+    return Math.min(dpr, this.maxCanvasWidth / cssWidth, this.maxCanvasHeight / cssHeight);
+  }
+  enableRenderer(renderer) {
+    if (this.activeRenderer === renderer)
+      return;
+    this.end();
+    if (renderer instanceof PolygonBatcher3) {
+      this.batcherShader.bind();
+      this.batcherShader.setUniform4x4f(Shader3.MVP_MATRIX, this.camera.projectionView.values);
+      this.batcherShader.setUniformi("u_texture", 0);
+      this.batcher.begin(this.batcherShader);
+      this.activeRenderer = this.batcher;
+    } else if (renderer instanceof ShapeRenderer3) {
+      this.shapesShader.bind();
+      this.shapesShader.setUniform4x4f(Shader3.MVP_MATRIX, this.camera.projectionView.values);
+      this.shapes.begin(this.shapesShader);
+      this.activeRenderer = this.shapes;
+    } else
+      this.activeRenderer = this.skeletonDebugRenderer;
+  }
+}
+var ResizeMode2;
+(function(ResizeMode) {
+  ResizeMode[ResizeMode["Stretch"] = 0] = "Stretch";
+  ResizeMode[ResizeMode["Expand"] = 1] = "Expand";
+  ResizeMode[ResizeMode["Fit"] = 2] = "Fit";
+  ResizeMode[ResizeMode["FitClip"] = 3] = "FitClip";
+})(ResizeMode2 || (ResizeMode2 = {}));
+
+// node_modules/spine-webgl-4.3/dist/LoadingScreen.js
+var spinnerImage2;
+var logoImage2;
+var loaded2 = 0;
+var FADE_IN2 = 1;
+var FADE_OUT2 = 1;
+var logoWidth2 = 165;
+var logoHeight2 = 108;
+var spinnerSize2 = 163;
+
+class LoadingScreen3 {
+  renderer;
+  logo = null;
+  spinner = null;
+  angle = 0;
+  fadeOut = 0;
+  fadeIn = 0;
+  timeKeeper = new TimeKeeper2;
+  backgroundColor = new Color2(0.135, 0.135, 0.135, 1);
+  tempColor = new Color2;
+  constructor(renderer) {
+    this.renderer = renderer;
+    this.timeKeeper.maxDelta = 9;
+    if (!logoImage2) {
+      const isSafari = navigator.userAgent.indexOf("Safari") > -1;
+      const onload = () => loaded2++;
+      logoImage2 = new Image;
+      logoImage2.src = SPINE_LOGO_DATA2;
+      if (!isSafari)
+        logoImage2.crossOrigin = "anonymous";
+      logoImage2.onload = onload;
+      spinnerImage2 = new Image;
+      spinnerImage2.src = SPINNER_DATA2;
+      if (!isSafari)
+        spinnerImage2.crossOrigin = "anonymous";
+      spinnerImage2.onload = onload;
+    }
+  }
+  dispose() {
+    this.logo?.dispose();
+    this.spinner?.dispose();
+  }
+  draw(complete = false) {
+    if (loaded2 < 2 || complete && this.fadeOut > FADE_OUT2)
+      return;
+    this.timeKeeper.update();
+    let a = Math.abs(Math.sin(this.timeKeeper.totalTime + 0.25));
+    this.angle -= this.timeKeeper.delta * 200 * (1 + 1.5 * Math.pow(a, 5));
+    const tempColor = this.tempColor;
+    const renderer = this.renderer;
+    const canvas = renderer.canvas;
+    const gl = renderer.context.gl;
+    renderer.resize(ResizeMode2.Expand);
+    renderer.camera.position.set(canvas.width / 2, canvas.height / 2, 0);
+    renderer.batcher.setBlendMode(BlendMode2.Normal);
+    if (complete) {
+      this.fadeOut += this.timeKeeper.delta * (this.timeKeeper.totalTime < 1 ? 2 : 1);
+      if (this.fadeOut > FADE_OUT2)
+        return;
+      tempColor.setFromColor(this.backgroundColor);
+      a = 1 - this.fadeOut / FADE_OUT2;
+      a = 1 - (a - 1) * (a - 1);
+      tempColor.a *= a;
+      if (tempColor.a > 0) {
+        renderer.camera.zoom = 1;
+        renderer.begin();
+        renderer.quad(true, 0, 0, canvas.width, 0, canvas.width, canvas.height, 0, canvas.height, tempColor, tempColor, tempColor, tempColor);
+        renderer.end();
+      }
+    } else {
+      this.fadeIn += this.timeKeeper.delta;
+      if (this.backgroundColor.a > 0) {
+        gl.clearColor(this.backgroundColor.r, this.backgroundColor.g, this.backgroundColor.b, this.backgroundColor.a);
+        gl.clear(gl.COLOR_BUFFER_BIT);
+      }
+      a = 1;
+    }
+    a *= Math.min(this.fadeIn / FADE_IN2, 1);
+    tempColor.set(a, a, a, a);
+    if (!this.logo) {
+      this.logo = new GLTexture3(renderer.context, logoImage2, true);
+      this.spinner = new GLTexture3(renderer.context, spinnerImage2, true);
+    }
+    renderer.camera.zoom = Math.max(1, spinnerSize2 / canvas.height);
+    renderer.begin();
+    renderer.drawTexture(this.logo, (canvas.width - logoWidth2) / 2, (canvas.height - logoHeight2) / 2, logoWidth2, logoHeight2, tempColor);
+    if (this.spinner)
+      renderer.drawTextureRotated(this.spinner, (canvas.width - spinnerSize2) / 2, (canvas.height - spinnerSize2) / 2, spinnerSize2, spinnerSize2, spinnerSize2 / 2, spinnerSize2 / 2, this.angle, tempColor);
+    renderer.end();
+  }
+  drawInCoordinates(x, y) {
+    if (loaded2 < 2)
+      return;
+    this.timeKeeper.update();
+    const renderer = this.renderer;
+    renderer.batcher.setBlendMode(BlendMode2.Normal);
+    if (!this.logo) {
+      this.logo = new GLTexture3(renderer.context, logoImage2, true);
+      this.spinner = new GLTexture3(renderer.context, spinnerImage2, true);
+    }
+    const shiftedX = x - logoWidth2 / 2;
+    const shiftedY = y - logoHeight2 / 2;
+    renderer.drawTexture(this.logo, shiftedX, shiftedY, logoWidth2, logoHeight2);
+    this.angle -= this.timeKeeper.delta * 500;
+    if (this.spinner)
+      renderer.drawTextureRotated(this.spinner, shiftedX, shiftedY - 25, spinnerSize2, spinnerSize2, spinnerSize2 / 2, spinnerSize2 / 2, this.angle);
+  }
+}
+var SPINNER_DATA2 = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKMAAACjCAYAAADmbK6AAAALKElEQVR42u2de2iW5R/GPzuqcwfnnKfNmafl5tTNHWzqNi3DEMQykcAoJSsySkspjSIk0iD/07Kf4R+FnVBDUTshZGpWUEJaaiWFgZlUFmXmIe3HNXthyebeZ77P9H13ffBG8Y8H7ut7vff93N/7fu4vGGPiFZiez/Qtw9lytJajfzfw9z/j+efPOv7cV8W+lUNY2a8T/ayTCRsWFLJA5rtUO1LLkV5p9LJeJizQiHeqnlOtmVFtdTGrrZkJCxYXsTgaI6r9MY4/UpNItW4mFDaXsTlaM6qVZlBq3UwofFrJp0HMWJ9DvXUzobCznJ1BzFjWlTLrZkJh/TDWBzFjTgo51s2EgnKI0Rrx+FiOWzNzVaym91Syx5qZsGBWb2ZFa0ZN6dbMhAWTcpkUrRmXD2K5NTNhgVbH0Zpxbl/mWjMTFvRIo0e0ZpzcncnWzISKtvmiMWNRJ4qslwmVXRXsas2Ix8ZwzFqZsGFREYtaM+Oaa1ljrUzYkJ9G/ok6TlzKjJWZVFor0y7c1Zu7WjLiqiGsskamXdHopyT4vALmzS9k/t19uHtKHlOSIMn6xAtARjIZ1sFcUSZ0Y4La+G6M18hS2IlCn4a+WoC0JNL0d/dUupdnUj40g6EJ2VEdMnhrOG/p5f/jUXz8SgmvaGU6KpNRNsLVQV0OdXf24s63h/P2gWoOrBjMCr2GJFQnnxnIM3q5P1PPmaYv+4ev4/C6UtbpV2gzXCkgL5W8Bwt48OIc6ul6Tp+s4+SyASxLiI4+PYCn1bHzDZxvaQW6vZzto7MYnQIpNkf7kp5EuozYUroqEjcNKHHd0Tl9mBPN1pk+hFeieGBnBtog7UXjsj9pWg+m6duecw2cay1OC/uxMC47KmP9OIYfoz1YoC20J/rzRG4quTZK2EAyJGs20qwUbYw0aNRmUxtvfUW/uEtNzc1NB1/X8LVyd15hh82F43AvD+VlXcsSJEZa1CQ3ejleAO7oxR3RDP0XN91X4+NXYb8nkv7UNTwV7e0YTdu7I3g33t7tuaEbNwSZpps2fSyvs4M2Tjhot+jb0Xzbltj8r5j/xVt/6Z1Ob93U1ZYO691EhhzchcHeXosVjcNZysyezLw4xRZt05R+fTeuj8vOj+zKyG0j2aZcVVs6v+QalnjrMFZASQYl2nBoSyz06e3j/Xk8rgWYmMvEICu2pm1HOTuc7okV8FgRj0XukwzanhvCc/F+72TjoQjdObN1OFuDLmh0xP+WHtxiI10ukJlCprb4guiv1fP+avZrS1C7NAkliHZjDtZwMMgqbukAltpMlwuMy2FcEBPqvfLLar5Uqi0hBdEwryy+Mv5n6zkbjTBa+dlMlwvUZFETZKGiFM7tvbhdJ3gSVRO0wzIjnxmvl/J6a6JsGMYGrahtpssFeqbR841S3mhN80OjOaSDEdqd6SjaMKgzgzRK7q1ib3PT9sYyNo7JZoyNFNvRcVMZmy7WOvIuryv/Zvdmdt90+nY0bRp3AvROohFwdwW7dTG7RFlbwlqdrbOBYg005NAQmZU0HWt1rXMBH1Xw0dQ8pmqzoaPmdhun7bHZjNVe9qP9eFQfO1VkUmHjhAVUZ1GtnKFSbjrkrPfy4i4UW5t/6ZxM54J0CqxFe81KpGsQyE4h23oYY4wxxhhjjDHGGGOMMcYYY4wxxhhjjDHGGGOMMcYYY4wxxhhjjDHGGGOMMcYYY4wxxhhjjLna+bdOy+IiFquIpGq16Pb79cNYv3IIK/X/ugx+Ui6TVKvYVU9Nc8gX8od8Ir/IN/KPfCQ/yVfyl/6/pfJvLChkQdD6wyqntquCXYuKWJSfRr6D0dEAxV3xlw/khyD+kd/ku/88cHo+09tS3LBpO1HHCVUqcIA6CqB4K+6X6x35L/JM2loXurlWmUmlA5XogOIcK8/If5HncrSWo7F6cKIWPjT/RXGOlWfkv8hzaWsN4uaaysE6WIkOKM6x8oz8F3kusXqo2vxC5jtYiQ4ozrH0TeS5qIZcrB7qkrwdA8U5Vp6R/yLPZV8V+2L14Cl5THGwEh1QnGPlGfkv8lyUlIzFQ1cNYVVHrcjZ0VCcFe9Y+Eb+izy3ceclUl43aFN52DXXssYpnY6a4qFS8ZcP2uIf+e7inRh6pdFrdTGrm8uiHx/L8T2V7NGWzvJBLJ/bl7mTuzO5qBNFDoiJID/IF/KHfCK/yDfyT3O7d/KbfNfS80hNIrU0g9L6HOq1x5iTQo6FNpeLfCQ/yVfyl3xmXYwxxhhjjDHGGGOMMcYYY4wxxhhjjDHGGGOMMcYYY4wxxhhjjDHGGGOMMcYYY4wxxhhjjDHNk9z4JwJ0SqKTdQkbyEwhU393T6V7zzR6pieR3tE1ITeVXImhe6BXDGZFdRbVeank2TBhcaEMr0rwbixj49IBLL2/L/ffmMuNHfqO9tFZjJYBd1ewO3Lx+IcVfKhqna5nHZYR6XFPH+5R3eeI5t9fx/fvjeC9Jdew5OKZKqFR/RDVKL6vL/f9PJafmyvHsL+a/ff24V6NmjZQbGchVbY6UM2BluqHv1rCqzVZ1KQlkZboepCdQvacPsz5bjTfXao+yMEaDt7Wk9tSIMVGig3TejCtJSM2bSpkPjWPqd1S6Zao+lORSYWmgkOjORRNwZqd5ezMSiHLRooNr5XwWjS6/1XHX9vL2T67N7M1iyXa9JCrYjVrS1gbpJyw6hBfsmiNCYT0P9/A+Wj1/6qGr5YNYFlJBiWJogEzezLz/ZG8/9s4fgtSyuvNYbyp1IONFBtu7sHNv4/j9yAxUHWrdaWsG9+N8XHd+YxkMpSy+aySz841cC5oXbmHCnnI74yxAgZ3YbDeB4PEQCOpBpFNZWwa2ZWRcdnxLsl00crtRB0n2lLg8JNRfDKoM4NsolgBSmw/UMADba1+qpmqfyf6x1u/0a/og3I+aEunP6/i86osqmygcGarF4p54dex/Bo0LqfqOfVwIQ/HW5/RSkwV1oN2WLlHTc82TljAwM4M1O5LWwYKZTjibYXNS0N5KcjKTe10PadfLObFuJwK4ozp+UzXDBTUjL+M5ZcBnRkQV53dMIwNQTu6bSTbVEzbi5awuVByd2E/FgaN0Tc1fKOzBHHV2aAdVSdv6s5NNkp7cSH/++xAng2yyHx+CM/H21YhfdPp+0U1X0TbSZnXx8faG9Aop0MS0cToh1p+iLcpOkLj9t/JOk5eqoPHxnDsyf486an5yqCDK7XZ1O4oZ4dWyy3FSXHUAYq47uyYbMZoGmhpG3DlEFb6uNiVBhpyaHhnBO8oJmfqOROJjzIiP43hJ8UxITqqX56S2Hur2KsOnq3nrE6PPNKPRwrSKbAZrjTQNZmuE7oxYXMZmxWbw9dxWFu4W4ezVedOE6qzI7oyYkY+M7TPeWsPbk2UX1qioSN+E3OZqOR2cReKE+qQRFN0Pi7y73g/UawU1KzezJpXwLz5hczX1ueUPKYkNb6GJQZ+j7/aAfRZREsv+quGsMoamXZBW2Gt5eU0alorEzYsKmJRa/m4NdeyxlqZsCGa84DKnVorEzboC7podis69DfIJmwufHMc7famvvmxZiYsKOtKWbRm1OcW1syEBboSJFozLh/EcmtmwgIluaM14/phrLdmJixYXMTiaM24p5I91syEBTphFOR7Y2tmwgJNvUFOr+tov3UzoaAv44KYUatv62ZCoemdhtG0+hzqrZsJBR08DWLG0gxKrZu50qvpxos3U5NItW4mFPp1ot+lPlpq2lYXs9qamVBZUMiC1ox4pJYjvlfStAu6GmTLcLboMtPIV4/6im5fFfuUi9QIap2MiWP+D96R1vPmsD/fAAAAAElFTkSuQmCC";
+var SPINE_LOGO_DATA2 = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKUAAABsCAYAAAALzHKmAAAQ7klEQVR42u3da4xdVRUA4D0zd2Y6nZY59DVtZ1puS9+lzC0YAi2UQ8AAQczFpPgA9VIeIQbirRqJ0cBUBVGjDr/QCKSNRSMmpuODxAdxqhgwxkhFjf6Sxh/+UUNVNGJCzR7uTvas7LXX2q9zzp3em6y0gTN3Zu75utZe5+yztxC9V+/Ve5X9En1Vjd7J6SFbLNF7naPw+l2jh7YHMBWssqMHtlsRdim4qsLtIawaPiHEQOLoNrA9iIkQDnRrVA1qD2LZ8ISoxYqKo13sQAtBWBayQWZUAXGRQM9JjCngDVY0UqJNDbQrMcaGmArdUKpIjbYiQLsCZCyIMQBy8QwnilR4Q5AuCpxFYvRFmBLbEiwKwpsSaWycVQGZBKMrwBjA9BhxDe57u2L2hOoKNCbOrgAZitEVYUxoKSMErQvSxYIzCkguRg5EF4AUhqUlhy/YUKSxcRaKsioYOQhD4I0yYxkR3PcJBcuFysmgsXAWBTMJyBCMIQh9kGGxXIXvexCQXbHGAMrBWTbM2CCpMSMLIxehC77lSJwXGth7M0FzoVJIXXDWQnGmhOkL0ic7YhhtWdGGkAuPAjUWGoF4faCmwBkbZmyUqUCyMqMLRA4+E6IsdTjidUHKBYrh9CnpRcH0ypKxsyOGEYNIIeTCOz91OIJ1QYoB5eAMyZo+MFNnyVTZ0YiRC9EGEMOyAgshxErHsL2XK1gOUgwohtM1a5YNM7Rsu4K0ZkcbRm4mpPBRwFZ5hg9eCqkrUB+csWGGogzNkqEgrdnRhpGLkINudaLgwvVB6oqzCjCTZElb2Y4B0gUjBtEG0ARnDRLjjoG9DwcshtQGlIPTljVjwUySLWNkyRCQVHa0ZUUTRAwgF91a33BEy0VKAcVwwqwZC2bqbOlUurllOxQkJzNyINoAYqjWhYYjWg5SCiiG05Q1U8FMjTIoS8YE6YORi1BHtJ4KIcQEEtTXUWAxpK44YVlPBdO1jCdFWTZIE8bVGEYMIRPcZGBw4HKQcoBiOE1ZMzbMgVQwU6JMAdKEEcuIJogUvg1YCCE2gsCO42DlIIVAKZwpYJaSLVNnSU6XjYHUmxhTmXaFaMO3EYkLqMC+FsLlIoVAKZzMrEnBhJeLfLNlKMrYWRIDCbOkFSSVHbHM6AKRC6/ODUewNqQ+OLlZkxpjUmV8MBbMUJSxyzY3Q1IgTRgxiBRCHdem0KDAUkBh9sRwwjEnAXMMgTnKhFlUtiwkS5rGka4g9SaGgxFmRC7AzTCEEBcyA36dDSsXqAtOLkysjGMwY5XxVChjZ0kuSCo7YlkRQsQQYtDEFsegsLoCxUp7Kpgps2UslFGzJGccSYHUmxhOZqwzEZqAbfUMCisHKIZzgsCpl3MTzMwTpi1bYp2477gyFKUxS7qWbdjY2EBS2dGE0QQRA7gNCyHEdhjE8RhUDlBT9tzgmjWZMFNlSy+Urk1OzCyJlW0XkK4YOQh1cDtcgwBrQmoDWkdgboBZE8mYsJSHlnFbJ+5bwmOPJ7lZkirbC8aRsMvmgtTHjBhGE0QbwJ2egUE1ITVlUC5OmDVdYNrKuN70xM6WoShjlW4464dbtiFIWK6x7GjESEHUUe0iYncnbMdQSE0Z1ITTNOb0hRmjjLtmS9dmJ2rp1jtuKktyyrb6YLEMCUHq2dGG0QQRQ7f72kzc+cJecerne8Wvv7JNPHPvenEkz8Sh3UtFc92QyGt9Yko/HgOLAIUZlItTz5ouMF3KuE+2jFLCQ1D6lm6fLMkBacuOJowYRBUXyfjuHjF3NhdnsfjvAfH6E9vFt9XxKgikEKgJZyyYalzOLeMu2bLbULI6bh+QGwmQ+rgRlumdGEQAao+K56bEL2woVUwOiev0r8OAUjiJrMmFCbvykGxZRAmPitK1dHM7bohyMsuyi/I8f0+e57fJYIKEZXpXo9E4mOf5XTKyLLvCBLETF8uY2SKepkC+dpX4T02Ivepr4HvZcOZ5fmee54fyPL+DmTUhzAs6n4n8bN5dr9f3YdkSg8nsxG0lPBVKVpNjG0/aGhzfLDmRZdnumZmZp8+c+cdZPV555fSr7Xb7s0jJ3i5Pcue4MxKkPPkvvXTqz/B92u32l0wYOzG1fkhcd/py8Rcbyq/vFM/KY1WA95h/3zzP71bfU6JsNpsfgj+P/FlbrdaDGExYyuXvLz8H+DudODH700ajcSM3W6Yu4alQ1spCOTd38jcKocTZbh9+9NixY99XJ8AEUkcpo9W64yH197m5k7+bnZ19QT+J09NHntQhwji/Jg58qi6++ofLxJ8gSFneVw2Ka4QQDfh1Ok4dZavVmtZ/nrm5k7/Vf55O1tRhboUw5+ZOvqyOl5+R/FyOHj32PYVU/tloNG5IXcKrhJIzngwp3fNjomazea/64BuNxts646f50lWv169utw9/DmtqdJQyZFaSJVuV6nq9fqMEof5/vV6/CYBqgJDlee+yAbF/+4i4ZWqZeNfaIfHWzn+Hx0KcEuU9+s8jv3ej0bhVlXOZydX/k0iRMeb8P0D5e6tj8zy/Xb9UJIc56h/yqVOnXul8lmuZ2bJslKmbHG7XrbpCmCXFRLvdfqQD6jTS3Jiy5I4OykM6ADV+1Eu1DmV6evopBORexzDi1L+X/HnGxsb2w3Hm9PSRJ9QxWPOTZdmlKht2hi+w6dkox5bqffI8fye3hDteGqKaHVsHXihKl0tB+h0cY+lute54AGRKDCW89LNTRynHb7ChUWVVjetOnJh9EYBUyPZeNCoOtsbFQwdXi4/esELcd+tq8cCHJ8UXp+viy9efLz7AgamjlKXc1AA1m83DoIRDlFubzeb96hhZLVTlgJ24gttutx+ONa50bHZKRenaeTs1OfpAfnr6yOOdE7EZdNwmlKocntXLNkA5JTGq47Ds+Lf94lWsyfnXleLfnIwJUN4DOnNYwuUxh2A3Ln9XULrfK8t3J27Tu3BVwiOjXJqoAy8UZej1yclGo3GTLN+gu3w+z/P3YaWbQqk3Ne12e4ZC+c8rxWsYytcPiP9RpZxCqWDKnxOiBNlyAUpOnGsoh4tA2Rm8X9xqtT6md5wyZmYe+0YRKL+1S/wYQ3n8zctBl5SBUv5djivfjMOPduIzcizeiYfr9foVvUwZG+XCuzibZKnSceZ5/v4QlKp8y7ElhnJlTeTP7BI/kllRYfzrfvHqFy4UX1vaL/aVlSmROzwbwdS29T2UcEwZF+V8ozM2lu1VY812u/15akypGh3TmFJesJbHHD167IdUxz3YJy5bNySuX1mbvy55CbMLtzU6tjGlsdFptVqfUMc0Go23F4wy1l2dSnbfvpMwVPe9WWVLDsrOJaF9MFu2Wq1PqmNkGce67xiXhTjdNwdlvV6/BgxfbPfBfVCetxi6b9/rlCup65QzM48dl2OjLMv26CibzeZ96sTIzEFdpwQXz9U1yrtVlpR/Zll2Fec65Y6l4pbbx8XHH9kknvzJlPjlHy8Tp29eKT5ou0aJoIT3w3dBlLDzVpfAJEZ1XOdaJZxnOSlvPMjPzxFljIvng914RwebsjYO7uhMyHu46sOfnf3Oz2TXDW6vvYxdFoIXz3Wc8J5zs9n8iOn2IrxTc2BM3Glqdp7dI553uaOjxrhwcob+MyuUpjs6WZZdon8OcigjPx8V+u+GTWFTSWEx3WYcdJ225jNDSE4q0GHCzlueHOyujn6bUWYgeb9ZZUaQPe+GzQ+Gc8+oOGhC+c1d4gfI16n3XDAhQ7+9qE9l01E2Go132GYKyXE1NiFDTcpoNpv3LOYJGWXNErJNW9sEp63p2RKiVPMn1bS1DgxsyhoGdGpmizj+xtXiDYnx7/vFmce3iWdW1cTVGEY4hQ2ZW0nNq8Qm/M6XbXm3S100lwGedFybuvNOibLI+ZS2ceU4eAxiEuvCkfmU8ycToDxETe6FgCBQHeqyAbFvfEhcO7BwDuXFCEbTZF840XeHK0jYcbs2OIGle0mVJ/mmnClEPQqxyTY5I8/zFhif7fSZee4bnrPOU4AssnRXHaVTCTd14dRDY3UbTIiSeFhsN/aMjgnqthFx880rxX3yATL5p3y4LPXzOaBkUyBjZMlYpbtQlIOBD475ZEusjMNSvkXe6VEoJVDkeZ2dzIfIFsRzU+JF2OyM9M9fTC/6SUYOyFQPjQ2nWiUjxnPfw5EeHqMWIqAeIFsAU847lJM2JM6xsewt1OIDLs99P7ZFHNdB/upS8XtPiD7PfLuCXJNolYyyFiNI/Zit65ItrOVafFbHcFohY7hPTN21Tjz4uc3iqfsnxKdX1MTl1OoYRFaMsToGB6Trw2JFP/OdZC2hJZ7ZkrMoAbbSGmelDJ91hFKuJeS7jlBMkJnrAqqJlgMUZS/dArPlGHNdSg5M3xXXtvquuEatvIYtDRhpxbUJuIgqsU5lGWtUploK0KuEU9mSW8YpmFQ556xNuYW7NiW13B+FkMiKHIy+C6eGgBxJvMR0oSv5hi6+z4HJyZoU0M2RVvDlrOQbcxVfX5AhZbuqy0v7ZstYMLHlAVlLTF9ALLbvu9Y5Zylpn/XOsd0ibIvxr2KCLHpp6SCUIdnSZSF+WzfOhem6GD+1KwR3Z4jNjrtDpNoZwmWd8yrupZN6Hx3fbMmFSe0Swdq2ZIPjxk1112Duo8OBGLrBkw/IoncdK2XHsdC9dHz204m50xh3tzFq1zFqtzHXrfCw7OgDsqyNnZLszVijsmXgrmNcmGtS78lIoMX2aJz03fKO2sDJddPQSCDPiQ1DfWBycY6XtXstc2PQKuxgG2McmXTPb9/9vmuJYXKyJrWjbeg+3xPM4O73nWqvbyw7xgZZSJbEUBa157cNJjdr2vb+5iA1YV3HxYscj30PDCEHIgcjtfm8K8hSsmRotkwFk5s1TTghUAopB6xrjHMBBkI0YYTZ0dZlxwLpkiWDULpmy5gwqayZgZNkA7oKQQCxctByYg0XIIEQQuRitGVHblMTA2ShKGPDpC6wu+DEgJqg2rDGDBtAF4Q6RAojp1xXGmSMbImVcR+YWNY04eQCtUG1ofUJ2/uvcETIgUhhdAE5GAlkKShjwHTNmhhODKgJqQ2sC14uOgyfD0IbRF+MlQaZAiZWyn2yJsTJATqGnHQO2Jhh+xlsACFCG0QbRtdyzQFZCZSxYPpmTS7Q5cjJHYNBYIkZpu99HoUQ/o4QIYSIZUZfjJ4ZMjZI32wZBDMU5yhy8pZTULl4XYP5fagMyEVoy4oupTpGduwnkloSlKEwY+AcQU4MhRTD6ovXBRwFzwWgCSEF0QVjJUGmgEllTS5OLlCIlIN1mS9mx/cZ5eLDALpCTI2RAhkTZQqYoTgpoCPECbaBHQ2ETL3PUl98ECAXYijG0OyYAmQoTG7W5ODkAF1CnVgm2JQx4okPA+gCMTbGskBGgRmaOblAh5GTORIrfKFx4VH4EIAxIXIxlg2SBbMvECY3e7oApbDaIgQu5/2HmeEKEINYiwSRi7EQkLFgumZOCuggctKGI4ULZN/vMeSLj0AYMytWEqMLzFg4fYDaoKaC6wvOFR4FkIPQFaILxrJAOsHsc/zlfYDWXE8qF22s8Pz5KHxcgEVALBtjJXBSSEOwFhk1Zgy4hitCT4hVw+gFs8/zwxqIBbUgyK7fcyA0PD9XX4iVxhiC0xdof6STWCsoBmKF7+cVCWFXQYyBMxRpf+STX1b0x45AhN0OMSrOGEirhrY/dfQAdjvS7oy+WCF6r1RIFxXWvlTRg1YVqFWBmxZbD99ig9pt0YPQw9rD1nstVri9V+/Ve3XrS/wfim4P5fIFxLoAAAAASUVORK5CYII=";
+// node_modules/spine-webgl-4.3/dist/SpineCanvas.js
+class SpineCanvas3 {
+  config;
+  context;
+  time = new TimeKeeper2;
+  htmlCanvas;
+  gl;
+  renderer;
+  assetManager;
+  input;
+  disposed = false;
+  constructor(canvas, config) {
+    this.config = config;
+    if (!config.pathPrefix)
+      config.pathPrefix = "";
+    if (!config.app)
+      config.app = {
+        loadAssets: () => {},
+        initialize: () => {},
+        update: () => {},
+        render: () => {},
+        error: () => {},
+        dispose: () => {}
+      };
+    if (!config.webglConfig)
+      config.webglConfig = { alpha: true };
+    this.htmlCanvas = canvas;
+    this.context = new ManagedWebGLRenderingContext2(canvas, config.webglConfig);
+    this.renderer = new SceneRenderer3(canvas, this.context);
+    this.gl = this.context.gl;
+    this.assetManager = new AssetManager3(this.context, config.pathPrefix);
+    this.input = new Input3(canvas);
+    if (config.app.loadAssets)
+      config.app.loadAssets(this);
+    const loop = () => {
+      if (this.disposed)
+        return;
+      requestAnimationFrame(loop);
+      this.time.update();
+      if (config.app.update)
+        config.app.update(this, this.time.delta);
+      if (config.app.render)
+        config.app.render(this);
+    };
+    const waitForAssets = () => {
+      if (this.disposed)
+        return;
+      if (this.assetManager.isLoadingComplete()) {
+        if (this.assetManager.hasErrors()) {
+          if (config.app.error)
+            config.app.error(this, this.assetManager.getErrors());
+        } else {
+          if (config.app.initialize)
+            config.app.initialize(this);
+          loop();
+        }
+        return;
+      }
+      requestAnimationFrame(waitForAssets);
+    };
+    requestAnimationFrame(waitForAssets);
+  }
+  clear(r, g, b, a) {
+    this.gl.clearColor(r, g, b, a);
+    this.gl.clear(this.gl.COLOR_BUFFER_BIT);
+  }
+  dispose() {
+    if (this.config.app.dispose)
+      this.config.app.dispose(this);
+    this.disposed = true;
+  }
+}
 // vendor/spine-webgl-3.8.js
 var __extends = function() {
   var extendStatics = function(d, b) {
@@ -23605,7 +38500,11 @@ var CLASSIFY_EXPRESSIONS = [
   "surprise",
   "neutral"
 ];
-var SUPPORTED_SPINE_VERSIONS = ["4.1", "3.8"];
+var SUPPORTED_SPINE_VERSIONS = ["3.8", "4.1", "4.3"];
+function supportedVersionsText(suffix = "") {
+  const names = SUPPORTED_SPINE_VERSIONS.map((version) => `${version}${suffix}`);
+  return names.length > 1 ? `${names.slice(0, -1).join(", ")} and ${names[names.length - 1]}` : names.join("");
+}
 function spineRuntimeFor(version) {
   const majorMinor = version.split(".").slice(0, 2).join(".");
   return SUPPORTED_SPINE_VERSIONS.find((supported) => supported === majorMinor) ?? null;
@@ -23792,11 +38691,54 @@ function sanitizeModelSettings(raw, description = null) {
 }
 
 // src/frontend/runtimes.ts
+function forEachVisibleTriangle41(spine, skeleton, minAlpha, visit) {
+  const vertices = [];
+  for (const slot of skeleton.drawOrder) {
+    if (!slot.bone.active)
+      continue;
+    const attachment = slot.getAttachment();
+    if (!attachment)
+      continue;
+    let triangles;
+    if (attachment instanceof spine.RegionAttachment) {
+      if (skeleton.color.a * slot.color.a * attachment.color.a < minAlpha)
+        continue;
+      vertices.length = 8;
+      attachment.computeWorldVertices(slot, vertices, 0, 2);
+      triangles = spine.SkeletonRenderer.QUAD_TRIANGLES;
+    } else if (attachment instanceof spine.MeshAttachment) {
+      if (skeleton.color.a * slot.color.a * attachment.color.a < minAlpha)
+        continue;
+      vertices.length = attachment.worldVerticesLength;
+      attachment.computeWorldVertices(slot, 0, attachment.worldVerticesLength, vertices, 0, 2);
+      triangles = attachment.triangles;
+    } else {
+      continue;
+    }
+    if (visit(vertices, triangles) === true)
+      return;
+  }
+}
+function skeletonApi41(spine) {
+  return {
+    premultipliesTextures: false,
+    createTexture: (context, image) => new spine.GLTexture(context, image),
+    setupSlots: (skeleton) => skeleton.setSlotsToSetupPose(),
+    poseAtStart(skeleton, animation) {
+      skeleton.setToSetupPose();
+      animation?.apply(skeleton, 0, 0, false, [], 1, spine.MixBlend.setup, spine.MixDirection.mixIn);
+      skeleton.updateWorldTransform();
+    },
+    updateWorld: (skeleton) => skeleton.updateWorldTransform(),
+    forEachVisibleTriangle: (skeleton, minAlpha, visit) => forEachVisibleTriangle41(spine, skeleton, minAlpha, visit)
+  };
+}
 PolygonBatcher.blendModesGL[BlendMode.Additive].srcAlpha = 0;
 var runtime41 = {
   version: "4.1",
   spine: exports_dist,
-  readAtlas: (text) => new TextureAtlas(text)
+  readAtlas: (text) => new TextureAtlas(text),
+  ...skeletonApi41(exports_dist)
 };
 var ns38 = spine_webgl_3_8_default;
 var spine38 = { ...ns38, ...ns38.webgl };
@@ -23879,9 +38821,60 @@ function convertAtlas38(source) {
 var runtime38 = {
   version: "3.8",
   spine: spine38,
-  readAtlas: (text) => convertAtlas38(new TextureAtlas(text))
+  readAtlas: (text) => convertAtlas38(new TextureAtlas(text)),
+  ...skeletonApi41(spine38)
 };
-var RUNTIMES = { "4.1": runtime41, "3.8": runtime38 };
+var as43 = (skeleton) => skeleton;
+var runtime43 = {
+  version: "4.3",
+  spine: exports_dist2,
+  readAtlas: (text) => new TextureAtlas3(text),
+  premultipliesTextures: true,
+  createTexture: (context, image) => new GLTexture3(context, image, true),
+  setupSlots: (skeleton) => as43(skeleton).setupPoseSlots(),
+  poseAtStart(skeleton, animation) {
+    const target = as43(skeleton);
+    target.setupPose();
+    animation?.apply(target, 0, 0, false, [], 1, MixFrom.setup, false, false, false);
+    target.updateWorldTransform(Physics.reset);
+  },
+  updateWorld(skeleton, delta) {
+    const target = as43(skeleton);
+    target.update(delta);
+    target.updateWorldTransform(Physics.update);
+  },
+  forEachVisibleTriangle(skeleton, minAlpha, visit) {
+    const target = as43(skeleton);
+    const vertices = [];
+    for (const slot of target.drawOrder.appliedPose) {
+      if (!slot.bone.active)
+        continue;
+      const pose = slot.appliedPose;
+      const attachment = pose.attachment;
+      if (!attachment)
+        continue;
+      let triangles;
+      if (attachment instanceof RegionAttachment3) {
+        if (target.color.a * pose.color.a * attachment.color.a < minAlpha)
+          continue;
+        vertices.length = 8;
+        attachment.computeWorldVertices(slot, attachment.getOffsets(pose), vertices, 0, 2);
+        triangles = SkeletonRenderer3.QUAD_TRIANGLES;
+      } else if (attachment instanceof MeshAttachment3) {
+        if (target.color.a * pose.color.a * attachment.color.a < minAlpha)
+          continue;
+        vertices.length = attachment.worldVerticesLength;
+        attachment.computeWorldVertices(target, slot, 0, attachment.worldVerticesLength, vertices, 0, 2);
+        triangles = attachment.triangles;
+      } else {
+        continue;
+      }
+      if (visit(vertices, triangles) === true)
+        return;
+    }
+  }
+};
+var RUNTIMES = { "4.3": runtime43, "4.1": runtime41, "3.8": runtime38 };
 function runtimeFor(record) {
   const version = spineRuntimeFor(record.spineVersion);
   if (!version)
@@ -23995,6 +38988,9 @@ class NullTexture extends Texture {
   setWraps() {}
   dispose() {}
 }
+function premultiplied(image) {
+  return createImageBitmap(image, { premultiplyAlpha: "premultiply", colorSpaceConversion: "none" });
+}
 async function readAtlas(runtime, bundle) {
   const text = await bundle.files.get(bundle.atlasFile)?.text();
   if (text === undefined)
@@ -24021,40 +39017,12 @@ function describeSkeleton(data, atlas, record) {
     pma: atlas.pages.some((page) => page.pma) || record.pma
   };
 }
-function forEachVisibleTriangle({ spine }, skeleton, visit) {
-  const vertices = [];
-  for (const slot of skeleton.drawOrder) {
-    if (!slot.bone.active)
-      continue;
-    const attachment = slot.getAttachment();
-    if (!attachment)
-      continue;
-    let triangles;
-    if (attachment instanceof spine.RegionAttachment) {
-      if (skeleton.color.a * slot.color.a * attachment.color.a < MIN_VISIBLE_ALPHA)
-        continue;
-      vertices.length = 8;
-      attachment.computeWorldVertices(slot, vertices, 0, 2);
-      triangles = spine.SkeletonRenderer.QUAD_TRIANGLES;
-    } else if (attachment instanceof spine.MeshAttachment) {
-      if (skeleton.color.a * slot.color.a * attachment.color.a < MIN_VISIBLE_ALPHA)
-        continue;
-      vertices.length = attachment.worldVerticesLength;
-      attachment.computeWorldVertices(slot, 0, attachment.worldVerticesLength, vertices, 0, 2);
-      triangles = attachment.triangles;
-    } else {
-      continue;
-    }
-    if (visit(vertices, triangles) === true)
-      return;
-  }
-}
 function visibleBounds(runtime, skeleton) {
   let minX = Infinity;
   let minY = Infinity;
   let maxX = -Infinity;
   let maxY = -Infinity;
-  forEachVisibleTriangle(runtime, skeleton, (vertices) => {
+  runtime.forEachVisibleTriangle(skeleton, MIN_VISIBLE_ALPHA, (vertices) => {
     for (let i = 0;i + 1 < vertices.length; i += 2) {
       const x = vertices[i];
       const y = vertices[i + 1];
@@ -24095,11 +39063,8 @@ function measureReferenceBounds(runtime, data, settings) {
   const skin = settings.skin && data.findSkin(settings.skin) || data.defaultSkin;
   if (skin)
     skeleton.setSkin(skin);
-  skeleton.setToSetupPose();
   const idle = settings.animation_idle !== "none" ? data.findAnimation(settings.animation_idle) : null;
-  if (idle)
-    idle.apply(skeleton, 0, 0, false, [], 1, spine.MixBlend.setup, spine.MixDirection.mixIn);
-  skeleton.updateWorldTransform();
+  runtime.poseAtStart(skeleton, idle);
   const bounds = visibleBounds(runtime, skeleton);
   if (bounds)
     return bounds;
@@ -24447,6 +39412,21 @@ class Stage {
       closeImages();
       throw error;
     }
+    const texturesPma = runtime.premultipliesTextures ? modelSettings.premultipliedAlpha : null;
+    if (texturesPma === false) {
+      try {
+        for (let index = 0;index < images.length; index++) {
+          const straight = images[index];
+          images[index] = await premultiplied(straight);
+          straight.close();
+        }
+      } catch (error) {
+        closeImages();
+        throw error;
+      }
+      if (cancelled())
+        return closeImages();
+    }
     const textures = [];
     try {
       atlas.pages.forEach((page, index) => {
@@ -24454,7 +39434,7 @@ class Stage {
         if (Math.max(image.width, image.height) > gl.maxTextureSize) {
           this.deps.log(`Atlas page ${page.name} is ${image.width}x${image.height}, larger than this GPU's ` + `${gl.maxTextureSize}px texture limit; it may draw black.`);
         }
-        const texture = new runtime.spine.GLTexture(renderer.context, image);
+        const texture = runtime.createTexture(renderer.context, image);
         textures.push(texture);
         page.setTexture(texture);
       });
@@ -24476,6 +39456,8 @@ class Stage {
       state: new runtime.spine.AnimationState(stateData),
       bounds: { x: 0, y: 0, width: 1, height: 1 },
       textures,
+      pageImages: texturesPma === null ? null : atlas.pages.map((page) => bundleFile(bundle, atlasDir, page.name)),
+      texturesPma,
       talkTimer: null,
       starterTimer: null,
       thumbnailTimer: null
@@ -24568,7 +39550,10 @@ class Stage {
       const settings = this.settingsFor(entry);
       entry.state.update(delta * settings.speed);
       entry.state.apply(entry.skeleton);
-      entry.skeleton.updateWorldTransform();
+      entry.runtime.updateWorld(entry.skeleton, delta * settings.speed);
+      if (entry.texturesPma !== null && entry.texturesPma !== settings.premultipliedAlpha) {
+        this.retexture(gl, entry, settings.premultipliedAlpha);
+      }
       renderScale = Math.max(renderScale, settings.renderScale);
       drawn.push({ entry, settings });
     }
@@ -24641,11 +39626,49 @@ class Stage {
     r.shader.bind();
     r.shader.setUniformi(Shader.SAMPLER, 0);
     r.shader.setUniform4x4f(Shader.MVP_MATRIX, m);
-    r.renderer.premultipliedAlpha = settings.premultipliedAlpha;
+    if (!entry.runtime.premultipliesTextures)
+      r.renderer.premultipliedAlpha = settings.premultipliedAlpha;
     r.batcher.begin(r.shader);
     r.renderer.draw(r.batcher, entry.skeleton);
     r.batcher.end();
     r.shader.unbind();
+  }
+  async retexture(gl, entry, pma) {
+    if (!entry.pageImages)
+      return;
+    entry.texturesPma = pma;
+    const images = [];
+    const current = () => this.gl === gl && this.loaded.includes(entry) && entry.texturesPma === pma;
+    try {
+      for (const blob of entry.pageImages) {
+        const stored = await createImageBitmap(blob, { premultiplyAlpha: "none", colorSpaceConversion: "none" });
+        if (pma) {
+          images.push(stored);
+        } else {
+          images.push(await premultiplied(stored));
+          stored.close();
+        }
+        if (!current())
+          break;
+      }
+    } catch (error) {
+      this.deps.log(`Couldn't upload the textures again: ${String(error)}`);
+    }
+    if (!current() || images.length !== entry.atlas.pages.length || gl.context.isContextLost()) {
+      images.forEach((image) => image.close());
+      return;
+    }
+    const renderer = this.rendererFor(gl, entry.runtime);
+    const old = entry.textures;
+    entry.textures = images.map((image, index) => {
+      const texture = entry.runtime.createTexture(renderer.context, image);
+      entry.atlas.pages[index].setTexture(texture);
+      return texture;
+    });
+    for (const texture of old) {
+      texture.dispose();
+      texture.getImage()?.close?.();
+    }
   }
   rendererFor(gl, runtime) {
     let renderer = gl.renderers.get(runtime.version);
@@ -24740,7 +39763,7 @@ class Stage {
     const skin = settings.skin && skeleton.data.findSkin(settings.skin) || skeleton.data.defaultSkin;
     if (skin)
       skeleton.setSkin(skin);
-    skeleton.setSlotsToSetupPose();
+    entry.runtime.setupSlots(skeleton);
   }
   startIdle(entry, settings) {
     const idle = this.findAnimation(entry, settings.animation_idle);
@@ -24836,7 +39859,7 @@ class Stage {
       return false;
     let hit = false;
     try {
-      forEachVisibleTriangle(entry.runtime, entry.skeleton, (vertices, triangles) => {
+      entry.runtime.forEachVisibleTriangle(entry.skeleton, MIN_VISIBLE_ALPHA, (vertices, triangles) => {
         for (let i = 0;i + 2 < triangles.length; i += 3) {
           const p = triangles[i] * 2;
           const q = triangles[i + 1] * 2;
@@ -25600,7 +40623,7 @@ class SettingsUI {
     importButton.title = "Zip the exported model folder: the skeleton (.skel or .json), its .atlas and the atlas page images";
     library.appendChild(row(importButton, importStatus));
     if (models.length === 0) {
-      library.appendChild(note("No models yet. Zip an exported Spine model folder (the skeleton .skel or .json, its .atlas and the " + `atlas page images) and import it. Spine ${SUPPORTED_SPINE_VERSIONS.join(" and ")} exports are supported.`));
+      library.appendChild(note("No models yet. Zip an exported Spine model folder (the skeleton .skel or .json, its .atlas and the " + `atlas page images) and import it. Spine ${supportedVersionsText()} exports are supported.`));
     } else {
       const filter = el("input", "spn-input spn-library-filter");
       filter.type = "search";
@@ -25642,7 +40665,7 @@ class SettingsUI {
     library.appendChild(libraryList);
     this.renderLibraryList(libraryList);
     if (models.length > 0) {
-      library.appendChild(help(`Spine ${SUPPORTED_SPINE_VERSIONS.join(" and ")} exports are supported. A model’s thumbnail is taken ` + "the first time it’s shown; the highlighted one is the selected character’s."));
+      library.appendChild(help(`Spine ${supportedVersionsText()} exports are supported. A model’s thumbnail is taken ` + "the first time it’s shown; the highlighted one is the selected character’s."));
     }
     root.appendChild(section("Model library", [library]));
     const testInput = el("input", "spn-input");

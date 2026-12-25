@@ -10,7 +10,7 @@ import type { Stage } from './stage';
 import {
   CLASSIFY_EXPRESSIONS,
   SETTINGS_LIMITS,
-  SUPPORTED_SPINE_VERSIONS,
+  supportedVersionsText,
   defaultModelSettings,
   type LibrarySort,
   type LibraryView,
@@ -736,7 +736,7 @@ export class SettingsUI {
       library.appendChild(
         note(
           'No models yet. Zip an exported Spine model folder (the skeleton .skel or .json, its .atlas and the ' +
-            `atlas page images) and import it. Spine ${SUPPORTED_SPINE_VERSIONS.join(' and ')} exports are supported.`,
+            `atlas page images) and import it. Spine ${supportedVersionsText()} exports are supported.`,
         ),
       );
     } else {
@@ -782,7 +782,7 @@ export class SettingsUI {
     if (models.length > 0) {
       library.appendChild(
         help(
-          `Spine ${SUPPORTED_SPINE_VERSIONS.join(' and ')} exports are supported. A model’s thumbnail is taken ` +
+          `Spine ${supportedVersionsText()} exports are supported. A model’s thumbnail is taken ` +
             'the first time it’s shown; the highlighted one is the selected character’s.',
         ),
       );

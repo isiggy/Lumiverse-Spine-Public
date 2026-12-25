@@ -6,7 +6,7 @@
 #   scripts/dev/lumiverse.sh deploy   # build this extension, install/update it, grant permissions, enable
 #   scripts/dev/lumiverse.sh seed     # create a "Spine Test" character + chat, print the chat URL
 #   scripts/dev/lumiverse.sh seed-group  # create a group chat of three "Spine Test" characters
-#   scripts/dev/lumiverse.sh models   # download the spineboy (Spine 4.1) test model zip
+#   scripts/dev/lumiverse.sh models   # download spineboy test model zips: Spine 4.1 (the default) and 4.3
 #   scripts/dev/lumiverse.sh e2e      # headless browser: log in, import + bind spineboy, open the chat, screenshot
 #        [--model path.zip]           #   test this model instead of spineboy
 #        [--slow]                     #   go through a 3 MB/s proxy, like a remote browser
@@ -266,7 +266,18 @@ cmd_models() {
     done
     (cd "$WORK/models" && zip -qr "$zip" spineboy)
   fi
-  log "Test model: $zip"
+  local zip43="$WORK/models/spineboy-4.3.zip"
+  if [[ ! -f "$zip43" ]]; then
+    log "Fetching spineboy (Spine 4.3) from EsotericSoftware/spine-runtimes…"
+    local raw43="https://raw.githubusercontent.com/EsotericSoftware/spine-runtimes/4.3/examples/spineboy/export"
+    local dir43="$WORK/models/spineboy-4.3"
+    mkdir -p "$dir43"
+    for file in spineboy-pro.skel spineboy-pma.atlas spineboy-pma.png; do
+      curl -fsSL -o "$dir43/$file" "$raw43/$file"
+    done
+    (cd "$WORK/models" && zip -qr "$zip43" spineboy-4.3)
+  fi
+  log "Test models: $zip (Spine 4.1), $zip43 (Spine 4.3)"
 }
 
 cmd_e2e() {

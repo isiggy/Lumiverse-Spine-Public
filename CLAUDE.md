@@ -14,9 +14,11 @@ A Spindle extension for Lumiverse that shows Spine models as character avatars. 
 - The reload button in the chat's menu bar (the icons above the message input) goes in Lumiverse's `chat_actions` mount (`ctx.ui.mount`) and is styled like the host's own icons. An input bar action (`registerInputBarAction`) would only reach that bar through the composer's customizer, which lists extension actions only when the Lumiverse Suite extension is enabled.
 - `dist/` is committed, because Lumiverse installs straight from the repo. Rebuild before committing source changes.
 
-Each Spine editor version has its own skeleton format, so there's a runtime per supported version, both bundled into `dist/frontend.js`: the npm package `@esotericsoftware/spine-webgl` pinned to 4.1.x, and spine-ts 3.8 vendored as `vendor/spine-webgl-3.8.js` (it isn't on npm). `SUPPORTED_SPINE_VERSIONS` in `src/shared/settings.ts` lists them; the import check uses it, and the stage picks a model's runtime from its `spineVersion`.
+Each Spine editor version has its own skeleton format, so there's a runtime per supported version, all bundled into `dist/frontend.js`: the npm package `@esotericsoftware/spine-webgl` pinned to 4.1.x, the same package at 4.3.x under the alias `spine-webgl-4.3` (it brings its own nested `spine-core` 4.3), and spine-ts 3.8 vendored as `vendor/spine-webgl-3.8.js` (it isn't on npm). `SUPPORTED_SPINE_VERSIONS` in `src/shared/settings.ts` lists them; the import check uses it, and the stage picks a model's runtime from its `spineVersion`.
 
 `src/frontend/runtimes.ts` types the 3.8 namespace as 4.1's and patches 3.8 where it differs, so the stage's code works with either: atlases are always parsed by 4.1's parser (3.8's can't read a 4.x-style atlas, which 3.8 models often come with) and copied into 3.8's classes, 3.8 pages get `setTexture()`, `RegionAttachment.computeWorldVertices` takes the slot, and 3.8's batcher blends alpha like 4.1's. Each runtime gets its own renderer on the canvas's one WebGL context. When the stage starts using a runtime feature it didn't use before, check that 3.8 has it with the same signature.
+
+4.3 changed the skeleton API too much to patch into 4.1's shape (a slot's attachment and color live in `slot.appliedPose`, the draw order is an object with poses, `setupPose()`/`setupPoseSlots()` replace `setToSetupPose()`/`setSlotsToSetupPose()`, `updateWorldTransform(physics)` and `skeleton.update(delta)` drive physics, `Animation.apply` takes a `MixFrom`, attachments' `computeWorldVertices` take other arguments). So the skeleton calls that differ are methods on `SpineRuntime` (`setupSlots`, `poseAtStart`, `updateWorld`, `forEachVisibleTriangle`, `createTexture`), and the stage calls those instead of the skeleton. Constructors, `AnimationState`, the shaders, batcher and renderers have the same shape in all three. Don't call any of the renamed skeleton methods from the stage directly.
 
 ## How the stage lays out a model
 
@@ -26,7 +28,7 @@ Each Spine editor version has its own skeleton format, so there's a runtime per 
 - Reference bounds: the visible parts at frame 0 of the idle animation, measured once per load. Zoom 1 fits these bounds to the column, upright.
 - Rotation is about the center of those bounds. X/Y move that center by a percent of half the column's size.
 - Render scale only sets the canvas's backing size (`devicePixelRatio × renderScale`, clamped to the GPU's limits); with several models the highest render scale wins.
-- Premultiplied alpha: atlas pages are decoded with `premultiplyAlpha: 'none'` so the stored bytes reach the GPU untouched, and the toggle sets `SkeletonRenderer.premultipliedAlpha`. The default comes from the atlas's `pma:` line.
+- Premultiplied alpha: atlas pages are decoded with `premultiplyAlpha: 'none'` so the stored bytes reach the GPU untouched, and the toggle sets `SkeletonRenderer.premultipliedAlpha`. The default comes from the atlas's `pma:` line. 4.3's renderer always premultiplies (`premultipliesTextures`), so for a 4.3 model with the toggle off the stage premultiplies the page images itself (`createImageBitmap(..., { premultiplyAlpha: 'premultiply' })`; WebGL ignores `UNPACK_PREMULTIPLY_ALPHA_WEBGL` for ImageBitmaps), and flipping the toggle uploads the pages again (`Stage.retexture`). 4.3 batches additive slots as normal blending with zero alpha (`pmaAdditiveBatching`), which keeps the page's alpha like 4.1's `srcAlpha = 0` patch.
 
 ## Build
 
@@ -57,7 +59,7 @@ scripts/dev/lumiverse.sh e2e      # headless: create a chat, import and bind spi
 - `e2e --background` then checks taps with the model as the chat background: a tap through the empty chat plays *On click*, while a drag, a long press, a message and the input don't. The stage counts taps on its canvas (`data-spine-taps`, and `data-spine-tap`: the character tapped).
 - `e2e --slow` sends the browser's traffic through a 3 MB/s proxy (`scripts/dev/throttle-proxy.mjs`), like a remote user. Use it for anything that touches model downloads.
 
-Other commands: `stop`, `restart`, `status`, `logs [n]`, `seed` (character and chat only), `models` (downloads spineboy, a Spine 4.1 example, to `$LUMI_WORK/models/`; there's no 3.8 test model to download, ask for one). `export` the variable rather than prefixing one command, since every command reads it.
+Other commands: `stop`, `restart`, `status`, `logs [n]`, `seed` (character and chat only), `models` (downloads spineboy as Spine 4.1 and 4.3 exports to `$LUMI_WORK/models/`, `spineboy.zip` and `spineboy-4.3.zip`; there's no 3.8 test model to download, ask for one; the 4.3 branch of EsotericSoftware/spine-runtimes has more 4.3 examples under `examples/*/export/`, e.g. `celestial-circus` with physics). `export` the variable rather than prefixing one command, since every command reads it.
 
 ### Pitfalls the script handles (don't rediscover them)
 
@@ -81,6 +83,6 @@ Other commands: `stop`, `restart`, `status`, `logs [n]`, `seed` (character and c
 
 ## Reference
 
-docs.lumiverse.chat is blocked by the network proxy. The same docs are in the Lumiverse repo under `developer-docs/docs/`, at `$LUMI_WORK/Lumiverse` after `setup`. The Spine 4.1 runtime source is in `node_modules/@esotericsoftware/spine-core` and `spine-webgl` (`dist/*.js` are readable ES modules); the 3.8 one is `vendor/spine-webgl-3.8.js`.
+docs.lumiverse.chat is blocked by the network proxy. The same docs are in the Lumiverse repo under `developer-docs/docs/`, at `$LUMI_WORK/Lumiverse` after `setup`. The Spine 4.1 runtime source is in `node_modules/@esotericsoftware/spine-core` and `spine-webgl` (`dist/*.js` are readable ES modules), the 4.3 one in `node_modules/spine-webgl-4.3` (its core in that folder's own `node_modules`), and the 3.8 one is `vendor/spine-webgl-3.8.js`.
 
 - Messages: Lumiverse documents a `CHARACTER_MESSAGE_RENDERED` event but never emits it. A reply's message is created once it has finished streaming (`MESSAGE_SENT`) and a regenerated reply arrives as `MESSAGE_SWIPED` with `action: 'added'`. In a group chat the message's `extra.character_id` names the member who wrote it (`extra.greeting_character_id` for greetings).

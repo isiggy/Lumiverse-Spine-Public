@@ -163,6 +163,51 @@ async function clickButton(text) {
   await page.waitForTimeout(400);
 }
 
+async function checkboxChecked(text) {
+  return page.evaluate((text) => {
+    const label = [...document.querySelectorAll('.spn-root label.spn-check')].find(
+      (node) => node.querySelector('.spn-check-text > span')?.textContent === text,
+    );
+    return !!label?.querySelector('input')?.checked;
+  }, text);
+}
+
+/**
+ * The drawn pixel nearest (x, y), in CSS pixels, read back from the canvas: the
+ * middle of a model's bounding box can be empty space (between an arm and the body).
+ */
+async function drawnPointNear(x, y) {
+  return page.evaluate(
+    ({ x, y }) =>
+      new Promise((resolve) => {
+        requestAnimationFrame(() => {
+          const canvas = document.querySelector('.spine-avatars-canvas');
+          const rect = canvas.getBoundingClientRect();
+          const probe = document.createElement('canvas');
+          probe.width = Math.round(rect.width);
+          probe.height = Math.round(rect.height);
+          const context = probe.getContext('2d');
+          context.drawImage(canvas, 0, 0, probe.width, probe.height);
+          const { data } = context.getImageData(0, 0, probe.width, probe.height);
+          const opaque = (px, py) =>
+            px >= 0 && py >= 0 && px < probe.width && py < probe.height && data[(py * probe.width + px) * 4 + 3] > 200;
+          // Search outward in rings, a few pixels apart; keep a margin from the edge.
+          for (let radius = 0; radius < 400; radius += 4) {
+            for (let angle = 0; angle < 360; angle += 10) {
+              const px = Math.round(x + radius * Math.cos((angle * Math.PI) / 180));
+              const py = Math.round(y + radius * Math.sin((angle * Math.PI) / 180));
+              if (opaque(px, py) && opaque(px - 6, py) && opaque(px + 6, py) && opaque(px, py - 6) && opaque(px, py + 6)) {
+                return resolve({ x: px + rect.left, y: py + rect.top });
+              }
+            }
+          }
+          resolve({ x, y });
+        });
+      }),
+    { x, y },
+  );
+}
+
 async function setCheckbox(text, checked) {
   await page.evaluate(
     ({ text, checked }) => {
@@ -291,7 +336,9 @@ async function runControls() {
   await page.screenshot({ path: `${OUT}/control-centered.png` });
 
   // Render scale: the canvas's backing resolution follows the slider; the model's size doesn't.
+  // Paused, so the idle animation doesn't change the size between the two readings.
   await setSlider('Zoom', 0.9);
+  await setSlider('Playback speed', 0);
   const before = await stageInfo();
   await setSlider('Render scale', 0.25);
   info = await stageInfo();
@@ -307,6 +354,7 @@ async function runControls() {
   await page.screenshot({ path: `${OUT}/control-render-scale-2.png`, clip: face });
   await setSlider('Render scale', 1);
   await page.screenshot({ path: `${OUT}/control-render-scale-1.png`, clip: face });
+  await setSlider('Playback speed', 1);
 
   // Playback speed: frozen at 0, moving otherwise.
   const clip = { x: info.box.x, y: info.box.y, width: info.box.width, height: info.box.height };
@@ -321,18 +369,21 @@ async function runControls() {
 
   // Premultiplied alpha: rendering changes when the toggle flips.
   await setSlider('Playback speed', 0);
-  const pmaOn = await page.screenshot({ path: `${OUT}/control-pma-on.png`, clip: face });
-  await setCheckbox('Premultiplied alpha', false);
-  const pmaOff = await page.screenshot({ path: `${OUT}/control-pma-off.png`, clip: face });
-  check(!pmaOn.equals(pmaOff), 'premultiplied alpha toggle changes the rendering');
-  await setCheckbox('Premultiplied alpha', true);
+  // Flip it from the model's default (on for a premultiplied atlas, off otherwise) and back.
+  const pmaDefault = await checkboxChecked('Premultiplied alpha');
+  const pmaShot = (checked) => `${OUT}/control-pma-${checked ? 'on' : 'off'}.png`;
+  const pmaBefore = await page.screenshot({ path: pmaShot(pmaDefault), clip: face });
+  await setCheckbox('Premultiplied alpha', !pmaDefault);
+  await page.waitForTimeout(600); // Spine 4.3 models upload their textures again
+  const pmaAfter = await page.screenshot({ path: pmaShot(!pmaDefault), clip: face });
+  check(!pmaBefore.equals(pmaAfter), `premultiplied alpha toggle (${pmaDefault ? 'on -> off' : 'off -> on'}) changes the rendering`);
+  await setCheckbox('Premultiplied alpha', pmaDefault);
   await setSlider('Playback speed', 1);
 
   // Dragging the model moves it and updates the X/Y sliders.
   await clickButton('Center model');
   info = await stageInfo();
-  const grabX = info.box.x + info.box.width / 2;
-  const grabY = info.box.y + info.box.height / 2;
+  const { x: grabX, y: grabY } = await drawnPointNear(info.box.x + info.box.width / 2, info.box.y + info.box.height / 2);
   await page.mouse.move(grabX, grabY);
   await page.mouse.down();
   await page.mouse.move(grabX - 100, grabY, { steps: 5 });
@@ -799,8 +850,7 @@ async function runGroup() {
   const first = info.columns[0].box;
   const second = info.columns[1].box;
   // The middle of the box can fall between limbs; a third of the way down is the head.
-  const grabX = first.x + first.width / 2;
-  const grabY = first.y + first.height * 0.3;
+  const { x: grabX, y: grabY } = await drawnPointNear(first.x + first.width / 2, first.y + first.height * 0.3);
   await page.mouse.move(grabX, grabY);
   await page.mouse.down();
   await page.mouse.move(grabX + 40, grabY, { steps: 5 });

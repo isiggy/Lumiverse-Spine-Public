@@ -23,7 +23,7 @@ import type {
 } from './shared/protocol';
 import {
   CLASSIFY_EXPRESSIONS,
-  SUPPORTED_SPINE_VERSIONS,
+  supportedVersionsText,
   spineRuntimeFor,
   type ModelRecord,
   type SpineSettings,
@@ -224,7 +224,7 @@ function findSkeleton(files: Array<{ path: string; data: Uint8Array }>): Skeleto
     return {
       error:
         `${versioned.path} was exported from Spine ${versioned.version}. ` +
-        `This extension plays Spine ${SUPPORTED_SPINE_VERSIONS.map((version) => `${version}.x`).join(' and ')} skeletons only.`,
+        `This extension plays Spine ${supportedVersionsText('.x')} skeletons only.`,
     };
   }
 

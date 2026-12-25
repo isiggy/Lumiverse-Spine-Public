@@ -163,6 +163,13 @@ interface LoadedEntry {
   /** Visible bounds at frame 0 of the idle animation, in skeleton units. */
   bounds: Bounds;
   textures: spine.GLTexture[];
+  /**
+   * For a runtime that premultiplies textures: the atlas page images, to upload
+   * them again when the premultiplied alpha setting changes, and the setting
+   * the textures were made for. Null for the other runtimes.
+   */
+  pageImages: Blob[] | null;
+  texturesPma: boolean | null;
   talkTimer: number | null;
   starterTimer: number | null;
   thumbnailTimer: number | null;
@@ -234,6 +241,11 @@ class NullTexture extends spine.Texture {
   dispose(): void {}
 }
 
+/** An image's colors premultiplied by its alpha. */
+function premultiplied(image: ImageBitmap): Promise<ImageBitmap> {
+  return createImageBitmap(image, { premultiplyAlpha: 'premultiply', colorSpaceConversion: 'none' });
+}
+
 /**
  * Parse the atlas with stand-in textures: mesh attachments read their page's
  * size while the skeleton loads. The stage swaps in GL textures afterwards.
@@ -268,41 +280,12 @@ function describeSkeleton(data: spine.SkeletonData, atlas: spine.TextureAtlas, r
   };
 }
 
-/** Run `visit` with the world-space triangles of every visible region and mesh attachment. */
-function forEachVisibleTriangle(
-  { spine }: SpineRuntime,
-  skeleton: spine.Skeleton,
-  visit: (vertices: ArrayLike<number>, triangles: ArrayLike<number>) => boolean | void,
-): void {
-  const vertices: number[] = [];
-  for (const slot of skeleton.drawOrder) {
-    if (!slot.bone.active) continue;
-    const attachment = slot.getAttachment();
-    if (!attachment) continue;
-    let triangles: ArrayLike<number>;
-    if (attachment instanceof spine.RegionAttachment) {
-      if (skeleton.color.a * slot.color.a * attachment.color.a < MIN_VISIBLE_ALPHA) continue;
-      vertices.length = 8;
-      attachment.computeWorldVertices(slot, vertices, 0, 2);
-      triangles = spine.SkeletonRenderer.QUAD_TRIANGLES;
-    } else if (attachment instanceof spine.MeshAttachment) {
-      if (skeleton.color.a * slot.color.a * attachment.color.a < MIN_VISIBLE_ALPHA) continue;
-      vertices.length = attachment.worldVerticesLength;
-      attachment.computeWorldVertices(slot, 0, attachment.worldVerticesLength, vertices, 0, 2);
-      triangles = attachment.triangles;
-    } else {
-      continue;
-    }
-    if (visit(vertices, triangles) === true) return;
-  }
-}
-
 function visibleBounds(runtime: SpineRuntime, skeleton: spine.Skeleton): Bounds | null {
   let minX = Infinity;
   let minY = Infinity;
   let maxX = -Infinity;
   let maxY = -Infinity;
-  forEachVisibleTriangle(runtime, skeleton, (vertices) => {
+  runtime.forEachVisibleTriangle(skeleton, MIN_VISIBLE_ALPHA, (vertices) => {
     for (let i = 0; i + 1 < vertices.length; i += 2) {
       const x = vertices[i]!;
       const y = vertices[i + 1]!;
@@ -345,10 +328,8 @@ function measureReferenceBounds(runtime: SpineRuntime, data: spine.SkeletonData,
   const skeleton = new spine.Skeleton(data);
   const skin = (settings.skin && data.findSkin(settings.skin)) || data.defaultSkin;
   if (skin) skeleton.setSkin(skin);
-  skeleton.setToSetupPose();
   const idle = settings.animation_idle !== 'none' ? data.findAnimation(settings.animation_idle) : null;
-  if (idle) idle.apply(skeleton, 0, 0, false, [], 1, spine.MixBlend.setup, spine.MixDirection.mixIn);
-  skeleton.updateWorldTransform();
+  runtime.poseAtStart(skeleton, idle);
   const bounds = visibleBounds(runtime, skeleton);
   if (bounds) return bounds;
   if (data.width > 0 && data.height > 0) return { x: data.x, y: data.y, width: data.width, height: data.height };
@@ -770,6 +751,22 @@ export class Stage {
       closeImages();
       throw error;
     }
+    // A runtime that always draws premultiplied colors needs premultiplied
+    // textures: premultiply the pages of a model that isn't.
+    const texturesPma = runtime.premultipliesTextures ? modelSettings.premultipliedAlpha : null;
+    if (texturesPma === false) {
+      try {
+        for (let index = 0; index < images.length; index++) {
+          const straight = images[index]!;
+          images[index] = await premultiplied(straight);
+          straight.close();
+        }
+      } catch (error) {
+        closeImages();
+        throw error;
+      }
+      if (cancelled()) return closeImages();
+    }
     const textures: spine.GLTexture[] = [];
     try {
       atlas.pages.forEach((page, index) => {
@@ -780,7 +777,7 @@ export class Stage {
               `${gl.maxTextureSize}px texture limit; it may draw black.`,
           );
         }
-        const texture = new runtime.spine.GLTexture(renderer.context, image);
+        const texture = runtime.createTexture(renderer.context, image);
         textures.push(texture);
         page.setTexture(texture);
       });
@@ -804,6 +801,8 @@ export class Stage {
       state: new runtime.spine.AnimationState(stateData),
       bounds: { x: 0, y: 0, width: 1, height: 1 },
       textures,
+      pageImages: texturesPma === null ? null : atlas.pages.map((page) => bundleFile(bundle, atlasDir, page.name)!),
+      texturesPma,
       talkTimer: null,
       starterTimer: null,
       thumbnailTimer: null,
@@ -916,7 +915,10 @@ export class Stage {
       const settings = this.settingsFor(entry);
       entry.state.update(delta * settings.speed);
       entry.state.apply(entry.skeleton);
-      entry.skeleton.updateWorldTransform();
+      entry.runtime.updateWorld(entry.skeleton, delta * settings.speed);
+      if (entry.texturesPma !== null && entry.texturesPma !== settings.premultipliedAlpha) {
+        void this.retexture(gl, entry, settings.premultipliedAlpha);
+      }
       renderScale = Math.max(renderScale, settings.renderScale);
       drawn.push({ entry, settings });
     }
@@ -1015,11 +1017,52 @@ export class Stage {
     r.shader.bind();
     r.shader.setUniformi(spine.Shader.SAMPLER, 0);
     r.shader.setUniform4x4f(spine.Shader.MVP_MATRIX, m);
-    r.renderer.premultipliedAlpha = settings.premultipliedAlpha;
+    if (!entry.runtime.premultipliesTextures) r.renderer.premultipliedAlpha = settings.premultipliedAlpha;
     r.batcher.begin(r.shader);
     r.renderer.draw(r.batcher, entry.skeleton);
     r.batcher.end();
     r.shader.unbind();
+  }
+
+  /**
+   * Upload a model's atlas pages again for a new premultiplied alpha setting,
+   * on a runtime that premultiplies textures (see SpineRuntime). The old
+   * textures draw until the new ones are ready.
+   */
+  private async retexture(gl: Gl, entry: LoadedEntry, pma: boolean): Promise<void> {
+    if (!entry.pageImages) return;
+    entry.texturesPma = pma;
+    const images: ImageBitmap[] = [];
+    const current = () => this.gl === gl && this.loaded.includes(entry) && entry.texturesPma === pma;
+    try {
+      for (const blob of entry.pageImages) {
+        const stored = await createImageBitmap(blob, { premultiplyAlpha: 'none', colorSpaceConversion: 'none' });
+        if (pma) {
+          images.push(stored);
+        } else {
+          images.push(await premultiplied(stored));
+          stored.close();
+        }
+        if (!current()) break;
+      }
+    } catch (error) {
+      this.deps.log(`Couldn't upload the textures again: ${String(error)}`);
+    }
+    if (!current() || images.length !== entry.atlas.pages.length || gl.context.isContextLost()) {
+      images.forEach((image) => image.close());
+      return;
+    }
+    const renderer = this.rendererFor(gl, entry.runtime);
+    const old = entry.textures;
+    entry.textures = images.map((image, index) => {
+      const texture = entry.runtime.createTexture(renderer.context, image);
+      entry.atlas.pages[index]!.setTexture(texture);
+      return texture;
+    });
+    for (const texture of old) {
+      texture.dispose();
+      (texture.getImage() as ImageBitmap | null)?.close?.();
+    }
   }
 
   /** The renderer for a runtime's models, created on first use. */
@@ -1130,7 +1173,7 @@ export class Stage {
     const { skeleton } = entry;
     const skin = (settings.skin && skeleton.data.findSkin(settings.skin)) || skeleton.data.defaultSkin;
     if (skin) skeleton.setSkin(skin);
-    skeleton.setSlotsToSetupPose();
+    entry.runtime.setupSlots(skeleton);
   }
 
   private startIdle(entry: LoadedEntry, settings: ModelSettings): void {
@@ -1238,7 +1281,7 @@ export class Stage {
     if (!Number.isFinite(point.x) || !Number.isFinite(point.y)) return false;
     let hit = false;
     try {
-      forEachVisibleTriangle(entry.runtime, entry.skeleton, (vertices, triangles) => {
+      entry.runtime.forEachVisibleTriangle(entry.skeleton, MIN_VISIBLE_ALPHA, (vertices, triangles) => {
         for (let i = 0; i + 2 < triangles.length; i += 3) {
           const p = triangles[i]! * 2;
           const q = triangles[i + 1]! * 2;
